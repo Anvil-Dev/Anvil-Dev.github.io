@@ -31,7 +31,7 @@
 }
 ```
 
-[内置配方原文件](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/generated/resources/data/anvilcraft/recipe/anvil_collision/anvil_tier_0_and_monolith_256.json)
+[内置配方原文件](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/generated/resources/data/anvilcraft/recipe/anvil_collision/anvil_tier_0_and_monolith_256.json)
 
 ## 字段与取值
 
@@ -39,19 +39,19 @@
 
 | 字段 | JSON 类型或解码器 | 必填与默认值 | 用途 |
 | --- | --- | --- | --- |
-| `anvil` | 方块状态谓词 | 必填 | 参与碰撞或压制的铁砧条件 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/collision/AnvilCollisionCraftRecipe.java#L59) |
-| `consume` | 布尔值 | 必填 | 本次工序的消耗设置 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/collision/AnvilCollisionCraftRecipe.java#L62) |
-| `hitBlock` | 方块状态谓词 | 必填 | 冲击位置的方块条件 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/collision/AnvilCollisionCraftRecipe.java#L65) |
-| `transform_blocks` | `BlockTransform.CODEC`数组 | 必填 | 碰撞后转换的方块规则 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/collision/AnvilCollisionCraftRecipe.java#L69) |
-| `output_items` | 带概率的物品栈数组 | 必填 | 碰撞产生的掉落物 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/collision/AnvilCollisionCraftRecipe.java#L73) |
-| `speed` | 整数 | 必填 | 碰撞所需速度参数 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/collision/AnvilCollisionCraftRecipe.java#L76) |
+| `anvil` | 方块状态谓词 | 必填 | 参与碰撞或压制的铁砧条件 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/collision/AnvilCollisionCraftRecipe.java#L59) |
+| `consume` | 布尔值 | 必填 | 本次工序的消耗设置 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/collision/AnvilCollisionCraftRecipe.java#L62) |
+| `hitBlock` | 方块状态谓词 | 必填 | 冲击位置的方块条件 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/collision/AnvilCollisionCraftRecipe.java#L65) |
+| `transform_blocks` | `BlockTransform.CODEC`数组 | 必填 | 碰撞后转换的方块规则 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/collision/AnvilCollisionCraftRecipe.java#L69) |
+| `output_items` | 带概率的物品栈数组 | 必填 | 碰撞产生的掉落物 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/collision/AnvilCollisionCraftRecipe.java#L73) |
+| `speed` | 整数 | 必填 | 碰撞所需速度参数 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/collision/AnvilCollisionCraftRecipe.java#L76) |
 
 ### BlockTransform
 
 | 字段 | JSON 类型或解码器 | 必填与默认值 | 用途 |
 | --- | --- | --- | --- |
-| `input` | 方块状态谓词 | 必填 | 待匹配的输入 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/collision/BlockTransform.java#L32) |
-| `output` | 带概率的方块状态 | 必填 | 转换后的结果 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/collision/BlockTransform.java#L33) |
-| `max_count` | 整数 | 必填 | 最多转换的方块数 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/collision/BlockTransform.java#L34) |
+| `input` | 方块状态谓词 | 必填 | 待匹配的输入 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/collision/BlockTransform.java#L32) |
+| `output` | 带概率的方块状态 | 必填 | 转换后的结果 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/collision/BlockTransform.java#L33) |
+| `max_count` | 整数 | 必填 | 最多转换的方块数 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/collision/BlockTransform.java#L34) |
 
-[配方实现与匹配规则](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/collision/AnvilCollisionCraftRecipe.java)
+[配方实现与匹配规则](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/collision/AnvilCollisionCraftRecipe.java)

@@ -2,7 +2,7 @@
 
 除了维度、高度和输出，主动配方可用 around 要求周边存在指定数量的方块。
 
-toBlock 必填。构建时缺少它会抛 IllegalStateException，走 save 的前置 validate 则抛 IllegalArgumentException。周边方块数量通过 AroundRequirement 提供。 [构建器校验](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/mineral/MineralFountainActiveRecipe.java#L203)
+toBlock 必填。构建时缺少它会抛 IllegalStateException，走 save 的前置 validate 则抛 IllegalArgumentException。周边方块数量通过 AroundRequirement 提供。 [构建器校验](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/mineral/MineralFountainActiveRecipe.java#L203)
 
 在附属模组的数据生成提供器中调用 `generate`，传入当前 `RecipeOutput`。运行数据生成后，配方 ID 为 `example:mineral_fountain_active/guide`，文件位于 `data/example/recipe/mineral_fountain_active/guide.json`。
 
@@ -54,7 +54,7 @@ public final class MineralFountainActiveRecipes {
 }
 ```
 
-实现采用上游 `MineralFountainRecipeLoader.init` 中的一条实际配方链。 [原始配方调用](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/data/recipe/MineralFountainRecipeLoader.java#L42)
+实现采用上游 `MineralFountainRecipeLoader.init` 中的一条实际配方链。 [原始配方调用](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/data/recipe/MineralFountainRecipeLoader.java#L42)
 
 | 入口 | 调用约定 |
 | --- | --- |

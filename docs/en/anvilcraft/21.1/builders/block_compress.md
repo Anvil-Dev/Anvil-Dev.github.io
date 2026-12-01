@@ -2,31 +2,31 @@
 
 Describes compressed materials using a list of block state predicates and replaces the target position with the result block.
 
-Provide a pair of input blocks with two input() calls and specify a non-null result. More or fewer inputs cause validate to throw IllegalArgumentException. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/wrap/BlockCompressRecipe.java#L184)
+Provide a pair of input blocks with two input() calls and specify a non-null result. More or fewer inputs cause validate to throw IllegalArgumentException. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/wrap/BlockCompressRecipe.java#L184)
 
 Call `generate` from your add-on’s data provider with the current `RecipeOutput`. Data generation writes recipe `example:block_compress/guide` to `data/example/recipe/block_compress/guide.json`.
 
 ```java
 package dev.example.recipebuild;
 
-import dev.dubhe.anvilcraft.init.block.ModBlocks;
 import dev.dubhe.anvilcraft.recipe.anvil.wrap.BlockCompressRecipe;
 import net.minecraft.data.recipes.RecipeOutput;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.level.block.Blocks;
+import net.neoforged.neoforge.common.Tags;
 
 public final class BlockCompressRecipes {
     public static void generate(RecipeOutput destination) {
         BlockCompressRecipe.builder()
-                    .input(Blocks.IRON_BLOCK)
-                    .input(Blocks.IRON_BLOCK)
-                    .result(ModBlocks.WIP_BLOCK.get())
+            .input(Blocks.WARPED_WART_BLOCK)
+            .input(Tags.Blocks.NETHERRACKS)
+            .result(Blocks.WARPED_NYLIUM)
             .save(destination, ResourceLocation.fromNamespaceAndPath("example", "block_compress/guide"));
     }
 }
 ```
 
-Implementation uses an actual recipe chain from upstream `ProceduralProcessRecipeLoader.init`. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/data/recipe/ProceduralProcessRecipeLoader.java#L290)
+Implementation uses an actual recipe chain from upstream `BlockCompressRecipeLoader.init`. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/data/recipe/BlockCompressRecipeLoader.java#L23)
 
 | Entrypoint | Calling Convention |
 | --- | --- |

@@ -35,4 +35,4 @@ public final class SandstonePress {
 
 Multiple behaviors can match the same block. Registering via the registration event clears the match cache, whereas writing directly to `BEHAVIORS` bypasses that step. If a stonecutter is below, the break branch may return early. Furthermore, in-world recipes usually run before behaviors, and a behavior's return value cannot undo recipe results already produced.
 
-[Behavior interface](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/api/anvil/IAnvilBehavior.java) · [Landing call site](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/event/anvil/AnvilEventListener.java)
+[Behavior interface](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/api/anvil/IAnvilBehavior.java) · [Landing call site](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/event/anvil/AnvilEventListener.java)

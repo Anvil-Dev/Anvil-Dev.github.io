@@ -90,14 +90,14 @@ public class PulseGeneratorMenu extends AbstractContainerMenu {
 
 :::
 
-[原始文件](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/inventory/PulseGeneratorMenu.java)
+[原始文件](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/inventory/PulseGeneratorMenu.java)
 
-- [`AdvancedComparatorMenu` · 第 54 行](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/inventory/AdvancedComparatorMenu.java#L54)
-- [`ItemDetectorMenu` · 第 54 行](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/inventory/ItemDetectorMenu.java#L54)
-- [`PulseGeneratorMenu` · 第 36 行](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/inventory/PulseGeneratorMenu.java#L36)
+- [`AdvancedComparatorMenu` · 第 61 行](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/inventory/AdvancedComparatorMenu.java#L61)
+- [`ItemDetectorMenu` · 第 54 行](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/inventory/ItemDetectorMenu.java#L54)
+- [`PulseGeneratorMenu` · 第 36 行](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/inventory/PulseGeneratorMenu.java#L36)
 
 ## 接口和参数
 
 | 类型 | 声明 |
 | --- | --- |
-| `MenuBlockEntityLookup` | [Java](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/api/menu/MenuBlockEntityLookup.java) |
+| `MenuBlockEntityLookup` | [Java](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/api/menu/MenuBlockEntityLookup.java) |

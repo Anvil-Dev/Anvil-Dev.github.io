@@ -65,4 +65,4 @@ Run `./gradlew runData` and open `src/generated/resources/data/sandstone_press/r
 | `input(Block)`, `result(Block)` | Pass registered blocks. This example matches cobblestone and writes gravel on success. |
 | `ResourceLocation` | Specifies the relative recipe file path. Submitting a duplicate recipe ID in the same generation run throws an error. |
 
-[JSON fields for block crushing](../packs/impact/block_crush) · [Other recipe builders](../builders/) · [Upstream data generation config](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/gradle/scripts/moddevgradle.gradle)
+[JSON fields for block crushing](../packs/impact/block_crush) · [Other recipe builders](../builders/) · [Upstream data generation config](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/gradle/scripts/moddevgradle.gradle)

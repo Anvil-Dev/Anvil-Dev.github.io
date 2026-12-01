@@ -49,19 +49,21 @@ public class TranscendenceSmithingTableBlock extends SmithingTableBlock
 
 :::
 
-[Source file](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/TranscendenceSmithingTableBlock.java)
+[Source file](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/TranscendenceSmithingTableBlock.java)
 
-- [`INegativeShapeBlock` · Line 8](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/api/block/INegativeShapeBlock.java#L8)
-- [`LargeCauldronBlock` · Line 61](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/LargeCauldronBlock.java#L61)
-- [`ProcessingTableBlock` · Line 46](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/ProcessingTableBlock.java#L46)
-- [`TranscendenceGrindstoneBlock` · Line 23](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/TranscendenceGrindstoneBlock.java#L23)
-- [`TranscendenceSmithingTableBlock` · Line 17](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/TranscendenceSmithingTableBlock.java#L17)
+- [`INegativeShapeBlock` · Line 8](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/api/block/INegativeShapeBlock.java#L8)
+- [`LargeCauldronBlock` · Line 62](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/LargeCauldronBlock.java#L62)
+- [`ProcessingTableBlock` · Line 46](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/ProcessingTableBlock.java#L46)
+- [`TranscendenceGrindstoneBlock` · Line 23](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/TranscendenceGrindstoneBlock.java#L23)
+- [`TranscendenceSmithingTableBlock` · Line 17](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/TranscendenceSmithingTableBlock.java#L17)
 
 ## Interfaces and Parameters
 
 | Type | Declaration |
 | --- | --- |
-| `IHammerRemovable` | [Java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/api/hammer/IHammerRemovable.java) |
-| `IHasHammerEffect` | [Java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/api/hammer/IHasHammerEffect.java) |
+| `IHammerRemovable` | [Java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/api/hammer/IHammerRemovable.java) |
+| `IHasHammerEffect` | [Java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/api/hammer/IHasHammerEffect.java) |
+
+`IHasHammerEffect.axisBlockPos()` defaults to `renderingBlockPos()`; multiblocks that render from another part can override it to anchor the wheel orientation axes on the hit part.
 
 <!-- source-guide -->

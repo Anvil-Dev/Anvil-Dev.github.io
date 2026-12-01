@@ -2,7 +2,7 @@
 
 Filters the block to crush with a state predicate, then specifies the resulting block state.
 
-Both input and result must provide a block; otherwise saving throws IllegalArgumentException. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/wrap/BlockCrushRecipe.java#L141)
+Both input and result must provide a block; otherwise saving throws IllegalArgumentException. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/wrap/BlockCrushRecipe.java#L141)
 
 Call `generate` from your add-on’s data provider with the current `RecipeOutput`. Data generation writes recipe `example:block_crush/guide` to `data/example/recipe/block_crush/guide.json`.
 
@@ -24,7 +24,7 @@ public final class BlockCrushRecipes {
 }
 ```
 
-The example follows a recipe from `BlockCrushRecipeLoader.blockCrush`. The caller supplies `Block input`, and `Block result` from the data generation context. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/data/recipe/BlockCrushRecipeLoader.java#L31)
+The example follows a recipe from `BlockCrushRecipeLoader.blockCrush`. The caller supplies `Block input`, and `Block result` from the data generation context. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/data/recipe/BlockCrushRecipeLoader.java#L39)
 
 | Entrypoint | Calling Convention |
 | --- | --- |

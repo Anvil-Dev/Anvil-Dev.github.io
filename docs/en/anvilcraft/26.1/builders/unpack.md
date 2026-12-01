@@ -2,7 +2,7 @@
 
 Defines the output after unpacking a packed item once. Specify the count on the output to produce multiple items.
 
-Checks the ingredient and result lists before submission. Both require at least one entry; an empty list triggers IllegalArgumentException. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/wrap/AbstractProcessRecipe.java#L397)
+Checks the ingredient and result lists before submission. Both require at least one entry; an empty list triggers IllegalArgumentException. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/wrap/AbstractProcessRecipe.java#L397)
 
 Call `generate` from your add-on’s data provider with the current `RecipeOutput`. Data generation writes recipe `example:unpack/guide` to `data/example/recipe/unpack/guide.json`.
 
@@ -26,7 +26,7 @@ public final class UnpackRecipes {
 }
 ```
 
-Implementation uses an actual recipe chain from upstream `UnpackRecipeLoader.init`. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/data/recipe/UnpackRecipeLoader.java#L38)
+Implementation uses an actual recipe chain from upstream `UnpackRecipeLoader.init`. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/data/recipe/UnpackRecipeLoader.java#L40)
 
 | Entrypoint | Calling Convention |
 | --- | --- |

@@ -2,7 +2,7 @@
 
 Routes the same base item to different smithing outputs using multiple material-and-result options.
 
-Base input must contain items, and at least one material-and-result combination must be added via options. Missing input or empty options are rejected by validate. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/frost/PermutationRecipe.java#L184)
+Base input must contain items, and at least one material-and-result combination must be added via options. Missing input or empty options are rejected by validate. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/frost/PermutationRecipe.java#L184)
 
 Call `generate` from your add-on’s data provider with the current `RecipeOutput`. Data generation writes recipe `example:permutation/guide` to `data/example/recipe/permutation/guide.json`.
 
@@ -35,7 +35,7 @@ public final class PermutationRecipes {
 }
 ```
 
-Implementation uses an actual recipe chain from upstream `PermutationRecipeLoader.init`. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/data/recipe/PermutationRecipeLoader.java#L78)
+Implementation uses an actual recipe chain from upstream `PermutationRecipeLoader.init`. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/data/recipe/PermutationRecipeLoader.java#L81)
 
 | Entrypoint | Calling Convention |
 | --- | --- |

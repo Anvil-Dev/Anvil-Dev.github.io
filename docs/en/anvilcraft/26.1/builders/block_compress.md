@@ -2,7 +2,7 @@
 
 Describes compressed materials using a list of block state predicates and replaces the target position with the result block.
 
-Provide a pair of input blocks with two input() calls and specify a non-null result. More or fewer inputs cause validate to throw IllegalArgumentException. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/wrap/BlockCompressRecipe.java#L147)
+Provide a pair of input blocks with two input() calls and specify a non-null result. More or fewer inputs cause validate to throw IllegalArgumentException. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/wrap/BlockCompressRecipe.java#L147)
 
 Call `generate` from your add-on’s data provider with the current `RecipeOutput`. Data generation writes recipe `example:block_compress/guide` to `data/example/recipe/block_compress/guide.json`.
 
@@ -20,14 +20,15 @@ import net.minecraft.world.level.block.Blocks;
 public final class BlockCompressRecipes {
     public static void generate(RecipeOutput destination) {
         BlockCompressRecipe.builder()
-                .input(Blocks.IRON_BLOCK).input(Blocks.IRON_BLOCK)
-                .result(ModBlocks.WIP_BLOCK.get())
+                    .input(Blocks.PURPUR_BLOCK)
+                    .input(ModBlocks.WIP_BLOCK.get())
+                    .result(ModBlocks.WIP_BLOCK.get())
             .save(destination, ResourceKey.create(Registries.RECIPE, Identifier.fromNamespaceAndPath("example", "block_compress/guide")));
     }
 }
 ```
 
-Implementation uses an actual recipe chain from upstream `ProceduralProcessRecipeLoader.init`. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/data/recipe/ProceduralProcessRecipeLoader.java#L245)
+Implementation uses an actual recipe chain from upstream `ProceduralProcessRecipeLoader.init`. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/data/recipe/ProceduralProcessRecipeLoader.java#L151)
 
 | Entrypoint | Calling Convention |
 | --- | --- |

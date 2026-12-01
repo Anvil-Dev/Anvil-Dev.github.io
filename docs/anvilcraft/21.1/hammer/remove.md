@@ -49,17 +49,19 @@ public class TranscendenceSmithingTableBlock extends SmithingTableBlock
 
 :::
 
-[原始文件](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/block/TranscendenceSmithingTableBlock.java)
+[原始文件](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/block/TranscendenceSmithingTableBlock.java)
 
-- [`AccelerationRingBlock` · 第 47 行](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/block/AccelerationRingBlock.java#L47)
-- [`AdvancedComparatorBlock` · 第 56 行](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/block/AdvancedComparatorBlock.java#L56)
-- [`BlockComparatorBlock` · 第 41 行](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/block/BlockComparatorBlock.java#L41)
-- [`BlockPlacerBlock` · 第 50 行](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/block/BlockPlacerBlock.java#L50)
-- [`BurningHeaterBlock` · 第 30 行](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/block/BurningHeaterBlock.java#L30)
+- [`AccelerationRingBlock` · 第 47 行](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/block/AccelerationRingBlock.java#L47)
+- [`AdvancedComparatorBlock` · 第 56 行](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/block/AdvancedComparatorBlock.java#L56)
+- [`BlockComparatorBlock` · 第 41 行](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/block/BlockComparatorBlock.java#L41)
+- [`BlockPlacerBlock` · 第 50 行](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/block/BlockPlacerBlock.java#L50)
+- [`BurningHeaterBlock` · 第 30 行](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/block/BurningHeaterBlock.java#L30)
 
 ## 接口和参数
 
 | 类型 | 声明 |
 | --- | --- |
-| `IHammerRemovable` | [Java](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/api/hammer/IHammerRemovable.java) |
-| `IHasHammerEffect` | [Java](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/api/hammer/IHasHammerEffect.java) |
+| `IHammerRemovable` | [Java](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/api/hammer/IHammerRemovable.java) |
+| `IHasHammerEffect` | [Java](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/api/hammer/IHasHammerEffect.java) |
+
+`IHasHammerEffect.axisBlockPos()` 默认返回 `renderingBlockPos()`；多方块模型从其他部件开始渲染时，可覆写该方法将轮盘选向的坐标轴固定在命中部件上。

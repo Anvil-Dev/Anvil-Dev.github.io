@@ -1,6 +1,6 @@
 # Receiving Player Interactions from Ports
 
-Port blocks and network packets dispatch clicks through `IStoragePort`. Primary click handles immediate extraction, while secondary click can handle marking, insertion, or fluids. Holding left-click triggers repeated checks, so interceptors must be safe to call repeatedly.
+Port blocks and network packets dispatch clicks through `IStoragePort`. Primary click handles immediate extraction, while secondary click can handle marking, insertion, or fluids. Holding left-click triggers repeated checks, so interceptors must be safe to call repeatedly. Fluid ports store fluid marks on `StorageFluidPortBlockEntity`: an empty fluid port participates in summaries with a 0 mB placeholder and accepts UI insertion only when marked with that fluid, and its mark can be cleared with an Anvil Hammer (sending `StoragePortUnmarkPacket`).
 
 ## Example in Source
 
@@ -87,19 +87,19 @@ public class ServerLifecycleEventListener {
 
 :::
 
-[Source file](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/event/ServerLifecycleEventListener.java)
+[Source file](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/event/ServerLifecycleEventListener.java)
 
-- [`StorageFluidPortBlockEntity` · Line 442](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/entity/StorageFluidPortBlockEntity.java#L442)
-- [`StoragePortBlockEntity` · Line 274](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/entity/StoragePortBlockEntity.java#L274)
-- [`StoragePortConsolidatorBlockEntity` · Line 215](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/entity/StoragePortConsolidatorBlockEntity.java#L215)
-- [`AbstractStoragePortBlock` · Line 95](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/logistics/storage/AbstractStoragePortBlock.java#L95)
-- [`LinkedStorageItemHandler` · Line 28](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/api/itemhandler/unlimited/LinkedStorageItemHandler.java#L28)
+- [`StorageFluidPortBlockEntity` · Line 451](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/entity/StorageFluidPortBlockEntity.java#L451)
+- [`StoragePortBlockEntity` · Line 274](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/entity/StoragePortBlockEntity.java#L274)
+- [`StoragePortConsolidatorBlockEntity` · Line 215](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/entity/StoragePortConsolidatorBlockEntity.java#L215)
+- [`AbstractStoragePortBlock` · Line 95](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/logistics/storage/AbstractStoragePortBlock.java#L95)
+- [`LinkedStorageItemHandler` · Line 28](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/api/itemhandler/unlimited/LinkedStorageItemHandler.java#L28)
 
 ## Interfaces and Parameters
 
 | Type | Declaration |
 | --- | --- |
-| `IStoragePort` | [Java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/api/IStoragePort.java) |
-| `StoragePortManager` | [Java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/api/StoragePortManager.java) |
+| `IStoragePort` | [Java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/api/IStoragePort.java) |
+| `StoragePortManager` | [Java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/api/StoragePortManager.java) |
 
 <!-- source-guide -->

@@ -35,25 +35,25 @@
 }
 ```
 
-[包含全部条目的文件](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/resources/data/anvilcraft/stellar_event_profiles.json)
+[包含全部条目的文件](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/resources/data/anvilcraft/stellar_event_profiles.json)
 
 ## StellarEventProfile
 
 | 字段 | JSON 类型或解码器 | 必填与默认值 | 用途 |
 | --- | --- | --- | --- |
-| `profileId` | 字符串 | 必填 | 事件曲线的唯一 ID [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarEventProfile.java#L65) |
-| `precursorTicks` | 整数 | 必填 | 前兆阶段 tick 数 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarEventProfile.java#L66) |
-| `collapseTicks` | 整数 | 必填 | 坍缩阶段 tick 数 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarEventProfile.java#L67) |
-| `ejectaTicks` | 整数 | 必填 | 抛射阶段 tick 数 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarEventProfile.java#L68) |
-| `fadeTicks` | 整数 | 必填 | 衰退阶段 tick 数 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarEventProfile.java#L69) |
-| `coreRadiusCurve` | 数值数组 | 必填 | 核心半径曲线采样 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarEventProfile.java#L70) |
-| `ejectaRadiusCurve` | 数值数组 | 必填 | 抛射物半径曲线采样 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarEventProfile.java#L71) |
-| `peakEmission` | 数值 | 必填 | 峰值发光强度 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarEventProfile.java#L72) |
-| `palette` | 整数数组 | 必填 | 颜色值数组 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarEventProfile.java#L73) |
-| `shellCount` | 整数 | 必填 | 壳层数量 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarEventProfile.java#L74) |
-| `rayCount` | 整数 | 必填 | 射线数量 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarEventProfile.java#L75) |
-| `rayLength` | 数值 | 必填 | 射线长度 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarEventProfile.java#L76) |
-| `asymmetry` | 数值 | 必填 | 不对称程度 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarEventProfile.java#L77) |
-| `remnantKind` | `RemnantKind.CODEC` | 必填 | 事件留下的遗骸类型 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarEventProfile.java#L78) |
+| `profileId` | 字符串 | 必填 | 事件曲线的唯一 ID [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarEventProfile.java#L65) |
+| `precursorTicks` | 整数 | 必填 | 前兆阶段 tick 数 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarEventProfile.java#L66) |
+| `collapseTicks` | 整数 | 必填 | 坍缩阶段 tick 数 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarEventProfile.java#L67) |
+| `ejectaTicks` | 整数 | 必填 | 抛射阶段 tick 数 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarEventProfile.java#L68) |
+| `fadeTicks` | 整数 | 必填 | 衰退阶段 tick 数 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarEventProfile.java#L69) |
+| `coreRadiusCurve` | 数值数组 | 必填 | 核心半径曲线采样 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarEventProfile.java#L70) |
+| `ejectaRadiusCurve` | 数值数组 | 必填 | 抛射物半径曲线采样 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarEventProfile.java#L71) |
+| `peakEmission` | 数值 | 必填 | 峰值发光强度 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarEventProfile.java#L72) |
+| `palette` | 整数数组 | 必填 | 颜色值数组 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarEventProfile.java#L73) |
+| `shellCount` | 整数 | 必填 | 壳层数量 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarEventProfile.java#L74) |
+| `rayCount` | 整数 | 必填 | 射线数量 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarEventProfile.java#L75) |
+| `rayLength` | 数值 | 必填 | 射线长度 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarEventProfile.java#L76) |
+| `asymmetry` | 数值 | 必填 | 不对称程度 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarEventProfile.java#L77) |
+| `remnantKind` | `RemnantKind.CODEC` | 必填 | 事件留下的遗骸类型 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarEventProfile.java#L78) |
 
-[StellarTrackLibrary.java](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTrackLibrary.java)
+[StellarTrackLibrary.java](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTrackLibrary.java)

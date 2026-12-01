@@ -35,4 +35,4 @@ public final class SandstonePress {
 
 Multiple behaviors can match the same block. `findMatching` generates a read-only list ordered by registration order from the registry each time. If a stonecutter is below, the break branch may return early. In-world recipes usually run before behaviors, and a behavior's return value cannot undo recipe results already produced.
 
-[Behavior interface](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/api/anvil/IAnvilBehavior.java) · [Landing call site](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/event/anvil/AnvilEventListener.java)
+[Behavior interface](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/api/anvil/IAnvilBehavior.java) · [Landing call site](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/event/anvil/AnvilEventListener.java)

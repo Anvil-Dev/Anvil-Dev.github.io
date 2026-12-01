@@ -2,7 +2,7 @@
 
 Dependencies, runtime extension interfaces, and data formats for AnvilCraft add-on mods.
 
-This documentation corresponds to the Minecraft 26.1 series, upstream branch `dev/26.1/1.6`. [View source commit](https://github.com/Anvil-Dev/AnvilCraft/tree/7ac05a76988c98454c0384513fcab44d9da4cf88)
+This documentation corresponds to the Minecraft 26.1 series, upstream branch `releases/26.1/1.6`. [View source commit](https://github.com/Anvil-Dev/AnvilCraft/tree/a299a803757a6e0a241339501c1bf48ff59a41e4)
 
 ## Start Here
 

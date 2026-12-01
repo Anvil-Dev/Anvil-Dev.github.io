@@ -36,7 +36,7 @@ File path: `data/anvilcraft/anvillib/definitions/fluid_tank.json`.
 }
 ```
 
-[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/generated/resources/data/anvilcraft/anvillib/definitions/fluid_tank.json)
+[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/generated/resources/data/anvilcraft/anvillib/definitions/fluid_tank.json)
 
 | Root Field Used in This File | Value Type in Example | Meaning |
 | --- | --- | --- |
@@ -57,7 +57,7 @@ File path: `data/anvilcraft/anvillib/function/double.json`.
 }
 ```
 
-[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/generated/resources/data/anvilcraft/anvillib/function/double.json)
+[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/generated/resources/data/anvilcraft/anvillib/function/double.json)
 
 | Root Field Used in This File | Value Type in Example | Meaning |
 | --- | --- | --- |

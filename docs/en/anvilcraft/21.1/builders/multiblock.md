@@ -2,7 +2,7 @@
 
 Describes the input structure with a layered character grid, where each non-empty symbol matches blocks through the mapping table.
 
-Provide at least one valid pattern and specify a result. A null result or empty pattern throws IllegalArgumentException on save. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/recipe/multiblock/MultiblockBuilder.java#L73)
+Provide at least one valid pattern and specify a result. A null result or empty pattern throws IllegalArgumentException on save. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/recipe/multiblock/MultiblockBuilder.java#L73)
 
 Call `generate` from your add-on’s data provider with the current `RecipeOutput`. Data generation writes recipe `example:multiblock/guide` to `data/example/recipe/multiblock/guide.json`.
 
@@ -13,6 +13,7 @@ import dev.dubhe.anvilcraft.recipe.multiblock.MultiblockRecipe;
 import net.minecraft.data.recipes.RecipeOutput;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.level.block.Blocks;
+import net.neoforged.neoforge.common.Tags;
 
 public final class MultiblockRecipes {
     public static void generate(RecipeOutput destination) {
@@ -20,13 +21,13 @@ public final class MultiblockRecipes {
             .layer("AAA", "AAA", "AAA")
             .layer("AAA", "AAA", "AAA")
             .layer("AAA", "AAA", "AAA")
-            .symbol('A', Blocks.COAL_BLOCK)
+            .symbol('A', Tags.Blocks.STORAGE_BLOCKS_COAL)
             .save(destination, ResourceLocation.fromNamespaceAndPath("example", "multiblock/guide"));
     }
 }
 ```
 
-Implementation uses an actual recipe chain from upstream `MultiBlockRecipeLoader.init`. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/data/recipe/MultiBlockRecipeLoader.java#L100)
+Implementation uses an actual recipe chain from upstream `MultiBlockRecipeLoader.init`. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/data/recipe/MultiBlockRecipeLoader.java#L101)
 
 | Entrypoint | Calling Convention |
 | --- | --- |

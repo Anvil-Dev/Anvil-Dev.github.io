@@ -2,7 +2,7 @@
 
 如果想给附属物品加一行操作说明，订阅 `NeoForge.EVENT_BUS` 上的这个事件就行。进入 `ItemStack.addDetailsToTooltip` 时会发布该事件，监听器通过 `getBuilder().accept(Component)` 追加一行提示，原版后续明细还会继续构建。事件里能拿到当前的 `ItemStack`、`TooltipContext`、`TooltipDisplay` 和 `TooltipFlag`；注意 `getPlayer()` 可能为空（比如没有玩家上下文的提示预览）。
 
-建议先按物品和显示条件过滤，再生成文本。构建提示时可能会重复进入这个方法，所以持久化修改不要放在这里做。该事件不能取消，传入的 `Consumer` 也只用来逐行追加文本。[原版方法注入点](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/mixin/ItemStackMixin.java) · [内置追加器](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/event/TooltipEventListener.java)
+建议先按物品和显示条件过滤，再生成文本。构建提示时可能会重复进入这个方法，所以持久化修改不要放在这里做。该事件不能取消，传入的 `Consumer` 也只用来逐行追加文本。[原版方法注入点](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/mixin/ItemStackMixin.java) · [内置追加器](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/event/TooltipEventListener.java)
 
 ## 给指南针加一行操作提示
 
@@ -32,4 +32,4 @@ public final class CompassHint {
 
 | 事件类型 | 创建位置 |
 | --- | --- |
-| `AppendCustomHoverTextEvent` | [`ItemStackMixin:107`](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/mixin/ItemStackMixin.java#L107) |
+| `AppendCustomHoverTextEvent` | [`ItemStackMixin:107`](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/mixin/ItemStackMixin.java#L107) |

@@ -20,11 +20,11 @@ public final class FishTankDamage {
 }
 ```
 
-This event group is defined in [`FishTankEvent.java`](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/api/event/FishTankEvent.java).
+This event group is defined in [`FishTankEvent.java`](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/api/event/FishTankEvent.java).
 
 | Event Type | Construction Site |
 | --- | --- |
 | `FishTankEvent` | No direct construction call site under this name in this commit |
-| `FishTankEvent.ServerTick` | [`FishTankBlockEntity:386`](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/block/entity/FishTankBlockEntity.java#L386) |
-| `FishTankEvent.EntityInside` | [`FishTankBlock:190`](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/block/FishTankBlock.java#L190) |
-| `FishTankEvent.FluidDamage` | [`FishTankBlockEntity:994`](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/block/entity/FishTankBlockEntity.java#L994) |
+| `FishTankEvent.ServerTick` | [`FishTankBlockEntity:407`](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/block/entity/FishTankBlockEntity.java#L407) |
+| `FishTankEvent.EntityInside` | [`FishTankBlock:191`](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/block/FishTankBlock.java#L191) |
+| `FishTankEvent.FluidDamage` | [`FishTankBlockEntity:1041`](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/block/entity/FishTankBlockEntity.java#L1041) |

@@ -30,7 +30,7 @@
 }
 ```
 
-[内置配方原文件](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/generated/resources/data/anvilcraft/recipe/charged_neutronium_ingot.json)
+[内置配方原文件](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/generated/resources/data/anvilcraft/recipe/charged_neutronium_ingot.json)
 
 ## 字段与取值
 
@@ -38,4 +38,4 @@
 
 底层使用原版有序合成序列化器。`pattern`（必填，字符串数组）按行给出形状，空格代表空槽。`key`（必填，对象）把每个非空字符映射为原料。`result`（必填，物品栈）指定产物。`group`（字符串，默认为空）、`category`（字符串，默认 `misc`）、`show_notification`（布尔值，默认 `true`）控制配方书表现。
 
-[配方实现与匹配规则](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/recipe/NeutroniumChargingRecipe.java)
+[配方实现与匹配规则](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/recipe/NeutroniumChargingRecipe.java)

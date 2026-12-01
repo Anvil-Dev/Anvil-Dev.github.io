@@ -31,3 +31,7 @@ public final class InfiniteInlet {
 | `FluidStackResourceHandler([int capacity])` | 单槽事务型储罐。无参使用一桶容量；变更参与传入的 `TransactionContext`。 |
 | `CapacityModifiableFluidHandler.setCapacity(int)` | 直接改写槽容量，调用方要处理缩容后原有存量，方法本身不会截断。 |
 | `IFluidResourceHandlerHolder.getFluidHandler(): ResourceHandler<FluidResource>` | 取持有者的处理器。端点对外还要在正确面暴露对应的 NeoForge 能力。 |
+| `FluidItemRegistryAccess.get(): HolderLookup.Provider` | 按服务端优先、客户端当前世界回退的顺序获取注册表访问器，在数据生成阶段等无世界上下文时返回 `null`。 |
+| `FluidTankItemHandler(ItemAccess)` | 继承 `ItemAccessResourceHandler<FluidResource>`，为物品形态的流体储罐提供单槽流体能力。 |
+| `LargeFluidTankItemHandler(ItemAccess)` | 继承 `ItemAccessResourceHandler<FluidResource>`，按多流体槽位为物品形态的大型流体储罐提供流体能力。 |
+| `StorageFluidPortItemHandler(ItemAccess)` | 继承 `ItemAccessResourceHandler<FluidResource>`，按单槽端口容量为物品形态的仓储流体端口提供流体能力。 |

@@ -32,7 +32,7 @@
         "blocks": "anvilcraft:cursed_gold_block"
       },
       "A": {
-        "blocks": "minecraft:iron_chain",
+        "blocks": "#c:chains",
         "properties": [
           {
             "axis": "x"
@@ -40,7 +40,7 @@
         ]
       },
       "B": {
-        "blocks": "minecraft:iron_chain",
+        "blocks": "#c:chains",
         "properties": [
           {
             "axis": "z"
@@ -51,7 +51,7 @@
         "blocks": "minecraft:soul_fire"
       },
       "D": {
-        "blocks": "minecraft:iron_chain",
+        "blocks": "#c:chains",
         "properties": [
           {
             "axis": "y"
@@ -108,7 +108,7 @@
 }
 ```
 
-[内置配方原文件](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/generated/resources/data/anvilcraft/recipe/multiblock_conversion/spawner.json)
+[内置配方原文件](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/generated/resources/data/anvilcraft/recipe/multiblock_conversion/spawner.json)
 
 ## 字段与取值
 
@@ -118,15 +118,15 @@
 
 | 字段 | JSON 类型或解码器 | 必填与默认值 | 用途 |
 | --- | --- | --- | --- |
-| `inputPattern` | `MultiblockUtil.DEFINITION_CODEC` | 必填 | 输入结构 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/multiblock/MultiblockConversionRecipe.java#L498) |
-| `outputPattern` | `MultiblockUtil.DEFINITION_CODEC` | 必填 | 输出结构 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/multiblock/MultiblockConversionRecipe.java#L500) |
-| `modifySpawnerAction` | `ModifySpawnerAction.CODEC` | 可省略 | 迁移刷怪笼的相对位置 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/multiblock/MultiblockConversionRecipe.java#L502) |
+| `inputPattern` | `MultiblockUtil.DEFINITION_CODEC` | 必填 | 输入结构 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/multiblock/MultiblockConversionRecipe.java#L498) |
+| `outputPattern` | `MultiblockUtil.DEFINITION_CODEC` | 必填 | 输出结构 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/multiblock/MultiblockConversionRecipe.java#L500) |
+| `modifySpawnerAction` | `ModifySpawnerAction.CODEC` | 可省略 | 迁移刷怪笼的相对位置 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/multiblock/MultiblockConversionRecipe.java#L502) |
 
 ### ModifySpawnerAction
 
 | 字段 | JSON 类型或解码器 | 必填与默认值 | 用途 |
 | --- | --- | --- | --- |
-| `fromPos` | 三整数坐标 | 必填 | 源刷怪笼相对坐标 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/multiblock/ModifySpawnerAction.java#L13) |
-| `toPos` | 三整数坐标 | 必填 | 目标刷怪笼相对坐标 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/multiblock/ModifySpawnerAction.java#L14) |
+| `fromPos` | 三整数坐标 | 必填 | 源刷怪笼相对坐标 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/multiblock/ModifySpawnerAction.java#L13) |
+| `toPos` | 三整数坐标 | 必填 | 目标刷怪笼相对坐标 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/multiblock/ModifySpawnerAction.java#L14) |
 
-[配方实现与匹配规则](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/multiblock/MultiblockConversionRecipe.java)
+[配方实现与匹配规则](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/multiblock/MultiblockConversionRecipe.java)

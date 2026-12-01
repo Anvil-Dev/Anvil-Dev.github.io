@@ -35,4 +35,4 @@ public final class CelestialSearchConsole {
 | `isSearchFailed()`、`isPowerInsufficient()` | 两个布尔值区分“没有匹配”和“供电不足”。供电判断要求有电网，并且输入需求为零或电网在工作。途中失电会终止搜索并解除锁定。 |
 | `getCelestialBodyData()` | 无目标时返回 `null`，结束时再取。常规匹配会读取四槽计数，插入的快照/特殊种子还有各自的匹配路径。 |
 
-启动时会复制种子物品、组件和快照。完成时会核对种子栈，当中途更换物品或组件，旧种子的快照和专用匹配依据会被清除。存档卸载和 UI 的更新交给砧体原有生命周期处理，附属工具不应额外驱动一次 `serverTick()`。[搜索控制器](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/block/entity/CfaSearchController.java) · [砧体入口](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/block/entity/CelestialForgingAnvilBlockEntity.java)
+启动时会复制种子物品、组件和快照。完成时会核对种子栈，当中途更换物品或组件，旧种子的快照和专用匹配依据会被清除。存档卸载和 UI 的更新交给砧体原有生命周期处理，附属工具不应额外驱动一次 `serverTick()`。[搜索控制器](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/block/entity/CfaSearchController.java) · [砧体入口](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/block/entity/CelestialForgingAnvilBlockEntity.java)

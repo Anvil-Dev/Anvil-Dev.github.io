@@ -2,7 +2,7 @@
 
 Filters the block to crush with a state predicate, then specifies the resulting block state.
 
-Both input and result must provide a block; otherwise saving throws IllegalArgumentException. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/wrap/BlockCrushRecipe.java#L178)
+Both input and result must provide a block; otherwise saving throws IllegalArgumentException. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/wrap/BlockCrushRecipe.java#L178)
 
 Call `generate` from your add-on’s data provider with the current `RecipeOutput`. Data generation writes recipe `example:block_crush/guide` to `data/example/recipe/block_crush/guide.json`.
 
@@ -12,17 +12,18 @@ package dev.example.recipebuild;
 import dev.dubhe.anvilcraft.recipe.anvil.wrap.BlockCrushRecipe;
 import net.minecraft.data.recipes.RecipeOutput;
 import net.minecraft.resources.ResourceLocation;
-import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.Blocks;
+import net.neoforged.neoforge.common.Tags;
 
 public final class BlockCrushRecipes {
-    public static void generate(RecipeOutput destination, Block input, Block result) {
-        BlockCrushRecipe.builder().input(input).result(result)
+    public static void generate(RecipeOutput destination) {
+        BlockCrushRecipe.builder().input(Tags.Blocks.GRAVELS).result(Blocks.SAND)
             .save(destination, ResourceLocation.fromNamespaceAndPath("example", "block_crush/guide"));
     }
 }
 ```
 
-The example follows a recipe from `BlockCrushRecipeLoader.blockCrush`. The caller supplies `Block input`, and `Block result` from the data generation context. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/data/recipe/BlockCrushRecipeLoader.java#L31)
+Implementation uses an actual recipe chain from upstream `BlockCrushRecipeLoader.init`. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/data/recipe/BlockCrushRecipeLoader.java#L13)
 
 | Entrypoint | Calling Convention |
 | --- | --- |

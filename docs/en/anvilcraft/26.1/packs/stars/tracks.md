@@ -77,60 +77,60 @@ The resource location is `data/anvilcraft/stellar_tracks.json`. The resource man
 }
 ```
 
-[File containing all entries](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/resources/data/anvilcraft/stellar_tracks.json)
+[File containing all entries](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/resources/data/anvilcraft/stellar_tracks.json)
 
 ## StellarTrack
 
 | Field | JSON Type or Codec | Required & Default | Purpose |
 | --- | --- | --- | --- |
-| `trackId` | String | Required | Track ID [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTrack.java#L18) |
-| `surfaceClassFamily` | String | Optional, default `""` | Surface class family [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTrack.java#L19) |
-| `phaseNodes` | `PhaseNode.CODEC` array | Required | Phase nodes traversed in order [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTrack.java#L20) |
-| `terminalProfile` | String | Optional, default `""` | Terminal event profile ID [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTrack.java#L21) |
-| `definition` | `StellarTrackDefinition.CODEC` | Required | Track entries and terminal body [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTrack.java#L22) |
+| `trackId` | String | Required | Track ID [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTrack.java#L18) |
+| `surfaceClassFamily` | String | Optional, default `""` | Surface class family [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTrack.java#L19) |
+| `phaseNodes` | `PhaseNode.CODEC` array | Required | Phase nodes traversed in order [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTrack.java#L20) |
+| `terminalProfile` | String | Optional, default `""` | Terminal event profile ID [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTrack.java#L21) |
+| `definition` | `StellarTrackDefinition.CODEC` | Required | Track entries and terminal body [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTrack.java#L22) |
 
 ## StellarTrackDefinition
 
 | Field | JSON Type or Codec | Required & Default | Purpose |
 | --- | --- | --- | --- |
-| `version` | Integer `3 to 3` | Required | Schema version of this track definition [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTrackDefinition.java#L14) |
-| `massAnvils` | Integer `41 to 64` | Required | Mass in anvils [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTrackDefinition.java#L15) |
-| `startingNodes` | String-to-string object | Required | Map from surface class to entry node ID [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTrackDefinition.java#L16) |
-| `terminal` | `StellarTerminal.CODEC` | Required | Body left after evolution completes [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTrackDefinition.java#L18) |
-| `metallicity` | `StellarMetallicity.CODEC` | Optional, default `StellarMetallicity.DEFAULT` | Metallicity range and scale [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTrackDefinition.java#L19) |
+| `version` | Integer `3 to 3` | Required | Schema version of this track definition [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTrackDefinition.java#L14) |
+| `massAnvils` | Integer `41 to 64` | Required | Mass in anvils [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTrackDefinition.java#L15) |
+| `startingNodes` | String-to-string object | Required | Map from surface class to entry node ID [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTrackDefinition.java#L16) |
+| `terminal` | `StellarTerminal.CODEC` | Required | Body left after evolution completes [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTrackDefinition.java#L18) |
+| `metallicity` | `StellarMetallicity.CODEC` | Optional, default `StellarMetallicity.DEFAULT` | Metallicity range and scale [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTrackDefinition.java#L19) |
 
 ## StellarTerminal
 
 | Field | JSON Type or Codec | Required & Default | Purpose |
 | --- | --- | --- | --- |
-| `kind` | `Kind.CODEC` | Required | Terminal kind [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTerminal.java#L10) |
-| `massAnvils` | Integer `0 to 64` | Required | Mass in anvils [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTerminal.java#L11) |
-| `solarMass` | Number `0 to 181` | Required | Mass in solar masses [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTerminal.java#L12) |
-| `size` | Integer `1 to 64` | Required | Size [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTerminal.java#L13) |
+| `kind` | `Kind.CODEC` | Required | Terminal kind [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTerminal.java#L10) |
+| `massAnvils` | Integer `0 to 64` | Required | Mass in anvils [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTerminal.java#L11) |
+| `solarMass` | Number `0 to 181` | Required | Mass in solar masses [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTerminal.java#L12) |
+| `size` | Integer `1 to 64` | Required | Size [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTerminal.java#L13) |
 
 ## PhaseNode
 
 | Field | JSON Type or Codec | Required & Default | Purpose |
 | --- | --- | --- | --- |
-| `phaseId` | `StellarEvolutionPhase.CODEC` | Required | Evolution phase identifier [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/PhaseNode.java#L24) |
-| `durationWeight` | Number | Required | Relative duration of this phase [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/PhaseNode.java#L25) |
-| `radius` | Number | Required | Radius parameter [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/PhaseNode.java#L26) |
-| `temperature` | Number | Required | Temperature parameter [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/PhaseNode.java#L27) |
-| `luminosity` | Number | Required | Luminosity [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/PhaseNode.java#L28) |
-| `envelopeFraction` | Number | Required | Envelope fraction [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/PhaseNode.java#L29) |
-| `pulsationAmplitude` | Number | Required | Pulsation amplitude [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/PhaseNode.java#L30) |
-| `pulsationFrequency` | Number | Required | Pulsation frequency [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/PhaseNode.java#L31) |
-| `surfaceStyle` | String | Optional, default `"default"` | Surface style [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/PhaseNode.java#L32) |
-| `eventProfileId` | String | Optional, default `""` | Referenced event profile ID [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/PhaseNode.java#L33) |
-| `nodeId` | String | Required | Node ID within the same track [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/PhaseNode.java#L34) |
-| `dynamics` | `StellarNodeDynamics.CODEC` | Required | Dynamic control points and pulse behavior [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/PhaseNode.java#L35) |
+| `phaseId` | `StellarEvolutionPhase.CODEC` | Required | Evolution phase identifier [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/PhaseNode.java#L24) |
+| `durationWeight` | Number | Required | Relative duration of this phase [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/PhaseNode.java#L25) |
+| `radius` | Number | Required | Radius parameter [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/PhaseNode.java#L26) |
+| `temperature` | Number | Required | Temperature parameter [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/PhaseNode.java#L27) |
+| `luminosity` | Number | Required | Luminosity [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/PhaseNode.java#L28) |
+| `envelopeFraction` | Number | Required | Envelope fraction [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/PhaseNode.java#L29) |
+| `pulsationAmplitude` | Number | Required | Pulsation amplitude [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/PhaseNode.java#L30) |
+| `pulsationFrequency` | Number | Required | Pulsation frequency [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/PhaseNode.java#L31) |
+| `surfaceStyle` | String | Optional, default `"default"` | Surface style [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/PhaseNode.java#L32) |
+| `eventProfileId` | String | Optional, default `""` | Referenced event profile ID [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/PhaseNode.java#L33) |
+| `nodeId` | String | Required | Node ID within the same track [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/PhaseNode.java#L34) |
+| `dynamics` | `StellarNodeDynamics.CODEC` | Required | Dynamic control points and pulse behavior [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/PhaseNode.java#L35) |
 
 ## StellarMetallicity
 
 | Field | JSON Type or Codec | Required & Default | Purpose |
 | --- | --- | --- | --- |
-| `minimum` | Number `0.001 to 10` | Optional, default `0.1` | Minimum allowed value [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarMetallicity.java#L12) |
-| `maximum` | Number `0.001 to 10` | Optional, default `2.5` | Maximum allowed value [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarMetallicity.java#L13) |
-| `solarZ` | Number `0.001 to 0.1` | Optional, default `0.014` | Solar metallicity reference value [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarMetallicity.java#L14) |
+| `minimum` | Number `0.001 to 10` | Optional, default `0.1` | Minimum allowed value [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarMetallicity.java#L12) |
+| `maximum` | Number `0.001 to 10` | Optional, default `2.5` | Maximum allowed value [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarMetallicity.java#L13) |
+| `solarZ` | Number `0.001 to 0.1` | Optional, default `0.014` | Solar metallicity reference value [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarMetallicity.java#L14) |
 
-[StellarTrackLibrary.java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTrackLibrary.java)
+[StellarTrackLibrary.java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTrackLibrary.java)

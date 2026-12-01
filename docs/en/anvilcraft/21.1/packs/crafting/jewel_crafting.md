@@ -11,7 +11,7 @@ Create `data/example/recipe/jewel_crafting/example.json` in your data pack. The 
   "type": "anvilcraft:jewel_crafting",
   "ingredients": [
     {
-      "item": "anvilcraft:silver_ingot"
+      "tag": "c:ingots/silver"
     },
     {
       "item": "minecraft:anvil"
@@ -24,7 +24,7 @@ Create `data/example/recipe/jewel_crafting/example.json` in your data pack. The 
 }
 ```
 
-[Built-in recipe source](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/generated/resources/data/anvilcraft/recipe/jewel_crafting/anvil_amulet.json)
+[Built-in recipe source](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/generated/resources/data/anvilcraft/recipe/jewel_crafting/anvil_amulet.json)
 
 ## Fields & Values
 
@@ -34,9 +34,9 @@ The ingredient list can contain up to 256 items.
 
 | Field | JSON Type or Codec | Required & Default | Purpose |
 | --- | --- | --- | --- |
-| `neoforge:conditions` | Load condition array | Optional, default `[]` | Condition list evaluated by NeoForge on load [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/recipe/JewelCraftingRecipe.java#L134) |
-| `result` | Item stack object | Required | Result used after recipe completion [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/recipe/JewelCraftingRecipe.java#L139) |
-| `has_vanishing_curse` | Boolean | Optional, default `true` | Whether the output carries Curse of Vanishing [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/recipe/JewelCraftingRecipe.java#L142) |
-| `ingredients` | `Ingredient.CODEC` array | Required | List of ingredients participating in matching [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/recipe/JewelCraftingRecipe.java#L136) |
+| `neoforge:conditions` | Load condition array | Optional, default `[]` | Condition list evaluated by NeoForge on load [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/recipe/JewelCraftingRecipe.java#L134) |
+| `result` | Item stack object | Required | Result used after recipe completion [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/recipe/JewelCraftingRecipe.java#L139) |
+| `has_vanishing_curse` | Boolean | Optional, default `true` | Whether the output carries Curse of Vanishing [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/recipe/JewelCraftingRecipe.java#L142) |
+| `ingredients` | `Ingredient.CODEC` array | Required | List of ingredients participating in matching [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/recipe/JewelCraftingRecipe.java#L136) |
 
-[Recipe implementation & matching rules](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/recipe/JewelCraftingRecipe.java)
+[Recipe implementation & matching rules](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/recipe/JewelCraftingRecipe.java)

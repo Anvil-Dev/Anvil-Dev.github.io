@@ -32,7 +32,7 @@ Create `data/example/recipe/multiblock_conversion/example.json` in your data pac
         "blocks": "anvilcraft:cursed_gold_block"
       },
       "A": {
-        "blocks": "minecraft:chain",
+        "blocks": "#c:chains",
         "properties": [
           {
             "axis": "x"
@@ -40,7 +40,7 @@ Create `data/example/recipe/multiblock_conversion/example.json` in your data pac
         ]
       },
       "B": {
-        "blocks": "minecraft:chain",
+        "blocks": "#c:chains",
         "properties": [
           {
             "axis": "z"
@@ -51,7 +51,7 @@ Create `data/example/recipe/multiblock_conversion/example.json` in your data pac
         "blocks": "minecraft:soul_fire"
       },
       "D": {
-        "blocks": "minecraft:chain",
+        "blocks": "#c:chains",
         "properties": [
           {
             "axis": "y"
@@ -114,7 +114,7 @@ Create `data/example/recipe/multiblock_conversion/example.json` in your data pac
 }
 ```
 
-[Built-in recipe source](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/generated/resources/data/anvilcraft/recipe/multiblock_conversion/spawner.json)
+[Built-in recipe source](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/generated/resources/data/anvilcraft/recipe/multiblock_conversion/spawner.json)
 
 ## Fields & Values
 
@@ -122,15 +122,15 @@ Set the required `type` field on the root object to `anvilcraft:multiblock_conve
 
 | Field | JSON Type or Codec | Required & Default | Purpose |
 | --- | --- | --- | --- |
-| `inputPattern` | `MultiblockDefinition.CODEC` | Required | Input structure [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/recipe/multiblock/MultiblockConversionRecipe.java#L470) |
-| `outputPattern` | `MultiblockDefinition.CODEC` | Required | Output structure [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/recipe/multiblock/MultiblockConversionRecipe.java#L472) |
-| `modifySpawnerAction` | `ModifySpawnerAction.CODEC` | Optional | Relative positions for migrating spawners [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/recipe/multiblock/MultiblockConversionRecipe.java#L474) |
+| `inputPattern` | `MultiblockDefinition.CODEC` | Required | Input structure [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/recipe/multiblock/MultiblockConversionRecipe.java#L470) |
+| `outputPattern` | `MultiblockDefinition.CODEC` | Required | Output structure [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/recipe/multiblock/MultiblockConversionRecipe.java#L472) |
+| `modifySpawnerAction` | `ModifySpawnerAction.CODEC` | Optional | Relative positions for migrating spawners [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/recipe/multiblock/MultiblockConversionRecipe.java#L474) |
 
 ### ModifySpawnerAction
 
 | Field | JSON Type or Codec | Required & Default | Purpose |
 | --- | --- | --- | --- |
-| `fromPos` | 3-integer coordinates | Required | Source spawner relative coordinates [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/recipe/multiblock/ModifySpawnerAction.java#L13) |
-| `toPos` | 3-integer coordinates | Required | Target spawner relative coordinates [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/recipe/multiblock/ModifySpawnerAction.java#L14) |
+| `fromPos` | 3-integer coordinates | Required | Source spawner relative coordinates [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/recipe/multiblock/ModifySpawnerAction.java#L13) |
+| `toPos` | 3-integer coordinates | Required | Target spawner relative coordinates [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/recipe/multiblock/ModifySpawnerAction.java#L14) |
 
-[Recipe implementation & matching rules](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/recipe/multiblock/MultiblockConversionRecipe.java)
+[Recipe implementation & matching rules](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/recipe/multiblock/MultiblockConversionRecipe.java)

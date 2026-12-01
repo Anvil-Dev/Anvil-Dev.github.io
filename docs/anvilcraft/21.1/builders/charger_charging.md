@@ -2,7 +2,7 @@
 
 为一个输入物品指定充放电功率和耗时。负功率用于充电，正功率用于放电。功率以 kW 计，时间以 tick 计。
 
-必须设置原料与结果。power 为负数代表充电、为正数代表放电，零功率会抛异常；time 以 tick 计，必须大于零。 [构建器校验](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/recipe/ChargerChargingRecipe.java#L178)
+必须设置原料与结果。power 为负数代表充电、为正数代表放电，零功率会抛异常；time 以 tick 计，必须大于零。 [构建器校验](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/recipe/ChargerChargingRecipe.java#L178)
 
 在附属模组的数据生成提供器中调用 `generate`，传入当前 `RecipeOutput`。运行数据生成后，配方 ID 为 `example:charger_charging/guide`，文件位于 `data/example/recipe/charger_charging/guide.json`。
 
@@ -13,12 +13,12 @@ import dev.dubhe.anvilcraft.init.item.ModItems;
 import dev.dubhe.anvilcraft.recipe.ChargerChargingRecipe;
 import net.minecraft.data.recipes.RecipeOutput;
 import net.minecraft.resources.ResourceLocation;
-import net.minecraft.world.item.Items;
+import net.neoforged.neoforge.common.Tags;
 
 public final class ChargerChargingRecipes {
     public static void generate(RecipeOutput destination) {
         ChargerChargingRecipe.builder()
-            .requires(Items.IRON_INGOT)
+            .requires(Tags.Items.INGOTS_IRON)
             .result(ModItems.MAGNET_INGOT)
             .power(-4)
             .time(20 * 2)
@@ -27,7 +27,7 @@ public final class ChargerChargingRecipes {
 }
 ```
 
-实现采用上游 `ChargerChargingRecipeLoader.init` 中的一条实际配方链。 [原始配方调用](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/data/recipe/ChargerChargingRecipeLoader.java#L13)
+实现采用上游 `ChargerChargingRecipeLoader.init` 中的一条实际配方链。 [原始配方调用](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/data/recipe/ChargerChargingRecipeLoader.java#L13)
 
 | 入口 | 调用约定 |
 | --- | --- |

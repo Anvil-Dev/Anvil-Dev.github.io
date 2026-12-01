@@ -4,13 +4,13 @@
 
 ## Example in Source
 
-- [`EntityMixin` · Line 330](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/mixin/EntityMixin.java#L330)
-- [`PortalConversionRecipe` · Line 45](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/PortalConversionRecipe.java#L45)
+- [`EntityMixin` · Line 330](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/mixin/EntityMixin.java#L330)
+- [`PortalConversionRecipe` · Line 45](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/PortalConversionRecipe.java#L45)
 
 ## Interfaces and Parameters
 
 | Type | Declaration |
 | --- | --- |
-| `PortalType` | [Java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/api/portal/PortalType.java) |
+| `PortalType` | [Java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/api/portal/PortalType.java) |
 
 <!-- source-guide -->

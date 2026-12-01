@@ -2,7 +2,7 @@
 
 Sequential assembly can pair material blocks with processing blocks. Input and output offsets are both relative to one block below the impact point.
 
-The input block list must have at least one entry, and result must be non-null. Both constraints are checked in validate. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/wrap/BlockProcessingRecipe.java#L132)
+The input block list must have at least one entry, and result must be non-null. Both constraints are checked in validate. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/wrap/BlockProcessingRecipe.java#L132)
 
 Call `generate` from your add-on’s data provider with the current `RecipeOutput`. Data generation writes recipe `example:block_processing/guide` to `data/example/recipe/block_processing/guide.json`.
 
@@ -26,7 +26,7 @@ public final class BlockProcessingRecipes {
 }
 ```
 
-Implementation uses an actual recipe chain from upstream `ProceduralProcessRecipeLoader.init`. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/data/recipe/ProceduralProcessRecipeLoader.java#L212)
+Implementation uses an actual recipe chain from upstream `ProceduralProcessRecipeLoader.init`. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/data/recipe/ProceduralProcessRecipeLoader.java#L219)
 
 | Entrypoint | Calling Convention |
 | --- | --- |

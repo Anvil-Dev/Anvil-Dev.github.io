@@ -2,7 +2,7 @@
 
 To add a line of usage instructions to an add-on item, subscribe to this event on `NeoForge.EVENT_BUS`. It is posted upon entering `ItemStack.addDetailsToTooltip`; listeners append a tooltip line via `getBuilder().accept(Component)`, and vanilla's subsequent details continue to be built. The event provides the current `ItemStack`, `TooltipContext`, `TooltipDisplay`, and `TooltipFlag`; note that `getPlayer()` may be null (such as in tooltip previews without a player context).
 
-Filter by item and display conditions before generating text. This method may be called repeatedly when building tooltips, so avoid persistent mutations here. The event is not cancelable, and the passed `Consumer` is only for appending lines. [Vanilla injection site](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/mixin/ItemStackMixin.java) · [Built-in appender](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/event/TooltipEventListener.java)
+Filter by item and display conditions before generating text. This method may be called repeatedly when building tooltips, so avoid persistent mutations here. The event is not cancelable, and the passed `Consumer` is only for appending lines. [Vanilla injection site](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/mixin/ItemStackMixin.java) · [Built-in appender](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/event/TooltipEventListener.java)
 
 ## Adding a Usage Hint to the Compass
 
@@ -32,4 +32,4 @@ public final class CompassHint {
 
 | Event Type | Construction Site |
 | --- | --- |
-| `AppendCustomHoverTextEvent` | [`ItemStackMixin:107`](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/mixin/ItemStackMixin.java#L107) |
+| `AppendCustomHoverTextEvent` | [`ItemStackMixin:107`](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/mixin/ItemStackMixin.java#L107) |

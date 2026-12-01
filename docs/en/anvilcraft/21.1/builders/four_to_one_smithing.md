@@ -2,14 +2,14 @@
 
 Combines four base items into one output. Result modifiers can copy or adjust components from inputs.
 
-The base class checks that template, material, and each added input have matchable items; missing items trigger IllegalArgumentException. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/recipe/multiple/BaseMultipleToOneSmithingRecipe.java#L341)
+The base class checks that template, material, and each added input have matchable items; missing items trigger IllegalArgumentException. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/recipe/multiple/BaseMultipleToOneSmithingRecipe.java#L341)
 
 Call `generate` from your add-on’s data provider with the current `RecipeOutput`. Data generation writes recipe `example:four_to_one_smithing/guide` to `data/example/recipe/four_to_one_smithing/guide.json`.
 
 ```java
 package dev.example.recipebuild;
 
-import dev.dubhe.anvilcraft.init.block.ModBlocks;
+import dev.dubhe.anvilcraft.init.item.ModItemTags;
 import dev.dubhe.anvilcraft.init.item.ModItems;
 import dev.dubhe.anvilcraft.recipe.multiple.FourToOneSmithingRecipe;
 import net.minecraft.data.recipes.RecipeOutput;
@@ -18,7 +18,7 @@ import net.minecraft.resources.ResourceLocation;
 public final class FourToOneSmithingRecipes {
     public static void generate(RecipeOutput destination) {
         FourToOneSmithingRecipe.builder()
-            .material(ModBlocks.FROST_METAL_BLOCK)
+            .material(ModItemTags.STORAGE_BLOCKS_FROST_METAL)
             .input(ModItems.SAPPHIRE_AMULET)
             .input(ModItems.RUBY_AMULET)
             .input(ModItems.TOPAZ_AMULET)
@@ -29,7 +29,7 @@ public final class FourToOneSmithingRecipes {
 }
 ```
 
-Implementation uses an actual recipe chain from upstream `MultipleToOneSmithingRecipeLoader.four`. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/data/recipe/MultipleToOneSmithingRecipeLoader.java#L133)
+Implementation uses an actual recipe chain from upstream `MultipleToOneSmithingRecipeLoader.four`. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/data/recipe/MultipleToOneSmithingRecipeLoader.java#L134)
 
 | Entrypoint | Calling Convention |
 | --- | --- |

@@ -36,7 +36,7 @@ Which items an automatic placement consumes depends on the blueprint block's own
 }
 ```
 
-[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/generated/resources/data/minecraft/anvilcraft/block_placement_rules/sea_pickle.json)
+[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/generated/resources/data/minecraft/anvilcraft/block_placement_rules/sea_pickle.json)
 
 The root `rules` array keeps all matching entries from top to bottom. In each rule, `properties` can be a string or a string array. Array entries are OR'd, while comma-separated conditions within a single string are AND'd. An empty string matches any state. `a=b` checks a property value, `!a=b` negates it, and `a` / `!a` checks property presence.
 
@@ -50,13 +50,13 @@ The root `rules` array keeps all matching entries from top to bottom. In each ru
 
 | Field | JSON Type or Codec | Required & Default | Purpose |
 | --- | --- | --- | --- |
-| `rules` | `StateRule.CODEC` array | Optional, default `[]` | Rules mapping states to materials [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/placement/BlockPlacementRuleSet.java#L48) |
-| `state` | String-to-string object | Optional, default `{}` | Map from match conditions to state-rewriting directives [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/placement/BlockPlacementRuleSet.java#L50) |
+| `rules` | `StateRule.CODEC` array | Optional, default `[]` | Rules mapping states to materials [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/placement/BlockPlacementRuleSet.java#L48) |
+| `state` | String-to-string object | Optional, default `{}` | Map from match conditions to state-rewriting directives [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/placement/BlockPlacementRuleSet.java#L50) |
 
 ### StateRule
 
 | Field | JSON Type or Codec | Required & Default | Purpose |
 | --- | --- | --- | --- |
-| `properties` | `PROPERTIES_CODEC` | Required | Property expression to match [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/placement/BlockPlacementRuleSet.java#L231) |
-| `item` | `ITEM_CODEC` | Required | Item or item stack [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/placement/BlockPlacementRuleSet.java#L232) |
-| `return_item` | `ITEM_CODEC` | Optional, default `Optional.empty()` | Item returned after placement completes [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/placement/BlockPlacementRuleSet.java#L233) |
+| `properties` | `PROPERTIES_CODEC` | Required | Property expression to match [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/placement/BlockPlacementRuleSet.java#L231) |
+| `item` | `ITEM_CODEC` | Required | Item or item stack [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/placement/BlockPlacementRuleSet.java#L232) |
+| `return_item` | `ITEM_CODEC` | Optional, default `Optional.empty()` | Item returned after placement completes [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/placement/BlockPlacementRuleSet.java#L233) |

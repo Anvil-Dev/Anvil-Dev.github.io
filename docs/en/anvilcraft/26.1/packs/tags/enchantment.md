@@ -14,13 +14,13 @@ Path: `data/<namespace>/tags/enchantment/<tag_name>.json`. Multiple data packs c
 }
 ```
 
-[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/generated/resources/data/anvilcraft/tags/enchantment/disabled_passed.json)
+[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/generated/resources/data/anvilcraft/tags/enchantment/disabled_passed.json)
 
 ## Tag Directory
 
 | Tag ID | Built-in File |
 | --- | --- |
-| `anvilcraft:disabled_passed` | [View entries](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/generated/resources/data/anvilcraft/tags/enchantment/disabled_passed.json) |
-| `anvilcraft:providence_bonus` | [View entries](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/generated/resources/data/anvilcraft/tags/enchantment/providence_bonus.json) |
-| `c:increase_block_drops` | [View entries](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/generated/resources/data/c/tags/enchantment/increase_block_drops.json) |
-| `minecraft:in_enchanting_table` | [View entries](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/generated/resources/data/minecraft/tags/enchantment/in_enchanting_table.json) |
+| `anvilcraft:disabled_passed` | [View entries](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/generated/resources/data/anvilcraft/tags/enchantment/disabled_passed.json) |
+| `anvilcraft:providence_bonus` | [View entries](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/generated/resources/data/anvilcraft/tags/enchantment/providence_bonus.json) |
+| `c:increase_block_drops` | [View entries](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/generated/resources/data/c/tags/enchantment/increase_block_drops.json) |
+| `minecraft:in_enchanting_table` | [View entries](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/generated/resources/data/minecraft/tags/enchantment/in_enchanting_table.json) |

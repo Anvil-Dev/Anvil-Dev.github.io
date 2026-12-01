@@ -1,6 +1,6 @@
 # 从端口接收玩家交互
 
-端口方块和网络包经由 IStoragePort 分发点击。主键用于即时取出，副键可处理标记、插入或流体。按住左键会重复检测，拦截器要能重复调用。
+端口方块和网络包经由 IStoragePort 分发点击。主键用于即时取出，副键可处理标记、插入或流体。按住左键会重复检测，拦截器要能重复调用。流体端口在 `StorageFluidPortBlockEntity` 中单独记录流体标记：空端口仅在已标记流体时以 0 mB 占位参与汇总并接收界面的流体灌入，可通过铁砧锤取消标记（触发 `StoragePortUnmarkPacket`）。
 
 ## 源码中的用例
 
@@ -24,9 +24,11 @@ import dev.dubhe.anvilcraft.api.world.load.RandomChuckTickLoadManager;
 import dev.dubhe.anvilcraft.block.RedstoneWireNetworkManager;
 import dev.dubhe.anvilcraft.init.ModHammerInits;
 import dev.dubhe.anvilcraft.recipe.anvil.cache.RecipeCaches;
+import dev.dubhe.anvilcraft.recipe.anvil.procedural.ProceduralProcessStepManager;
 import dev.dubhe.anvilcraft.rpc.StorageServerStub;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
+import net.neoforged.neoforge.event.OnDatapackSyncEvent;
 import net.neoforged.neoforge.event.server.ServerStartedEvent;
 import net.neoforged.neoforge.event.server.ServerStoppedEvent;
 import net.neoforged.neoforge.event.server.ServerStoppingEvent;
@@ -36,9 +38,17 @@ import net.neoforged.neoforge.event.tick.ServerTickEvent;
 public class ServerLifecycleEventListener {
     @SubscribeEvent
     public static void onServerStarted(ServerStartedEvent event) {
+        ProceduralProcessStepManager.initialize(event.getServer().getRecipeManager().getRecipes());
         ModHammerInits.init();
         HammerManager.register();
         LevelLoadManager.notifyServerStarted();
+    }
+
+    @SubscribeEvent
+    public static void onDatapackSync(OnDatapackSyncEvent event) {
+        if (event.getPlayer() == null) {
+            ProceduralProcessStepManager.initialize(event.getPlayerList().getServer().getRecipeManager().getRecipes());
+        }
     }
 
     @SubscribeEvent
@@ -77,17 +87,17 @@ public class ServerLifecycleEventListener {
 
 :::
 
-[原始文件](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/event/ServerLifecycleEventListener.java)
+[原始文件](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/event/ServerLifecycleEventListener.java)
 
-- [`AbstractStoragePortBlock` · 第 95 行](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/block/AbstractStoragePortBlock.java#L95)
-- [`StorageFluidPortBlockEntity` · 第 499 行](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/block/entity/StorageFluidPortBlockEntity.java#L499)
-- [`StoragePortBlockEntity` · 第 338 行](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/block/entity/StoragePortBlockEntity.java#L338)
-- [`StoragePortConsolidatorBlockEntity` · 第 216 行](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/block/entity/StoragePortConsolidatorBlockEntity.java#L216)
-- [`LinkedStorageItems` · 第 30 行](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/api/itemhandler/unlimited/LinkedStorageItems.java#L30)
+- [`AbstractStoragePortBlock` · 第 95 行](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/block/AbstractStoragePortBlock.java#L95)
+- [`StorageFluidPortBlockEntity` · 第 503 行](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/block/entity/StorageFluidPortBlockEntity.java#L503)
+- [`StoragePortBlockEntity` · 第 338 行](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/block/entity/StoragePortBlockEntity.java#L338)
+- [`StoragePortConsolidatorBlockEntity` · 第 216 行](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/block/entity/StoragePortConsolidatorBlockEntity.java#L216)
+- [`LinkedStorageItems` · 第 30 行](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/api/itemhandler/unlimited/LinkedStorageItems.java#L30)
 
 ## 接口和参数
 
 | 类型 | 声明 |
 | --- | --- |
-| `IStoragePort` | [Java](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/api/IStoragePort.java) |
-| `StoragePortManager` | [Java](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/api/StoragePortManager.java) |
+| `IStoragePort` | [Java](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/api/IStoragePort.java) |
+| `StoragePortManager` | [Java](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/api/StoragePortManager.java) |

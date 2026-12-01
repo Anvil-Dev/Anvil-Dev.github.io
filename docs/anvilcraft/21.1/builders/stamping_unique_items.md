@@ -2,7 +2,7 @@
 
 为特殊冲压行为提供候选产物。产物使用带概率的物品栈格式。
 
-需要 1 至 9 项互异物品加工所用的原料条目，还需要非空产物列表。条目数越界或产物为空都会被拒绝。 [构建器校验](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/StampingUniqueItemsRecipe.java#L208)
+需要 1 至 9 项互异物品加工所用的原料条目，还需要非空产物列表。条目数越界或产物为空都会被拒绝。 [构建器校验](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/StampingUniqueItemsRecipe.java#L208)
 
 在附属模组的数据生成提供器中调用 `generate`，传入当前 `RecipeOutput`。运行数据生成后，配方 ID 为 `example:stamping_unique_items/guide`，文件位于 `data/example/recipe/stamping_unique_items/guide.json`。
 
@@ -25,7 +25,7 @@ public final class StampingUniqueItemsRecipes {
 }
 ```
 
-实现采用上游 `StampingRecipeLoader.init` 中的一条实际配方链。 [原始配方调用](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/data/recipe/StampingRecipeLoader.java#L72)
+实现采用上游 `StampingRecipeLoader.init` 中的一条实际配方链。 [原始配方调用](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/data/recipe/StampingRecipeLoader.java#L73)
 
 | 入口 | 调用约定 |
 | --- | --- |

@@ -2,14 +2,14 @@
 
 为一个输入物品指定充放电功率和耗时。负功率用于充电，正功率用于放电。功率以 kW 计，时间以 tick 计。
 
-必须设置原料与结果。power 为负数代表充电、为正数代表放电，零功率会抛异常；time 以 tick 计，必须大于零。 [构建器校验](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/ChargerChargingRecipe.java#L169)
+必须设置原料与结果。power 为负数代表充电、为正数代表放电，零功率会抛异常；time 以 tick 计，必须大于零。 [构建器校验](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/ChargerChargingRecipe.java#L169)
 
 在附属模组的数据生成提供器中调用 `generate`，传入当前 `RecipeOutput`。运行数据生成后，配方 ID 为 `example:charger_charging/guide`，文件位于 `data/example/recipe/charger_charging/guide.json`。
 
 ```java
 package dev.example.recipebuild;
 
-import dev.dubhe.anvilcraft.init.block.ModBlocks;
+import dev.dubhe.anvilcraft.init.item.ModItems;
 import dev.dubhe.anvilcraft.recipe.ChargerChargingRecipe;
 import net.minecraft.core.HolderGetter;
 import net.minecraft.core.registries.Registries;
@@ -17,21 +17,21 @@ import net.minecraft.data.recipes.RecipeOutput;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.Item;
-import net.minecraft.world.item.Items;
+import net.neoforged.neoforge.common.Tags;
 
 public final class ChargerChargingRecipes {
     public static void generate(RecipeOutput destination, HolderGetter<Item> items) {
         ChargerChargingRecipe.builder(items)
-            .requires(Items.IRON_BLOCK)
-            .result(ModBlocks.MAGNET_BLOCK)
-            .power(-20)
-            .time(80)
+            .requires(Tags.Items.INGOTS_IRON)
+            .result(ModItems.MAGNET_INGOT)
+            .power(-4)
+            .time(20 * 2)
             .save(destination, ResourceKey.create(Registries.RECIPE, Identifier.fromNamespaceAndPath("example", "charger_charging/guide")));
     }
 }
 ```
 
-实现采用上游 `ChargerChargingRecipeLoader.init` 中的一条实际配方链。其中 `HolderGetter<Item> items` 由调用者按生成环境传入。 [原始配方调用](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/data/recipe/ChargerChargingRecipeLoader.java#L22)
+实现采用上游 `ChargerChargingRecipeLoader.init` 中的一条实际配方链。其中 `HolderGetter<Item> items` 由调用者按生成环境传入。 [原始配方调用](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/data/recipe/ChargerChargingRecipeLoader.java#L17)
 
 | 入口 | 调用约定 |
 | --- | --- |

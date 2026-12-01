@@ -12,14 +12,14 @@
 }
 ```
 
-[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/generated/resources/data/anvilcraft/tags/fluid/cannot_be_infinite.json)
+[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/generated/resources/data/anvilcraft/tags/fluid/cannot_be_infinite.json)
 
 ## 标签目录
 
 | 标签 ID | 内置文件 |
 | --- | --- |
-| `anvilcraft:cannot_be_infinite` | [查看条目](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/generated/resources/data/anvilcraft/tags/fluid/cannot_be_infinite.json) |
-| `anvilcraft:ignitable` | [查看条目](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/generated/resources/data/anvilcraft/tags/fluid/ignitable.json) |
-| `c:cement` | [查看条目](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/generated/resources/data/c/tags/fluid/cement.json) |
-| `c:experience` | [查看条目](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/generated/resources/data/c/tags/fluid/experience.json) |
-| `c:oil` | [查看条目](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/generated/resources/data/c/tags/fluid/oil.json) |
+| `anvilcraft:cannot_be_infinite` | [查看条目](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/generated/resources/data/anvilcraft/tags/fluid/cannot_be_infinite.json) |
+| `anvilcraft:ignitable` | [查看条目](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/generated/resources/data/anvilcraft/tags/fluid/ignitable.json) |
+| `c:cement` | [查看条目](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/generated/resources/data/c/tags/fluid/cement.json) |
+| `c:experience` | [查看条目](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/generated/resources/data/c/tags/fluid/experience.json) |
+| `c:oil` | [查看条目](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/generated/resources/data/c/tags/fluid/oil.json) |

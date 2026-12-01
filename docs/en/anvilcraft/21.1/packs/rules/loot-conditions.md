@@ -8,18 +8,18 @@ Write condition objects into the `conditions` array of a loot pool, entry, or fu
 
 | Field | JSON Type or Codec | Required & Default | Purpose |
 | --- | --- | --- | --- |
-| `predicate` | `DataComponentPredicate.CODEC` | Optional | Specific match condition [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/loot/conditions/MatchDataComponent.java#L17) |
+| `predicate` | `DataComponentPredicate.CODEC` | Optional | Specific match condition [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/loot/conditions/MatchDataComponent.java#L17) |
 
-[MatchDataComponent.java](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/loot/conditions/MatchDataComponent.java)
+[MatchDataComponent.java](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/loot/conditions/MatchDataComponent.java)
 
 ### `anvilcraft:random_chance_with_fortune`
 
 | Field | JSON Type or Codec | Required & Default | Purpose |
 | --- | --- | --- | --- |
-| `unenchanted_chance` | Number `0.0F to 1.0F` | Required | Probability when the target enchantment is absent [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/loot/conditions/RandomChanceWithFortuneCondition.java#L25) |
-| `enchanted_chance` | `LevelBasedValue.CODEC` | Required | Probability computed by enchantment level when present [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/loot/conditions/RandomChanceWithFortuneCondition.java#L26) |
-| `enchantment` | `Enchantment.CODEC` | Required | Target enchantment [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/loot/conditions/RandomChanceWithFortuneCondition.java#L27) |
+| `unenchanted_chance` | Number `0.0F to 1.0F` | Required | Probability when the target enchantment is absent [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/loot/conditions/RandomChanceWithFortuneCondition.java#L25) |
+| `enchanted_chance` | `LevelBasedValue.CODEC` | Required | Probability computed by enchantment level when present [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/loot/conditions/RandomChanceWithFortuneCondition.java#L26) |
+| `enchantment` | `Enchantment.CODEC` | Required | Target enchantment [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/loot/conditions/RandomChanceWithFortuneCondition.java#L27) |
 
-[RandomChanceWithFortuneCondition.java](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/loot/conditions/RandomChanceWithFortuneCondition.java)
+[RandomChanceWithFortuneCondition.java](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/loot/conditions/RandomChanceWithFortuneCondition.java)
 
-[ModLootItemConditions.java](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/init/loot/ModLootItemConditions.java)
+[ModLootItemConditions.java](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/init/loot/ModLootItemConditions.java)

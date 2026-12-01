@@ -39,8 +39,17 @@ class RecipeCalls {
                             && init.getArguments().stream().anyMatch(arg -> arg.toString().endsWith("Registries.RECIPE_SERIALIZER"))) {
                             serializerRegisters.add(t.getName().toString());
                         }
-                        if (!method.isEmpty() && t.getType() != null)
-                            declarations.put(t.getName().toString(),exact(t.getType()));
+                        if (!method.isEmpty()) {
+                            if (t.getType() != null) {
+                                declarations.put(t.getName().toString(), exact(t.getType()));
+                            } else if (t.getInitializer() instanceof MethodInvocationTree init
+                                && init.getMethodSelect() instanceof MemberSelectTree m
+                                && m.getIdentifier().contentEquals("lookupOrThrow")
+                                && init.getArguments().size() == 1
+                                && init.getArguments().get(0).toString().endsWith("Registries.BLOCK")) {
+                                declarations.put(t.getName().toString(), "HolderGetter<Block>");
+                            }
+                        }
                         return super.visitVariable(t,v);
                     }
                     @Override public Void visitMethodInvocation(MethodInvocationTree call, Void unused) {

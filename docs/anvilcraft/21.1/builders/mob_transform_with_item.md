@@ -26,7 +26,7 @@ public final class MobTransformWithItemRecipes {
 }
 ```
 
-实现采用上游 `MobTransformWithItemRecipeLoader.init` 中的一条实际配方链。 [原始配方调用](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/data/recipe/MobTransformWithItemRecipeLoader.java#L11)
+实现采用上游 `MobTransformWithItemRecipeLoader.init` 中的一条实际配方链。 [原始配方调用](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/data/recipe/MobTransformWithItemRecipeLoader.java#L11)
 
 | 入口 | 调用约定 |
 | --- | --- |

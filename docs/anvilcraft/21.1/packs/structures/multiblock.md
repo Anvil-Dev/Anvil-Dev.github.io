@@ -29,7 +29,7 @@
     ],
     "mapping": {
       "0": {
-        "blocks": "minecraft:coal_block"
+        "blocks": "#c:storage_blocks/coal"
       }
     }
   },
@@ -40,7 +40,7 @@
 }
 ```
 
-[内置配方原文件](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/generated/resources/data/anvilcraft/recipe/multiblock/diamond_block.json)
+[内置配方原文件](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/generated/resources/data/anvilcraft/recipe/multiblock/diamond_block.json)
 
 ## 字段与取值
 
@@ -48,7 +48,7 @@
 
 | 字段 | JSON 类型或解码器 | 必填与默认值 | 用途 |
 | --- | --- | --- | --- |
-| `pattern` | `MultiblockDefinition.CODEC` | 必填 | 输入的有序图案或结构定义 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/recipe/multiblock/MultiblockRecipe.java#L203) |
-| `result` | 物品栈对象 | 必填 | 完成配方后使用的结果 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/recipe/multiblock/MultiblockRecipe.java#L206) |
+| `pattern` | `MultiblockDefinition.CODEC` | 必填 | 输入的有序图案或结构定义 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/recipe/multiblock/MultiblockRecipe.java#L203) |
+| `result` | 物品栈对象 | 必填 | 完成配方后使用的结果 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/recipe/multiblock/MultiblockRecipe.java#L206) |
 
-[配方实现与匹配规则](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/recipe/multiblock/MultiblockRecipe.java)
+[配方实现与匹配规则](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/recipe/multiblock/MultiblockRecipe.java)

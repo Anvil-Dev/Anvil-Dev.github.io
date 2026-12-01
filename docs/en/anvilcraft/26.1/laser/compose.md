@@ -62,20 +62,20 @@ public record LaserTypeComponent(boolean gamma) implements ILaserComponent {
 
 :::
 
-[Source file](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/api/laser/LaserTypeComponent.java)
+[Source file](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/api/laser/LaserTypeComponent.java)
 
-- [`BaseLaserBlockEntity` · Line 45](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/entity/BaseLaserBlockEntity.java#L45)
-- [`LaserHitBehavior` · Line 44](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/api/laser/LaserHitBehavior.java#L44)
-- [`LaserMiningComponent` · Line 7](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/api/laser/LaserMiningComponent.java#L7)
-- [`LaserStrengthComponent` · Line 9](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/api/laser/LaserStrengthComponent.java#L9)
-- [`LaserTypeComponent` · Line 46](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/api/laser/LaserTypeComponent.java#L46)
+- [`BaseLaserBlockEntity` · Line 46](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/entity/BaseLaserBlockEntity.java#L46)
+- [`LaserHitBehavior` · Line 44](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/api/laser/LaserHitBehavior.java#L44)
+- [`LaserMiningComponent` · Line 7](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/api/laser/LaserMiningComponent.java#L7)
+- [`LaserStrengthComponent` · Line 9](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/api/laser/LaserStrengthComponent.java#L9)
+- [`LaserTypeComponent` · Line 46](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/api/laser/LaserTypeComponent.java#L46)
 
 ## Interfaces and Parameters
 
 | Type | Declaration |
 | --- | --- |
-| `LaserComponentMap` | [Java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/api/laser/LaserComponentMap.java) |
-| `LaserComponentTypes` | [Java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/api/laser/LaserComponentTypes.java) |
-| `ILaserComponentType` | [Java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/api/laser/ILaserComponentType.java) |
+| `LaserComponentMap` | [Java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/api/laser/LaserComponentMap.java) |
+| `LaserComponentTypes` | [Java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/api/laser/LaserComponentTypes.java) |
+| `ILaserComponentType` | [Java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/api/laser/ILaserComponentType.java) |
 
 <!-- source-guide -->

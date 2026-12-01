@@ -2,7 +2,7 @@
 
 References multiple structure definitions in the same recipe, producing an item stack once matching completes.
 
-Each next() finalizes one 3D pattern. An empty result, any empty finalized pattern, or an empty final pattern fails validate. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/multiblock/Multiblock4DBuilder.java#L158)
+Each next() finalizes one 3D pattern. An empty result, any empty finalized pattern, or an empty final pattern fails validate. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/multiblock/Multiblock4DBuilder.java#L158)
 
 Call `generate` from your add-on’s data provider with the current `RecipeOutput`. Data generation writes recipe `example:4d_multiblock/guide` to `data/example/recipe/4d_multiblock/guide.json`.
 
@@ -37,7 +37,7 @@ public final class Example4dMultiblockRecipes {
 }
 ```
 
-Implementation uses an actual recipe chain from upstream `MultiBlockRecipeLoader.init`. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/data/recipe/MultiBlockRecipeLoader.java#L283)
+Implementation uses an actual recipe chain from upstream `MultiBlockRecipeLoader.init`. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/data/recipe/MultiBlockRecipeLoader.java#L284)
 
 | Entrypoint | Calling Convention |
 | --- | --- |

@@ -35,4 +35,4 @@ public final class SandstonePress {
 
 同一个方块可以匹配多个行为。`findMatching` 每次从注册表生成一份按注册顺序排列的只读列表。下方有切石机时，破坏分支可以提前返回。通常世界内配方在行为之前运行，行为返回值不能撤销已经产生的配方结果。
 
-[行为接口](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/api/anvil/IAnvilBehavior.java) · [落地调用点](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/event/anvil/AnvilEventListener.java)
+[行为接口](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/api/anvil/IAnvilBehavior.java) · [落地调用点](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/event/anvil/AnvilEventListener.java)

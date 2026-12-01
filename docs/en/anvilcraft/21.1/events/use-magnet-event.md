@@ -21,8 +21,8 @@ public final class MagnetRange {
 }
 ```
 
-This event group is defined in [`UseMagnetEvent.java`](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/api/event/UseMagnetEvent.java).
+This event group is defined in [`UseMagnetEvent.java`](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/api/event/UseMagnetEvent.java).
 
 | Event Type | Construction Site |
 | --- | --- |
-| `UseMagnetEvent` | [`MagnetUtil:167`](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/util/MagnetUtil.java#L167) |
+| `UseMagnetEvent` | [`MagnetUtil:167`](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/util/MagnetUtil.java#L167) |

@@ -14,19 +14,19 @@ Path: `data/<namespace>/tags/entity_type/<tag_name>.json`. Multiple data packs c
 }
 ```
 
-[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/generated/resources/data/anvilcraft/tags/entity_type/amulet_valid/silence.json)
+[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/generated/resources/data/anvilcraft/tags/entity_type/amulet_valid/silence.json)
 
 ## Tag Directory
 
 | Tag ID | Built-in File |
 | --- | --- |
-| `anvilcraft:amulet_valid` | [View entries](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/generated/resources/data/anvilcraft/tags/entity_type/amulet_valid.json) |
-| `anvilcraft:amulet_valid/anvil` | [View entries](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/generated/resources/data/anvilcraft/tags/entity_type/amulet_valid/anvil.json) |
-| `anvilcraft:amulet_valid/armadillo` | [View entries](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/generated/resources/data/anvilcraft/tags/entity_type/amulet_valid/armadillo.json) |
-| `anvilcraft:amulet_valid/cat` | [View entries](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/generated/resources/data/anvilcraft/tags/entity_type/amulet_valid/cat.json) |
-| `anvilcraft:amulet_valid/dog` | [View entries](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/generated/resources/data/anvilcraft/tags/entity_type/amulet_valid/dog.json) |
-| `anvilcraft:amulet_valid/emerald` | [View entries](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/generated/resources/data/anvilcraft/tags/entity_type/amulet_valid/emerald.json) |
-| `anvilcraft:amulet_valid/sapphire` | [View entries](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/generated/resources/data/anvilcraft/tags/entity_type/amulet_valid/sapphire.json) |
-| `anvilcraft:amulet_valid/silence` | [View entries](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/generated/resources/data/anvilcraft/tags/entity_type/amulet_valid/silence.json) |
-| `anvilcraft:falling_giant_anvil_damage_immune` | [View entries](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/generated/resources/data/anvilcraft/tags/entity_type/falling_giant_anvil_damage_immune.json) |
-| `minecraft:arrows` | [View entries](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/generated/resources/data/minecraft/tags/entity_type/arrows.json) |
+| `anvilcraft:amulet_valid` | [View entries](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/generated/resources/data/anvilcraft/tags/entity_type/amulet_valid.json) |
+| `anvilcraft:amulet_valid/anvil` | [View entries](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/generated/resources/data/anvilcraft/tags/entity_type/amulet_valid/anvil.json) |
+| `anvilcraft:amulet_valid/armadillo` | [View entries](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/generated/resources/data/anvilcraft/tags/entity_type/amulet_valid/armadillo.json) |
+| `anvilcraft:amulet_valid/cat` | [View entries](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/generated/resources/data/anvilcraft/tags/entity_type/amulet_valid/cat.json) |
+| `anvilcraft:amulet_valid/dog` | [View entries](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/generated/resources/data/anvilcraft/tags/entity_type/amulet_valid/dog.json) |
+| `anvilcraft:amulet_valid/emerald` | [View entries](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/generated/resources/data/anvilcraft/tags/entity_type/amulet_valid/emerald.json) |
+| `anvilcraft:amulet_valid/sapphire` | [View entries](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/generated/resources/data/anvilcraft/tags/entity_type/amulet_valid/sapphire.json) |
+| `anvilcraft:amulet_valid/silence` | [View entries](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/generated/resources/data/anvilcraft/tags/entity_type/amulet_valid/silence.json) |
+| `anvilcraft:falling_giant_anvil_damage_immune` | [View entries](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/generated/resources/data/anvilcraft/tags/entity_type/falling_giant_anvil_damage_immune.json) |
+| `minecraft:arrows` | [View entries](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/generated/resources/data/minecraft/tags/entity_type/arrows.json) |

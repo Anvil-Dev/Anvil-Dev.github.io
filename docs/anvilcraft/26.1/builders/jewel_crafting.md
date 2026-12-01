@@ -2,7 +2,7 @@
 
 用饰品工作台配方列出材料和结果，按需关闭成品默认携带的消失诅咒。
 
-材料总数必须为 1 至 256 项，合并相同材料后最多四组。超出任一限制时构造器抛 IllegalArgumentException；没有设置结果时 getResult 抛 IllegalStateException。 [构建器校验](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/JewelCraftingRecipe.java#L192)
+材料总数必须为 1 至 256 项，合并相同材料后最多四组。超出任一限制时构造器抛 IllegalArgumentException；没有设置结果时 getResult 抛 IllegalStateException。 [构建器校验](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/JewelCraftingRecipe.java#L192)
 
 在附属模组的数据生成提供器中调用 `generate`，传入当前 `RecipeOutput`。运行数据生成后，配方 ID 为 `example:jewel_crafting/guide`，文件位于 `data/example/recipe/jewel_crafting/guide.json`。
 
@@ -16,12 +16,13 @@ import net.minecraft.data.recipes.RecipeOutput;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.Items;
+import net.neoforged.neoforge.common.Tags;
 
 public final class JewelCraftingRecipes {
     public static void generate(RecipeOutput destination, RegistrumRecipeProvider provider) {
         JewelCraftingRecipe.builder(provider.getItems())
             .requires(Items.POLISHED_TUFF)
-            .requires(Items.COPPER_INGOT)
+            .requires(Tags.Items.INGOTS_COPPER)
             .result(Items.TRIAL_KEY)
             .hasVanishingCurse(false)
             .save(destination, ResourceKey.create(Registries.RECIPE, Identifier.fromNamespaceAndPath("example", "jewel_crafting/guide")));
@@ -29,7 +30,7 @@ public final class JewelCraftingRecipes {
 }
 ```
 
-实现采用上游 `JewelCraftingRecipeLoader.init` 中的一条实际配方链。其中 `RegistrumRecipeProvider provider` 由调用者按生成环境传入。 [原始配方调用](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/data/recipe/JewelCraftingRecipeLoader.java#L28)
+实现采用上游 `JewelCraftingRecipeLoader.init` 中的一条实际配方链。其中 `RegistrumRecipeProvider provider` 由调用者按生成环境传入。 [原始配方调用](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/data/recipe/JewelCraftingRecipeLoader.java#L28)
 
 | 入口 | 调用约定 |
 | --- | --- |

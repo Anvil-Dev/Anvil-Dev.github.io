@@ -23,7 +23,7 @@ Create `data/example/recipe/deformation/example.json` in your data pack. The gam
 }
 ```
 
-[Built-in recipe source](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/generated/resources/data/anvilcraft/recipe/deformation/bowlikes.json)
+[Built-in recipe source](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/generated/resources/data/anvilcraft/recipe/deformation/bowlikes.json)
 
 ## Fields & Values
 
@@ -31,8 +31,8 @@ Set the required `type` field on the root object to `anvilcraft:deformation`.
 
 | Field | JSON Type or Codec | Required & Default | Purpose |
 | --- | --- | --- | --- |
-| `template` | Item ingredient predicate | Optional, default `DeformationRecipe.DEFAULT_TEMPLATE` | Smithing template predicate [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/frost/DeformationRecipe.java#L101) |
-| `material` | `IFrostMaterialPredicate.CODEC` | Required | Smithing material predicate [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/frost/DeformationRecipe.java#L104) |
-| `inputs` | `RecipeResult.LIST_CODEC` | Required | Group of inputs participating in matching [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/frost/DeformationRecipe.java#L107) |
+| `template` | Item ingredient predicate | Optional, default `DeformationRecipe.DEFAULT_TEMPLATE` | Smithing template predicate [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/frost/DeformationRecipe.java#L101) |
+| `material` | `IFrostMaterialPredicate.CODEC` | Required | Smithing material predicate [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/frost/DeformationRecipe.java#L104) |
+| `inputs` | `RecipeResult.LIST_CODEC` | Required | Group of inputs participating in matching [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/frost/DeformationRecipe.java#L107) |
 
-[Recipe implementation & matching rules](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/frost/DeformationRecipe.java)
+[Recipe implementation & matching rules](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/frost/DeformationRecipe.java)

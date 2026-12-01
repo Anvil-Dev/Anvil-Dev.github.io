@@ -2,7 +2,7 @@
 
 Organizes multiple processing steps in a step list. The initial block, display models, loop settings, and final block are configured independently.
 
-Requires at least one step and loop >= 1. The builder also checks that steps are anvil processing recipes and that displayed model count does not exceed the step sequence limit. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/procedural/ProceduralProcessRecipeBuilder.java#L122)
+Requires at least one step and loop >= 1. The builder also checks that steps are anvil processing recipes and that displayed model count does not exceed the step sequence limit. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/procedural/ProceduralProcessRecipeBuilder.java#L122)
 
 Call `generate` from your add-on’s data provider with the current `RecipeOutput`. Data generation writes recipe `example:procedural_process/guide` to `data/example/recipe/procedural_process/guide.json`.
 
@@ -12,34 +12,42 @@ package dev.example.recipebuild;
 import dev.dubhe.anvilcraft.AnvilCraft;
 import dev.dubhe.anvilcraft.init.block.ModBlocks;
 import dev.dubhe.anvilcraft.recipe.anvil.procedural.ProceduralProcessRecipeBuilder;
-import dev.dubhe.anvilcraft.recipe.anvil.wrap.BlockProcessingRecipe;
-import dev.dubhe.anvilcraft.recipe.anvil.wrap.ItemInjectRecipe;
+import dev.dubhe.anvilcraft.recipe.anvil.wrap.BlockCompressRecipe;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.data.recipes.RecipeOutput;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.ItemStackTemplate;
-import net.minecraft.world.item.Items;
 import net.minecraft.world.level.block.Blocks;
 
 public final class ProceduralProcessRecipes {
     public static void generate(RecipeOutput destination) {
-        ProceduralProcessRecipeBuilder.of(ModBlocks.TUNGSTEN_BLOCK.get())
-            .addStep(ItemInjectRecipe.builder()
-                .inputBlock(ModBlocks.TUNGSTEN_BLOCK).requires(Items.NETHERITE_SCRAP)
-                .resultBlock(ModBlocks.WIP_BLOCK).buildRecipe())
-            .addStep(BlockProcessingRecipe.builder()
-                .fakeTimeWarp(ModBlocks.WIP_BLOCK.get())
-                .result(ModBlocks.WIP_BLOCK.get()).buildRecipe())
-            .result(Blocks.ANCIENT_DEBRIS)
-            .icon(new ItemStackTemplate(Blocks.ANCIENT_DEBRIS.asItem()))
-            .displayedModels(AnvilCraft.of("block/wip_display/ancient_debris_wip"))
+        ProceduralProcessRecipeBuilder.of(Blocks.BLACKSTONE)
+            .addStep(
+                BlockCompressRecipe.builder()
+                    .input(ModBlocks.SPACETIME_SUPERCOMPUTER.get())
+                    .input(Blocks.BLACKSTONE)
+                    .result(ModBlocks.WIP_BLOCK.get())
+                    .buildRecipe()
+            )
+            .addStep(
+                BlockCompressRecipe.builder()
+                    .input(ModBlocks.MASS_ENERGY_INVERTER.get())
+                    .input(ModBlocks.WIP_BLOCK.get())
+                    .result(ModBlocks.MONOLITH.get())
+                    .buildRecipe()
+            )
+            .result(ModBlocks.MONOLITH)
+            .icon(new ItemStackTemplate(ModBlocks.MONOLITH.asItem()))
+            .displayedModels(
+                AnvilCraft.of("block/wip_display/monolith_wip")
+            )
             .save(destination, ResourceKey.create(Registries.RECIPE, Identifier.fromNamespaceAndPath("example", "procedural_process/guide")));
     }
 }
 ```
 
-Implementation uses an actual recipe chain from upstream `ProceduralProcessRecipeLoader.init`. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/data/recipe/ProceduralProcessRecipeLoader.java#L208)
+Implementation uses an actual recipe chain from upstream `ProceduralProcessRecipeLoader.init`. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/data/recipe/ProceduralProcessRecipeLoader.java#L320)
 
 | Entrypoint | Calling Convention |
 | --- | --- |

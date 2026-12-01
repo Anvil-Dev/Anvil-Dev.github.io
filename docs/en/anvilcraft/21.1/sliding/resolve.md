@@ -33,11 +33,11 @@ public final class AnchorRule implements SlidingStructureExtension {
 
 ## Example in Source
 
-- [`SlidingBlockStructureResolver` · Line 84](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/api/sliding/SlidingBlockStructureResolver.java#L84)
+- [`SlidingBlockStructureResolver` · Line 84](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/api/sliding/SlidingBlockStructureResolver.java#L84)
 
 ## Interfaces and Parameters
 
 | Type | Declaration |
 | --- | --- |
-| `SlidingStructureExtension` | [Java](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/api/sliding/SlidingStructureExtension.java) |
-| `SlidingStructureHooks` | [Java](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/api/sliding/SlidingStructureHooks.java) |
+| `SlidingStructureExtension` | [Java](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/api/sliding/SlidingStructureExtension.java) |
+| `SlidingStructureHooks` | [Java](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/api/sliding/SlidingStructureHooks.java) |

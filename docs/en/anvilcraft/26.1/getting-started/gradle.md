@@ -53,10 +53,10 @@ neoForge {
 }
 
 dependencies {
-    implementation 'dev.dubhe:anvilcraft-neoforge-26.1.2:1.6.0+snapshot.2992'
-    implementation 'dev.anvilcraft.lib:anvillib-neoforge-26.1:2.0.0'
-    interfaceInjectionData 'dev.anvilcraft.lib:anvillib-recipe-neoforge-26.1:2.0.0'
-    interfaceInjectionData 'dev.anvilcraft.lib:anvillib-moveable-entity-block-neoforge-26.1:2.0.0'
+    implementation 'dev.dubhe:anvilcraft-neoforge-26.1.2:1.6.0'
+    implementation 'dev.anvilcraft.lib:anvillib-neoforge-26.1:2.0.1+snapshot.709'
+    interfaceInjectionData 'dev.anvilcraft.lib:anvillib-recipe-neoforge-26.1:2.0.1+snapshot.709'
+    interfaceInjectionData 'dev.anvilcraft.lib:anvillib-moveable-entity-block-neoforge-26.1:2.0.1+snapshot.709'
 
 }
 ```
@@ -73,4 +73,4 @@ NeoForge Maven only mirrors a subset of Maven Central. Once Gradle resolves modu
 
 If Gradle reports a missing injection variant, run `./gradlew dependencies --configuration interfaceInjectionData` first, then check the Minecraft version suffix in the coordinates and the repository filter. Adding only an umbrella library to `implementation` will not add separately published injection descriptors to this configuration.
 
-[Repository filtering](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/gradle/scripts/repositories.gradle) · [Upstream dependencies](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/dependencies.gradle)
+[Repository filtering](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/gradle/scripts/repositories.gradle) · [Upstream dependencies](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/dependencies.gradle)

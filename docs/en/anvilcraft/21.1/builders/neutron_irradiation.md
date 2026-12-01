@@ -2,7 +2,7 @@
 
 Defines item conversions for neutron irradiation and constrains the reaction environment via cauldron predicates.
 
-The current Builder's validate method body is empty. Whether it triggers in-world depends on actual ingredients, results, and machine conditions. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/wrap/NeutronIrradiationRecipe.java#L154)
+The current Builder's validate method body is empty. Whether it triggers in-world depends on actual ingredients, results, and machine conditions. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/wrap/NeutronIrradiationRecipe.java#L154)
 
 Call `generate` from your add-on’s data provider with the current `RecipeOutput`. Data generation writes recipe `example:neutron_irradiation/guide` to `data/example/recipe/neutron_irradiation/guide.json`.
 
@@ -25,7 +25,7 @@ public final class NeutronIrradiationRecipes {
 }
 ```
 
-Implementation uses an actual recipe chain from upstream `NeutronIrradiationRecipeLoader.init`. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/data/recipe/NeutronIrradiationRecipeLoader.java#L18)
+Implementation uses an actual recipe chain from upstream `NeutronIrradiationRecipeLoader.init`. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/data/recipe/NeutronIrradiationRecipeLoader.java#L26)
 
 | Entrypoint | Calling Convention |
 | --- | --- |

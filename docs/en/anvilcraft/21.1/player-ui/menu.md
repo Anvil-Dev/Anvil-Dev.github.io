@@ -90,14 +90,14 @@ public class PulseGeneratorMenu extends AbstractContainerMenu {
 
 :::
 
-[Source file](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/inventory/PulseGeneratorMenu.java)
+[Source file](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/inventory/PulseGeneratorMenu.java)
 
-- [`AdvancedComparatorMenu` · Line 54](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/inventory/AdvancedComparatorMenu.java#L54)
-- [`ItemDetectorMenu` · Line 54](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/inventory/ItemDetectorMenu.java#L54)
-- [`PulseGeneratorMenu` · Line 36](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/inventory/PulseGeneratorMenu.java#L36)
+- [`AdvancedComparatorMenu` · Line 61](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/inventory/AdvancedComparatorMenu.java#L61)
+- [`ItemDetectorMenu` · Line 54](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/inventory/ItemDetectorMenu.java#L54)
+- [`PulseGeneratorMenu` · Line 36](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/inventory/PulseGeneratorMenu.java#L36)
 
 ## Interfaces and Parameters
 
 | Type | Declaration |
 | --- | --- |
-| `MenuBlockEntityLookup` | [Java](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/api/menu/MenuBlockEntityLookup.java) |
+| `MenuBlockEntityLookup` | [Java](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/api/menu/MenuBlockEntityLookup.java) |

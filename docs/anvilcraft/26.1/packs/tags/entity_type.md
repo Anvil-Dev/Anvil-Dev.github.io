@@ -14,19 +14,19 @@
 }
 ```
 
-[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/generated/resources/data/anvilcraft/tags/entity_type/amulet_valid/silence.json)
+[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/generated/resources/data/anvilcraft/tags/entity_type/amulet_valid/silence.json)
 
 ## 标签目录
 
 | 标签 ID | 内置文件 |
 | --- | --- |
-| `anvilcraft:amulet_valid` | [查看条目](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/generated/resources/data/anvilcraft/tags/entity_type/amulet_valid.json) |
-| `anvilcraft:amulet_valid/anvil` | [查看条目](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/generated/resources/data/anvilcraft/tags/entity_type/amulet_valid/anvil.json) |
-| `anvilcraft:amulet_valid/armadillo` | [查看条目](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/generated/resources/data/anvilcraft/tags/entity_type/amulet_valid/armadillo.json) |
-| `anvilcraft:amulet_valid/cat` | [查看条目](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/generated/resources/data/anvilcraft/tags/entity_type/amulet_valid/cat.json) |
-| `anvilcraft:amulet_valid/dog` | [查看条目](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/generated/resources/data/anvilcraft/tags/entity_type/amulet_valid/dog.json) |
-| `anvilcraft:amulet_valid/emerald` | [查看条目](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/generated/resources/data/anvilcraft/tags/entity_type/amulet_valid/emerald.json) |
-| `anvilcraft:amulet_valid/sapphire` | [查看条目](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/generated/resources/data/anvilcraft/tags/entity_type/amulet_valid/sapphire.json) |
-| `anvilcraft:amulet_valid/silence` | [查看条目](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/generated/resources/data/anvilcraft/tags/entity_type/amulet_valid/silence.json) |
-| `anvilcraft:falling_giant_anvil_damage_immune` | [查看条目](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/generated/resources/data/anvilcraft/tags/entity_type/falling_giant_anvil_damage_immune.json) |
-| `minecraft:arrows` | [查看条目](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/generated/resources/data/minecraft/tags/entity_type/arrows.json) |
+| `anvilcraft:amulet_valid` | [查看条目](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/generated/resources/data/anvilcraft/tags/entity_type/amulet_valid.json) |
+| `anvilcraft:amulet_valid/anvil` | [查看条目](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/generated/resources/data/anvilcraft/tags/entity_type/amulet_valid/anvil.json) |
+| `anvilcraft:amulet_valid/armadillo` | [查看条目](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/generated/resources/data/anvilcraft/tags/entity_type/amulet_valid/armadillo.json) |
+| `anvilcraft:amulet_valid/cat` | [查看条目](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/generated/resources/data/anvilcraft/tags/entity_type/amulet_valid/cat.json) |
+| `anvilcraft:amulet_valid/dog` | [查看条目](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/generated/resources/data/anvilcraft/tags/entity_type/amulet_valid/dog.json) |
+| `anvilcraft:amulet_valid/emerald` | [查看条目](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/generated/resources/data/anvilcraft/tags/entity_type/amulet_valid/emerald.json) |
+| `anvilcraft:amulet_valid/sapphire` | [查看条目](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/generated/resources/data/anvilcraft/tags/entity_type/amulet_valid/sapphire.json) |
+| `anvilcraft:amulet_valid/silence` | [查看条目](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/generated/resources/data/anvilcraft/tags/entity_type/amulet_valid/silence.json) |
+| `anvilcraft:falling_giant_anvil_damage_immune` | [查看条目](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/generated/resources/data/anvilcraft/tags/entity_type/falling_giant_anvil_damage_immune.json) |
+| `minecraft:arrows` | [查看条目](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/generated/resources/data/minecraft/tags/entity_type/arrows.json) |

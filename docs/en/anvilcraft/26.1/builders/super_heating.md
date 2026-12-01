@@ -2,32 +2,32 @@
 
 Writes input items and furnace environment into a super-heating recipe. Outputs use weighted item stacks.
 
-Configure at least one item ingredient. An empty list throws IllegalArgumentException in validate. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/wrap/SuperHeatingRecipe.java#L273)
+Configure at least one item ingredient. An empty list throws IllegalArgumentException in validate. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/wrap/SuperHeatingRecipe.java#L273)
 
 Call `generate` from your add-on’s data provider with the current `RecipeOutput`. Data generation writes recipe `example:super_heating/guide` to `data/example/recipe/super_heating/guide.json`.
 
 ```java
 package dev.example.recipebuild;
 
+import dev.dubhe.anvilcraft.init.block.ModBlocks;
 import dev.dubhe.anvilcraft.recipe.anvil.wrap.SuperHeatingRecipe;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.data.recipes.RecipeOutput;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.Items;
-import net.minecraft.world.level.block.Blocks;
 
 public final class SuperHeatingRecipes {
     public static void generate(RecipeOutput destination) {
         SuperHeatingRecipe.builder()
-            .requires(Blocks.COAL_BLOCK, 8)
-            .result(Items.DIAMOND)
+            .requires(ModBlocks.END_DUST)
+            .result(Items.END_STONE)
             .save(destination, ResourceKey.create(Registries.RECIPE, Identifier.fromNamespaceAndPath("example", "super_heating/guide")));
     }
 }
 ```
 
-Implementation uses an actual recipe chain from upstream `SuperHeatingRecipeLoader.init`. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/data/recipe/SuperHeatingRecipeLoader.java#L122)
+Implementation uses an actual recipe chain from upstream `SuperHeatingRecipeLoader.init`. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/data/recipe/SuperHeatingRecipeLoader.java#L127)
 
 | Entrypoint | Calling Convention |
 | --- | --- |

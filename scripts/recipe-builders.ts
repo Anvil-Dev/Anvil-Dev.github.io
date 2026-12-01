@@ -278,6 +278,10 @@ function candidate(call: Call, names: string[]) {
     const q = typeNames.get(id)
     if (q && q.slice(0, q.lastIndexOf('.')) === call.pkg && !named.has(id)) needed.push('import ' + q + ';')
   }
+  if (used.has('HolderGetter') && !needed.some((i) => i.endsWith('.HolderGetter;')))
+    needed.push('import net.minecraft.core.HolderGetter;')
+  if (used.has('Block') && !needed.some((i) => i.endsWith('.Block;')))
+    needed.push('import net.minecraft.world.level.block.Block;')
   return { call, params, imports: needed, helpers }
 }
 type Sample = NonNullable<ReturnType<typeof candidate>>

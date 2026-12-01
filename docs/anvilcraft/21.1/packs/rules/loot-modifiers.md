@@ -12,7 +12,7 @@
 }
 ```
 
-[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/generated/resources/data/neoforge/loot_modifiers/global_loot_modifiers.json)
+[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/generated/resources/data/neoforge/loot_modifiers/global_loot_modifiers.json)
 
 修饰器文件放在 `data/<命名空间>/loot_modifiers/<名称>.json`。`type` 为实现 ID，`conditions` 为战利品条件数组，空数组允许在任意满足实现要求的上下文尝试。内置熔炼和瓦解逻辑由代码实现。
 
@@ -23,6 +23,6 @@
 }
 ```
 
-[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/generated/resources/data/anvilcraft/loot_modifiers/smelting_loot_modifier.json)
+[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/generated/resources/data/anvilcraft/loot_modifiers/smelting_loot_modifier.json)
 
-[ModLootModifiers.java](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/init/loot/ModLootModifiers.java) · [ModLootItemFunctions.java](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/init/loot/ModLootItemFunctions.java)
+[ModLootModifiers.java](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/init/loot/ModLootModifiers.java) · [ModLootItemFunctions.java](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/init/loot/ModLootItemFunctions.java)

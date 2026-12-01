@@ -7,4 +7,4 @@
 - [注册自己的载荷](./registration)演示用独立命名空间注册服务端查询。
 - [大数据的分片传输](./split)说明编码器、分片大小、线程与交付时机。
 
-在模组事件总线的 `RegisterPayloadHandlersEvent` 中，AnvilCraft 用协议版本字符串 `"2"` 建立 `PayloadRegistrar`，调用 `NetworkRegistrar.register(registrar, AnvilCraft.MOD_ID)`。依赖方发送内置包时直接使用包类型。自行注册同名 ID 会与原注册冲突。[内置协议注册](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/AnvilCraft.java)
+在模组事件总线的 `RegisterPayloadHandlersEvent` 中，AnvilCraft 用协议版本字符串 `"2"` 建立 `PayloadRegistrar`，调用 `NetworkRegistrar.register(registrar, AnvilCraft.MOD_ID)`。依赖方发送内置包时直接使用包类型。自行注册同名 ID 会与原注册冲突。[内置协议注册](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/AnvilCraft.java)

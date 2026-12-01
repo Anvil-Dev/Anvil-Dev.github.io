@@ -4,14 +4,14 @@ EnergyHelper 从给定方块面查询 Capabilities.Energy.BLOCK，在根事务�
 
 ## 源码中的用例
 
-- [`ModCapabilities` · 第 268 行](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/init/ModCapabilities.java#L268)
+- [`ModCapabilities` · 第 299 行](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/init/ModCapabilities.java#L299)
 
 ## 接口和参数
 
 | 类型 | 声明 |
 | --- | --- |
-| `EnergyHelper` | [Java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/api/energy/EnergyHelper.java) |
-| `ItemFEStorage` | [Java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/api/energy/ItemFEStorage.java) |
-| `IEnergyHandlerHolder` | [Java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/api/energy/IEnergyHandlerHolder.java) |
+| `EnergyHelper` | [Java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/api/energy/EnergyHelper.java) |
+| `ItemFEStorage` | [Java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/api/energy/ItemFEStorage.java) |
+| `IEnergyHandlerHolder` | [Java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/api/energy/IEnergyHandlerHolder.java) |
 
 <!-- source-guide -->

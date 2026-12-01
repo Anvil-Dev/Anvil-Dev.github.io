@@ -2,31 +2,31 @@
 
 用一组方块状态谓词描述受压材料，将指定位置改成结果方块。
 
-用两次 input 提供一对输入方块，并指定非空结果。多写或少写任意一个输入都会让 validate 抛 IllegalArgumentException。 [构建器校验](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/wrap/BlockCompressRecipe.java#L184)
+用两次 input 提供一对输入方块，并指定非空结果。多写或少写任意一个输入都会让 validate 抛 IllegalArgumentException。 [构建器校验](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/wrap/BlockCompressRecipe.java#L184)
 
 在附属模组的数据生成提供器中调用 `generate`，传入当前 `RecipeOutput`。运行数据生成后，配方 ID 为 `example:block_compress/guide`，文件位于 `data/example/recipe/block_compress/guide.json`。
 
 ```java
 package dev.example.recipebuild;
 
-import dev.dubhe.anvilcraft.init.block.ModBlocks;
 import dev.dubhe.anvilcraft.recipe.anvil.wrap.BlockCompressRecipe;
 import net.minecraft.data.recipes.RecipeOutput;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.level.block.Blocks;
+import net.neoforged.neoforge.common.Tags;
 
 public final class BlockCompressRecipes {
     public static void generate(RecipeOutput destination) {
         BlockCompressRecipe.builder()
-                    .input(Blocks.IRON_BLOCK)
-                    .input(Blocks.IRON_BLOCK)
-                    .result(ModBlocks.WIP_BLOCK.get())
+            .input(Blocks.WARPED_WART_BLOCK)
+            .input(Tags.Blocks.NETHERRACKS)
+            .result(Blocks.WARPED_NYLIUM)
             .save(destination, ResourceLocation.fromNamespaceAndPath("example", "block_compress/guide"));
     }
 }
 ```
 
-实现采用上游 `ProceduralProcessRecipeLoader.init` 中的一条实际配方链。 [原始配方调用](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/data/recipe/ProceduralProcessRecipeLoader.java#L290)
+实现采用上游 `BlockCompressRecipeLoader.init` 中的一条实际配方链。 [原始配方调用](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/data/recipe/BlockCompressRecipeLoader.java#L23)
 
 | 入口 | 调用约定 |
 | --- | --- |

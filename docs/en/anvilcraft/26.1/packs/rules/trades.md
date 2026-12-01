@@ -18,7 +18,7 @@ Create a trade in `data/<namespace>/villager_trade/<trade>.json` and add it to t
 }
 ```
 
-[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/generated/resources/data/anvilcraft/villager_trade/jeweler/emerald_for_tinted_glass.json)
+[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/generated/resources/data/anvilcraft/villager_trade/jeweler/emerald_for_tinted_glass.json)
 
 | Field | Type | Usage and defaults |
 | --- | --- | --- |
@@ -45,8 +45,8 @@ Create a trade in `data/<namespace>/villager_trade/<trade>.json` and add it to t
 }
 ```
 
-[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/generated/resources/data/anvilcraft/trade_set/jeweler/level_5.json)
+[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/generated/resources/data/anvilcraft/trade_set/jeweler/level_5.json)
 
 The required `trades` field references the trades available for selection. The required `amount` number provider determines how many to draw. `random_sequence` is an optional random sequence ID.
 
-[ModVillagerTrades.java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/init/entity/ModVillagerTrades.java) · [ModTradeSets.java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/init/entity/ModTradeSets.java)
+[ModVillagerTrades.java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/init/entity/ModVillagerTrades.java) · [ModTradeSets.java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/init/entity/ModTradeSets.java)

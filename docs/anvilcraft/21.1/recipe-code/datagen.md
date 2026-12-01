@@ -65,4 +65,4 @@ sourceSets.main.resources.srcDir 'src/generated/resources'
 | `input(Block)`、`result(Block)` | 传入已注册的方块。本例匹配圆石，成功后写入沙砾。 |
 | `ResourceLocation` | 指定配方文件相对路径。同一次生成中重复提交一个配方 ID 会报错。 |
 
-[方块粉碎的 JSON 字段](../packs/impact/block_crush) · [其他配方的构建器](../builders/) · [上游的数据生成配置](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/gradle/scripts/moddevgradle.gradle)
+[方块粉碎的 JSON 字段](../packs/impact/block_crush) · [其他配方的构建器](../builders/) · [上游的数据生成配置](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/gradle/scripts/moddevgradle.gradle)

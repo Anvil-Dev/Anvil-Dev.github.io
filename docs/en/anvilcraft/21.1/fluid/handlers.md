@@ -28,3 +28,7 @@ public final class InfiniteInlet {
 | `VoidFluidHandler.INSTANCE` | Always reports one empty slot, accepts and discards all input, and returns an empty stack from both `drain` overloads. Suitable for trash cans. |
 | `OnlyDrainFluidTank(int[, Predicate<FluidStack>])` | Always returns `0` to external `fill`. The `@ApiStatus.Internal`-annotated `internalFill` is for the producer side implementing it. |
 | `IFluidHandlerHolder.getFluidHandler(): IFluidHandler` | Provides an accessor for objects holding a tank. Connecting external pipes still requires exposing NeoForge's fluid capability on the corresponding faces. |
+| `FluidItemRegistryAccess.get(): HolderLookup.Provider` | Resolves a registry lookup provider (preferring the running server, falling back to the client level), returning `null` when no world context exists such as during data generation. |
+| `FluidTankItemHandler(ItemStack)` | Implements `IFluidHandlerItem` for item-form Fluid Tanks so they participate in generic item fluid interactions. |
+| `LargeFluidTankItemHandler(ItemStack)` | Implements `IFluidHandlerItem` for item-form Large Fluid Tanks, deriving tank count and per-tank capacity from the stored tank data. |
+| `StorageFluidPortItemHandler(ItemStack)` | Implements `IFluidHandlerItem` for item-form Storage Fluid Ports, exposing single-tank read and write operations at port capacity. |

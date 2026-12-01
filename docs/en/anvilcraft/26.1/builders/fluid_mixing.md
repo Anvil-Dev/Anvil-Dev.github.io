@@ -2,7 +2,7 @@
 
 Defines fluid ingredients with amounts, plus item or fluid results, for the mixer.
 
-Supply 2 to 4 inputs, with at most three item inputs and three fluid inputs, and 1 to 6 outputs. Validation rejects air, nonpositive item counts, and empty fluids. Enabling `consumeMaximum` allows only fluid outputs. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/FluidMixingRecipe.java#L340)
+Supply 2 to 4 inputs, with at most three item inputs and three fluid inputs, and 1 to 6 outputs. Validation rejects air, nonpositive item counts, and empty fluids. Enabling `consumeMaximum` allows only fluid outputs. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/FluidMixingRecipe.java#L340)
 
 Call `generate` from your add-on’s data provider with the current `RecipeOutput`. Data generation writes recipe `example:fluid_mixing/guide` to `data/example/recipe/fluid_mixing/guide.json`.
 
@@ -29,7 +29,7 @@ public final class FluidMixingRecipes {
 }
 ```
 
-The example follows a recipe from `FluidMixingRecipeLoader.init`. The caller supplies `RegistrumRecipeProvider provider` from the data generation context. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/data/recipe/FluidMixingRecipeLoader.java#L11)
+The example follows a recipe from `FluidMixingRecipeLoader.init`. The caller supplies `RegistrumRecipeProvider provider` from the data generation context. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/data/recipe/FluidMixingRecipeLoader.java#L11)
 
 | Entrypoint | Calling Convention |
 | --- | --- |

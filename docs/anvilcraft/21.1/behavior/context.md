@@ -50,4 +50,4 @@ public final class PressScore {
 | `boolean has(String key)` | 判断是否已写入该键 | 实现检查 map 是否包含键。不要将 null 存入后据此判断值可读。 |
 | `<T1> T1 getAttachment(String key, Class<T1> ty)` | 用类型令牌取出已知值 | `ty.isInstance(item)` 成功后才转换。应使用 `Integer.class` 等包装类型。已存在且类型不匹配时抛 `IllegalArgumentException`。缺键或值为 null 时，错误提示内部的 `item.getClass()` 会抛 `NullPointerException`。 |
 
-[查看 ExecutionContext 实现](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/api/behavior/ExecutionContext.java#L18)
+[查看 ExecutionContext 实现](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/api/behavior/ExecutionContext.java#L18)

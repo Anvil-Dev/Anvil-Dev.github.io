@@ -2,7 +2,7 @@
 
 Specifies 1 to 6 ingredient predicates and a result stack for energy weapons. Can be paired with NeoForge load conditions when depending on external mods.
 
-The recipe requires 1 to 6 ingredients and a result template. If the count is outside that range or the result is null, `validate` throws `IllegalArgumentException`. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/EnergyWeaponMakeRecipe.java#L180)
+The recipe requires 1 to 6 ingredients and a result template. If the count is outside that range or the result is null, `validate` throws `IllegalArgumentException`. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/EnergyWeaponMakeRecipe.java#L180)
 
 Call `generate` from your add-on’s data provider with the current `RecipeOutput`. Data generation writes recipe `example:energy_weapon_make/guide` to `data/example/recipe/energy_weapon_make/guide.json`.
 
@@ -28,7 +28,7 @@ public final class EnergyWeaponMakeRecipes {
 }
 ```
 
-Implementation uses an actual recipe chain from upstream `EnergyWeaponMakeRecipeLoader.init`. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/data/recipe/EnergyWeaponMakeRecipeLoader.java#L26)
+Implementation uses an actual recipe chain from upstream `EnergyWeaponMakeRecipeLoader.init`. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/data/recipe/EnergyWeaponMakeRecipeLoader.java#L26)
 
 | Entrypoint | Calling Convention |
 | --- | --- |

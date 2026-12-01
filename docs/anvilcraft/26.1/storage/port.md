@@ -1,6 +1,6 @@
 # 从端口接收玩家交互
 
-端口方块和网络包经由 IStoragePort 分发点击。主键用于即时取出，副键可处理标记、插入或流体。按住左键会重复检测，拦截器要能重复调用。
+端口方块和网络包经由 IStoragePort 分发点击。主键用于即时取出，副键可处理标记、插入或流体。按住左键会重复检测，拦截器要能重复调用。流体端口在 `StorageFluidPortBlockEntity` 中单独记录流体标记：空端口仅在已标记流体时以 0 mB 占位参与汇总并接收界面的流体灌入，可通过铁砧锤取消标记（触发 `StoragePortUnmarkPacket`）。
 
 ## 源码中的用例
 
@@ -87,19 +87,19 @@ public class ServerLifecycleEventListener {
 
 :::
 
-[原始文件](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/event/ServerLifecycleEventListener.java)
+[原始文件](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/event/ServerLifecycleEventListener.java)
 
-- [`StorageFluidPortBlockEntity` · 第 442 行](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/entity/StorageFluidPortBlockEntity.java#L442)
-- [`StoragePortBlockEntity` · 第 274 行](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/entity/StoragePortBlockEntity.java#L274)
-- [`StoragePortConsolidatorBlockEntity` · 第 215 行](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/entity/StoragePortConsolidatorBlockEntity.java#L215)
-- [`AbstractStoragePortBlock` · 第 95 行](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/logistics/storage/AbstractStoragePortBlock.java#L95)
-- [`LinkedStorageItemHandler` · 第 28 行](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/api/itemhandler/unlimited/LinkedStorageItemHandler.java#L28)
+- [`StorageFluidPortBlockEntity` · 第 451 行](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/entity/StorageFluidPortBlockEntity.java#L451)
+- [`StoragePortBlockEntity` · 第 274 行](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/entity/StoragePortBlockEntity.java#L274)
+- [`StoragePortConsolidatorBlockEntity` · 第 215 行](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/entity/StoragePortConsolidatorBlockEntity.java#L215)
+- [`AbstractStoragePortBlock` · 第 95 行](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/logistics/storage/AbstractStoragePortBlock.java#L95)
+- [`LinkedStorageItemHandler` · 第 28 行](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/api/itemhandler/unlimited/LinkedStorageItemHandler.java#L28)
 
 ## 接口和参数
 
 | 类型 | 声明 |
 | --- | --- |
-| `IStoragePort` | [Java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/api/IStoragePort.java) |
-| `StoragePortManager` | [Java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/api/StoragePortManager.java) |
+| `IStoragePort` | [Java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/api/IStoragePort.java) |
+| `StoragePortManager` | [Java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/api/StoragePortManager.java) |
 
 <!-- source-guide -->

@@ -27,7 +27,7 @@
 }
 ```
 
-[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/generated/resources/data/anvilcraft/enchantment/beheading.json)
+[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/generated/resources/data/anvilcraft/enchantment/beheading.json)
 
 ## 类型与字段
 
@@ -35,34 +35,34 @@
 
 | 字段 | JSON 类型或解码器 | 必填与默认值 | 用途 |
 | --- | --- | --- | --- |
-| `range` | 整数 | 可省略，默认 `3` | 作用范围 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/enchantment/HarvestLeftClickEffect.java#L29) |
+| `range` | 整数 | 可省略，默认 `3` | 作用范围 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/enchantment/HarvestLeftClickEffect.java#L29) |
 
-[HarvestLeftClickEffect.java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/enchantment/HarvestLeftClickEffect.java)
+[HarvestLeftClickEffect.java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/enchantment/HarvestLeftClickEffect.java)
 
 ### `anvilcraft:harvest_right_click`
 
 | 字段 | JSON 类型或解码器 | 必填与默认值 | 用途 |
 | --- | --- | --- | --- |
-| `range` | 整数 | 可省略，默认 `3` | 作用范围 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/enchantment/HarvestRightClickEffect.java#L36) |
+| `range` | 整数 | 可省略，默认 `3` | 作用范围 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/enchantment/HarvestRightClickEffect.java#L36) |
 
-[HarvestRightClickEffect.java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/enchantment/HarvestRightClickEffect.java)
+[HarvestRightClickEffect.java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/enchantment/HarvestRightClickEffect.java)
 
 ### `anvilcraft:felling`
 
 | 字段 | JSON 类型或解码器 | 必填与默认值 | 用途 |
 | --- | --- | --- | --- |
-| `range` | 整数 | 可省略，默认 `3` | 作用范围 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/enchantment/FellingEffect.java#L27) |
+| `range` | 整数 | 可省略，默认 `3` | 作用范围 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/enchantment/FellingEffect.java#L27) |
 
-[FellingEffect.java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/enchantment/FellingEffect.java)
+[FellingEffect.java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/enchantment/FellingEffect.java)
 
 ### `anvilcraft:in_range_modify`
 
 | 字段 | JSON 类型或解码器 | 必填与默认值 | 用途 |
 | --- | --- | --- | --- |
-| `min` | `LevelBasedValue.CODEC` | 可省略，默认 `InRangeModifyEffect.MIN` | 下限 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/enchantment/InRangeModifyEffect.java#L18) |
-| `max` | `LevelBasedValue.CODEC` | 可省略，默认 `InRangeModifyEffect.MAX` | 上限 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/enchantment/InRangeModifyEffect.java#L21) |
-| `modifier` | `EnchantmentValueEffect.CODEC` | 必填 | 区间内执行的数值修正 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/enchantment/InRangeModifyEffect.java#L24) |
+| `min` | `LevelBasedValue.CODEC` | 可省略，默认 `InRangeModifyEffect.MIN` | 下限 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/enchantment/InRangeModifyEffect.java#L18) |
+| `max` | `LevelBasedValue.CODEC` | 可省略，默认 `InRangeModifyEffect.MAX` | 上限 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/enchantment/InRangeModifyEffect.java#L21) |
+| `modifier` | `EnchantmentValueEffect.CODEC` | 必填 | 区间内执行的数值修正 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/enchantment/InRangeModifyEffect.java#L24) |
 
-[InRangeModifyEffect.java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/enchantment/InRangeModifyEffect.java)
+[InRangeModifyEffect.java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/enchantment/InRangeModifyEffect.java)
 
-[ModEnchantmentEffects.java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/init/enchantment/ModEnchantmentEffects.java)
+[ModEnchantmentEffects.java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/init/enchantment/ModEnchantmentEffects.java)

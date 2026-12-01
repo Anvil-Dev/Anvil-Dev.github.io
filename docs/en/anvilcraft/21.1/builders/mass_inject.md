@@ -2,7 +2,7 @@
 
 Assigns a mass value to items eligible for mass injection. Materials of the same category can be matched together using an ingredient tag.
 
-Requires a non-empty item ingredient and a positive mass; mass 0 is rejected by validate. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/MassInjectRecipe.java#L304)
+Requires a non-empty item ingredient and a positive mass; mass 0 is rejected by validate. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/MassInjectRecipe.java#L304)
 
 Call `generate` from your add-on’s data provider with the current `RecipeOutput`. Data generation writes recipe `example:mass_inject/guide` to `data/example/recipe/mass_inject/guide.json`.
 
@@ -23,7 +23,7 @@ public final class MassInjectRecipes {
 }
 ```
 
-The example follows a recipe from `MassInjectRecipeLoader.addTag`. The caller supplies `TagKey<Item> tag`, and `int mass` from the data generation context. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/data/recipe/MassInjectRecipeLoader.java#L84)
+The example follows a recipe from `MassInjectRecipeLoader.addTag`. The caller supplies `TagKey<Item> tag`, and `int mass` from the data generation context. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/data/recipe/MassInjectRecipeLoader.java#L84)
 
 | Entrypoint | Calling Convention |
 | --- | --- |

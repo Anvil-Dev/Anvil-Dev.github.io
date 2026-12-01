@@ -2,7 +2,7 @@
 
 Processes item entities with the crushing table. Material predicates accept item tags, and the result list can assign individual probabilities to different outputs.
 
-Checks the ingredient and result lists before submission. Both require at least one entry; an empty list triggers IllegalArgumentException. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/wrap/AbstractProcessRecipe.java#L456)
+Checks the ingredient and result lists before submission. Both require at least one entry; an empty list triggers IllegalArgumentException. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/wrap/AbstractProcessRecipe.java#L456)
 
 Call `generate` from your add-on’s data provider with the current `RecipeOutput`. Data generation writes recipe `example:item_crush/guide` to `data/example/recipe/item_crush/guide.json`.
 
@@ -12,20 +12,18 @@ package dev.example.recipebuild;
 import dev.dubhe.anvilcraft.recipe.anvil.wrap.ItemCrushRecipe;
 import net.minecraft.data.recipes.RecipeOutput;
 import net.minecraft.resources.ResourceLocation;
-import net.minecraft.tags.ItemTags;
 import net.minecraft.world.item.Items;
+import net.neoforged.neoforge.common.Tags;
 
 public final class ItemCrushRecipes {
     public static void generate(RecipeOutput destination) {
-        ItemCrushRecipe.builder()
-            .requires(ItemTags.WOOL)
-            .result(Items.STRING, 4)
+        ItemCrushRecipe.builder().requires(Tags.Items.GRAVELS).result(Items.SAND, 0.8f)
             .save(destination, ResourceLocation.fromNamespaceAndPath("example", "item_crush/guide"));
     }
 }
 ```
 
-Implementation uses an actual recipe chain from upstream `ItemCrushRecipeLoader.init`. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/data/recipe/ItemCrushRecipeLoader.java#L41)
+Implementation uses an actual recipe chain from upstream `ItemCrushRecipeLoader.init`. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/data/recipe/ItemCrushRecipeLoader.java#L185)
 
 | Entrypoint | Calling Convention |
 | --- | --- |

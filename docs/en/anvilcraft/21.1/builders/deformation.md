@@ -2,7 +2,7 @@
 
 Specifies a smithing template, material predicate, and a group of items participating in deformation.
 
-Provide at least two inputs participating in deformation and configure the material predicate. Fewer than two inputs or a null material throws IllegalArgumentException on save. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/recipe/frost/DeformationRecipe.java#L166)
+Provide at least two inputs participating in deformation and configure the material predicate. Fewer than two inputs or a null material throws IllegalArgumentException on save. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/recipe/frost/DeformationRecipe.java#L166)
 
 Call `generate` from your add-on’s data provider with the current `RecipeOutput`. Data generation writes recipe `example:deformation/guide` to `data/example/recipe/deformation/guide.json`.
 
@@ -26,7 +26,7 @@ public final class DeformationRecipes {
 }
 ```
 
-Implementation uses an actual recipe chain from upstream `DeformationRecipeLoader.init`. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/data/recipe/DeformationRecipeLoader.java#L70)
+Implementation uses an actual recipe chain from upstream `DeformationRecipeLoader.init`. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/data/recipe/DeformationRecipeLoader.java#L78)
 
 | Entrypoint | Calling Convention |
 | --- | --- |

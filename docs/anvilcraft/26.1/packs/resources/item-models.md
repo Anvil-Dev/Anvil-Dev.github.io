@@ -15,7 +15,7 @@
 }
 ```
 
-[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/generated/resources/assets/anvilcraft/items/fluid_tank.json)
+[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/generated/resources/assets/anvilcraft/items/fluid_tank.json)
 
 | 字段路径 | 类型 | 要求与含义 |
 | --- | --- | --- |
@@ -29,20 +29,20 @@
 
 | 类型 | 字段或来源 |
 | --- | --- |
-| `anvilcraft:celestial_forging_anvil` |  [CelestialForgingAnvilItemRenderer.java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/client/renderer/item/CelestialForgingAnvilItemRenderer.java) |
-| `anvilcraft:filter` | 仅需类型 ID。 [FilterItemRenderer.java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/client/renderer/item/FilterItemRenderer.java) |
-| `anvilcraft:disk` | 仅需类型 ID。 [DiskItemRenderer.java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/client/renderer/item/DiskItemRenderer.java) |
-| `anvilcraft:spectral_slingshot` | 仅需类型 ID。 [SpectralSlingshotRenderer.java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/client/renderer/item/SpectralSlingshotRenderer.java) |
-| `anvilcraft:spectral_weapon_launcher` | 仅需类型 ID。 [SpectralWeaponLauncherRenderer.java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/client/renderer/item/SpectralWeaponLauncherRenderer.java) |
-| `anvilcraft:creative_crate` | 仅需类型 ID。 [CreativeCrateItemRenderer.java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/client/renderer/item/CreativeCrateItemRenderer.java) |
-| `anvilcraft:creative_fluid_tank` | 仅需类型 ID。 [CreativeFluidTankItemRenderer.java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/client/renderer/item/CreativeFluidTankItemRenderer.java) |
-| `anvilcraft:fluid_tank` | 仅需类型 ID。 [FluidTankItemRenderer.java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/client/renderer/item/FluidTankItemRenderer.java) |
-| `anvilcraft:has_mob_block` |  [HasMobBlockItemRenderer.java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/client/renderer/item/HasMobBlockItemRenderer.java) |
-| `anvilcraft:large_fluid_tank` | 仅需类型 ID。 [LargeFluidTankItemRenderer.java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/client/renderer/item/LargeFluidTankItemRenderer.java) |
-| `anvilcraft:storage_port` | 仅需类型 ID。 [StoragePortItemRenderer.java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/client/renderer/item/StoragePortItemRenderer.java) |
-| `anvilcraft:storage_fluid_port` | 仅需类型 ID。 [StorageFluidPortItemRenderer.java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/client/renderer/item/StorageFluidPortItemRenderer.java) |
-| `anvilcraft:ruins_block` | 仅需类型 ID。 [RuinsBlockItemRenderer.java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/client/renderer/item/RuinsBlockItemRenderer.java) |
-| `anvilcraft:monolith` |  [MonolithItemRenderer.java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/client/renderer/item/MonolithItemRenderer.java) |
+| `anvilcraft:celestial_forging_anvil` |  [CelestialForgingAnvilItemRenderer.java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/client/renderer/item/CelestialForgingAnvilItemRenderer.java) |
+| `anvilcraft:filter` | 仅需类型 ID。 [FilterItemRenderer.java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/client/renderer/item/FilterItemRenderer.java) |
+| `anvilcraft:disk` | 仅需类型 ID。 [DiskItemRenderer.java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/client/renderer/item/DiskItemRenderer.java) |
+| `anvilcraft:spectral_slingshot` | 仅需类型 ID。 [SpectralSlingshotRenderer.java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/client/renderer/item/SpectralSlingshotRenderer.java) |
+| `anvilcraft:spectral_weapon_launcher` | 仅需类型 ID。 [SpectralWeaponLauncherRenderer.java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/client/renderer/item/SpectralWeaponLauncherRenderer.java) |
+| `anvilcraft:creative_crate` | 仅需类型 ID。 [CreativeCrateItemRenderer.java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/client/renderer/item/CreativeCrateItemRenderer.java) |
+| `anvilcraft:creative_fluid_tank` | 仅需类型 ID。 [CreativeFluidTankItemRenderer.java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/client/renderer/item/CreativeFluidTankItemRenderer.java) |
+| `anvilcraft:fluid_tank` | 仅需类型 ID。 [FluidTankItemRenderer.java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/client/renderer/item/FluidTankItemRenderer.java) |
+| `anvilcraft:has_mob_block` |  [HasMobBlockItemRenderer.java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/client/renderer/item/HasMobBlockItemRenderer.java) |
+| `anvilcraft:large_fluid_tank` | 仅需类型 ID。 [LargeFluidTankItemRenderer.java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/client/renderer/item/LargeFluidTankItemRenderer.java) |
+| `anvilcraft:storage_port` | 仅需类型 ID。 [StoragePortItemRenderer.java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/client/renderer/item/StoragePortItemRenderer.java) |
+| `anvilcraft:storage_fluid_port` | 仅需类型 ID。 [StorageFluidPortItemRenderer.java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/client/renderer/item/StorageFluidPortItemRenderer.java) |
+| `anvilcraft:ruins_block` | 仅需类型 ID。 [RuinsBlockItemRenderer.java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/client/renderer/item/RuinsBlockItemRenderer.java) |
+| `anvilcraft:monolith` |  [MonolithItemRenderer.java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/client/renderer/item/MonolithItemRenderer.java) |
 
 ## 装备贴图
 
@@ -61,4 +61,4 @@
 }
 ```
 
-[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/resources/assets/anvilcraft/equipment/ionocraft_backpack.json)
+[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/resources/assets/anvilcraft/equipment/ionocraft_backpack.json)

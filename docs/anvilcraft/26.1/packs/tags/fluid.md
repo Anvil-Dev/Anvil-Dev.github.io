@@ -12,15 +12,15 @@
 }
 ```
 
-[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/generated/resources/data/anvilcraft/tags/fluid/cannot_be_infinite.json)
+[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/generated/resources/data/anvilcraft/tags/fluid/cannot_be_infinite.json)
 
 ## 标签目录
 
 | 标签 ID | 内置文件 |
 | --- | --- |
-| `anvilcraft:cannot_be_infinite` | [查看条目](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/generated/resources/data/anvilcraft/tags/fluid/cannot_be_infinite.json) |
-| `anvilcraft:ignitable` | [查看条目](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/generated/resources/data/anvilcraft/tags/fluid/ignitable.json) |
-| `anvilcraft:menger_sponge_can_absorb` | [查看条目](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/generated/resources/data/anvilcraft/tags/fluid/menger_sponge_can_absorb.json) |
-| `c:cement` | [查看条目](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/generated/resources/data/c/tags/fluid/cement.json) |
-| `c:experience` | [查看条目](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/generated/resources/data/c/tags/fluid/experience.json) |
-| `c:oil` | [查看条目](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/generated/resources/data/c/tags/fluid/oil.json) |
+| `anvilcraft:cannot_be_infinite` | [查看条目](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/generated/resources/data/anvilcraft/tags/fluid/cannot_be_infinite.json) |
+| `anvilcraft:ignitable` | [查看条目](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/generated/resources/data/anvilcraft/tags/fluid/ignitable.json) |
+| `anvilcraft:menger_sponge_can_absorb` | [查看条目](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/generated/resources/data/anvilcraft/tags/fluid/menger_sponge_can_absorb.json) |
+| `c:cement` | [查看条目](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/generated/resources/data/c/tags/fluid/cement.json) |
+| `c:experience` | [查看条目](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/generated/resources/data/c/tags/fluid/experience.json) |
+| `c:oil` | [查看条目](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/generated/resources/data/c/tags/fluid/oil.json) |

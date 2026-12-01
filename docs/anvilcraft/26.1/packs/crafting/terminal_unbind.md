@@ -20,7 +20,7 @@
 }
 ```
 
-[内置配方原文件](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/generated/resources/data/anvilcraft/recipe/hyperdimension_terminal_unbind.json)
+[内置配方原文件](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/generated/resources/data/anvilcraft/recipe/hyperdimension_terminal_unbind.json)
 
 ## 字段与取值
 
@@ -28,4 +28,4 @@
 
 `ingredients`（必填，原料数组）中的每个元素匹配一个格子，`result`（必填，物品栈模板）提供新的终端。`group` 和 `category` 是可选的配方书信息。
 
-[配方实现与匹配规则](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/TerminalUnbindRecipe.java)
+[配方实现与匹配规则](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/TerminalUnbindRecipe.java)

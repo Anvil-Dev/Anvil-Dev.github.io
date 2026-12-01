@@ -2,7 +2,7 @@
 
 匹配要发生转换的方块状态，再设置转换后的方块及其概率。
 
-需要可识别的门类型 ID 和非空结果；遗漏任一项都会触发 IllegalArgumentException。 [构建器校验](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/recipe/PortalConversionRecipe.java#L252)
+需要可识别的门类型 ID 和非空结果；遗漏任一项都会触发 IllegalArgumentException。 [构建器校验](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/recipe/PortalConversionRecipe.java#L252)
 
 在附属模组的数据生成提供器中调用 `generate`，传入当前 `RecipeOutput`。运行数据生成后，配方 ID 为 `example:portal_conversion/guide`，文件位于 `data/example/recipe/portal_conversion/guide.json`。
 
@@ -27,7 +27,7 @@ public final class PortalConversionRecipes {
 }
 ```
 
-实现采用上游 `PortalConversionRecipeLoader.spectral` 中的一条实际配方链。其中 `Block anvil`、`float chance` 由调用者按生成环境传入。 [原始配方调用](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/data/recipe/PortalConversionRecipeLoader.java#L24)
+实现采用上游 `PortalConversionRecipeLoader.spectral` 中的一条实际配方链。其中 `Block anvil`、`float chance` 由调用者按生成环境传入。 [原始配方调用](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/data/recipe/PortalConversionRecipeLoader.java#L24)
 
 | 入口 | 调用约定 |
 | --- | --- |

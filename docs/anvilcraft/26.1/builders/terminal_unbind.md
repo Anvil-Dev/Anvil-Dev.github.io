@@ -33,7 +33,7 @@ public final class TerminalUnbindRecipes {
 }
 ```
 
-实现采用上游 `RegistrumItemRecipeLoader.hyperdimensionTerminalUnbind` 中的一条实际配方链。其中 `HolderGetter<Item> lookup` 由调用者按生成环境传入。 [原始配方调用](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/data/recipe/RegistrumItemRecipeLoader.java#L851)
+实现采用上游 `RegistrumItemRecipeLoader.hyperdimensionTerminalUnbind` 中的一条实际配方链。其中 `HolderGetter<Item> lookup` 由调用者按生成环境传入。 [原始配方调用](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/data/recipe/RegistrumItemRecipeLoader.java#L857)
 
 | 入口 | 调用约定 |
 | --- | --- |

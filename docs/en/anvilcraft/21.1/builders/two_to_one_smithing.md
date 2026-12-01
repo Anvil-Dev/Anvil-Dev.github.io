@@ -2,7 +2,7 @@
 
 Combines two base items into one output. Template, smithing material, and base items are matched separately.
 
-The base class checks that template, material, and each added input have matchable items; missing items trigger IllegalArgumentException. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/recipe/multiple/BaseMultipleToOneSmithingRecipe.java#L341)
+The base class checks that template, material, and each added input have matchable items; missing items trigger IllegalArgumentException. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/recipe/multiple/BaseMultipleToOneSmithingRecipe.java#L341)
 
 Call `generate` from your add-on’s data provider with the current `RecipeOutput`. Data generation writes recipe `example:two_to_one_smithing/guide` to `data/example/recipe/two_to_one_smithing/guide.json`.
 
@@ -27,7 +27,7 @@ public final class TwoToOneSmithingRecipes {
 }
 ```
 
-Implementation uses an actual recipe chain from upstream `MultipleToOneSmithingRecipeLoader.two`. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/data/recipe/MultipleToOneSmithingRecipeLoader.java#L80)
+Implementation uses an actual recipe chain from upstream `MultipleToOneSmithingRecipeLoader.two`. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/data/recipe/MultipleToOneSmithingRecipeLoader.java#L81)
 
 | Entrypoint | Calling Convention |
 | --- | --- |

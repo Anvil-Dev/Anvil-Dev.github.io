@@ -2,7 +2,7 @@
 
 Beyond inputs and outputs, `catalysts` can restrict catalytic materials.
 
-Set at least one of the ingredient list or cauldron fluid condition. Omitting both throws IllegalArgumentException. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/wrap/TimeWarpRecipe.java#L435)
+Set at least one of the ingredient list or cauldron fluid condition. Omitting both throws IllegalArgumentException. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/wrap/TimeWarpRecipe.java#L435)
 
 Call `generate` from your add-on’s data provider with the current `RecipeOutput`. Data generation writes recipe `example:time_warp/guide` to `data/example/recipe/time_warp/guide.json`.
 
@@ -27,7 +27,7 @@ public final class TimeWarpRecipes {
 }
 ```
 
-Implementation uses an actual recipe chain from upstream `TimeWarpRecipeLoader.init`. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/data/recipe/TimeWarpRecipeLoader.java#L84)
+Implementation uses an actual recipe chain from upstream `TimeWarpRecipeLoader.init`. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/data/recipe/TimeWarpRecipeLoader.java#L85)
 
 | Entrypoint | Calling Convention |
 | --- | --- |

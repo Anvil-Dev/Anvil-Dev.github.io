@@ -8,26 +8,26 @@
 
 | 字段 | JSON 类型或解码器 | 必填与默认值 | 用途 |
 | --- | --- | --- | --- |
-| `block` | 方块状态谓词 | 必填 | 目标方块的匹配条件 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/predicate/FallingBlockPredicate.java#L17) |
+| `block` | 方块状态谓词 | 必填 | 目标方块的匹配条件 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/predicate/FallingBlockPredicate.java#L17) |
 
-[FallingBlockPredicate.java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/predicate/FallingBlockPredicate.java)
+[FallingBlockPredicate.java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/predicate/FallingBlockPredicate.java)
 
 ### `anvilcraft:in_water_or_breathing`
 
 类型本身就确定全部行为，填写分派 ID 即可。
 
-[InWaterOrBreathingPredicate.java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/predicate/InWaterOrBreathingPredicate.java)
+[InWaterOrBreathingPredicate.java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/predicate/InWaterOrBreathingPredicate.java)
 
 ### `anvilcraft:not_in_water`
 
 类型本身就确定全部行为，填写分派 ID 即可。
 
-[NotInWaterPredicate.java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/predicate/NotInWaterPredicate.java)
+[NotInWaterPredicate.java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/predicate/NotInWaterPredicate.java)
 
 ### `anvilcraft:not_in_lava`
 
 类型本身就确定全部行为，填写分派 ID 即可。
 
-[NotInLavaPredicate.java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/predicate/NotInLavaPredicate.java)
+[NotInLavaPredicate.java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/predicate/NotInLavaPredicate.java)
 
-[ModEntitySubPredicates.java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/init/entity/ModEntitySubPredicates.java)
+[ModEntitySubPredicates.java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/init/entity/ModEntitySubPredicates.java)

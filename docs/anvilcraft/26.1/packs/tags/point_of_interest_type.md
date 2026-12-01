@@ -14,10 +14,10 @@
 }
 ```
 
-[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/generated/resources/data/minecraft/tags/point_of_interest_type/acquirable_job_site.json)
+[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/generated/resources/data/minecraft/tags/point_of_interest_type/acquirable_job_site.json)
 
 ## 标签目录
 
 | 标签 ID | 内置文件 |
 | --- | --- |
-| `minecraft:acquirable_job_site` | [查看条目](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/generated/resources/data/minecraft/tags/point_of_interest_type/acquirable_job_site.json) |
+| `minecraft:acquirable_job_site` | [查看条目](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/generated/resources/data/minecraft/tags/point_of_interest_type/acquirable_job_site.json) |

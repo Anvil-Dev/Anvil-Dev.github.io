@@ -2,7 +2,7 @@
 
 Organizes multiple processing steps in a step list. The initial block, display models, loop settings, and final block are configured independently.
 
-Requires at least one step and loop >= 1. The builder also checks that steps are anvil processing recipes and that displayed model count does not exceed the step sequence limit. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/procedural/ProceduralProcessRecipeBuilder.java#L221)
+Requires at least one step and loop >= 1. The builder also checks that steps are anvil processing recipes and that displayed model count does not exceed the step sequence limit. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/procedural/ProceduralProcessRecipeBuilder.java#L221)
 
 Call `generate` from your add-on’s data provider with the current `RecipeOutput`. Data generation writes recipe `example:procedural_process/guide` to `data/example/recipe/procedural_process/guide.json`.
 
@@ -12,38 +12,39 @@ package dev.example.recipebuild;
 import dev.dubhe.anvilcraft.AnvilCraft;
 import dev.dubhe.anvilcraft.init.block.ModBlocks;
 import dev.dubhe.anvilcraft.recipe.anvil.procedural.ProceduralProcessRecipeBuilder;
-import dev.dubhe.anvilcraft.recipe.anvil.wrap.BlockProcessingRecipe;
-import dev.dubhe.anvilcraft.recipe.anvil.wrap.ItemInjectRecipe;
+import dev.dubhe.anvilcraft.recipe.anvil.wrap.BlockCompressRecipe;
 import net.minecraft.data.recipes.RecipeOutput;
 import net.minecraft.resources.ResourceLocation;
-import net.minecraft.world.item.Items;
 import net.minecraft.world.level.block.Blocks;
 
 public final class ProceduralProcessRecipes {
     public static void generate(RecipeOutput destination) {
-        ProceduralProcessRecipeBuilder.of(ModBlocks.TUNGSTEN_BLOCK.get())
+        ProceduralProcessRecipeBuilder.of(Blocks.BLACKSTONE)
             .addStep(
-                ItemInjectRecipe.builder()
-                    .inputBlock(ModBlocks.TUNGSTEN_BLOCK)
-                    .requires(Items.NETHERITE_SCRAP)
-                    .resultBlock(ModBlocks.WIP_BLOCK)
-                    .buildRecipe()
-            )
-            .addStep(
-                BlockProcessingRecipe.builder()
-                    .fakeTimeWarp(ModBlocks.WIP_BLOCK.get())
+                BlockCompressRecipe.builder()
+                    .input(ModBlocks.SPACETIME_SUPERCOMPUTER.get())
+                    .input(Blocks.BLACKSTONE)
                     .result(ModBlocks.WIP_BLOCK.get())
                     .buildRecipe()
             )
-            .result(Blocks.ANCIENT_DEBRIS)
-            .icon(Blocks.ANCIENT_DEBRIS.asItem().getDefaultInstance())
-            .displayedModels(AnvilCraft.of("ancient_debris_wip"))
+            .addStep(
+                BlockCompressRecipe.builder()
+                    .input(ModBlocks.MASS_ENERGY_INVERTER.get())
+                    .input(ModBlocks.WIP_BLOCK.get())
+                    .result(ModBlocks.MONOLITH.get())
+                    .buildRecipe()
+            )
+            .result(ModBlocks.MONOLITH)
+            .icon(ModBlocks.MONOLITH.asStack())
+            .displayedModels(
+                AnvilCraft.of("monolith_wip")
+            )
             .save(destination, ResourceLocation.fromNamespaceAndPath("example", "procedural_process/guide"));
     }
 }
 ```
 
-Implementation uses an actual recipe chain from upstream `ProceduralProcessRecipeLoader.init`. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/data/recipe/ProceduralProcessRecipeLoader.java#L230)
+Implementation uses an actual recipe chain from upstream `ProceduralProcessRecipeLoader.init`. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/data/recipe/ProceduralProcessRecipeLoader.java#L383)
 
 | Entrypoint | Calling Convention |
 | --- | --- |

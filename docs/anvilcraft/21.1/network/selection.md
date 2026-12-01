@@ -33,4 +33,4 @@ public final class BoxWheelSync {
 | `handleOnServer(Player)` | 槽位无效或物品类型不符就返回。有效时写回相应的 `PILL_BOX_CONTENTS` 或 `BOX_CONTENTS`，更新远端槽快照并将槽标为已变更。 |
 | 示例的 `boolean` | 只表示已提交或跳过本地请求。服务器重新检查当前菜单，因此发送后立刻换菜单时，应以新菜单展示的数据为准。 |
 
-协议没有物品列表字段。客户端已经显示选择结果，服务端用 `setRemoteSlot` 更新已同步快照，避免广播把客户端刚选中的栈换掉。[包定义与槽校验](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/network/BoxSelectionSyncPacket.java) · [护符盒选择器](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/client/support/AmuletSelectorSupport.java)
+协议没有物品列表字段。客户端已经显示选择结果，服务端用 `setRemoteSlot` 更新已同步快照，避免广播把客户端刚选中的栈换掉。[包定义与槽校验](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/network/BoxSelectionSyncPacket.java) · [护符盒选择器](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/client/support/AmuletSelectorSupport.java)

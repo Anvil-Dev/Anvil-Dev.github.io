@@ -61,7 +61,7 @@
 
 | 字段 | JSON 类型或解码器 | 必填与默认值 | 用途 |
 | --- | --- | --- | --- |
-| `tag` | `CompoundTag.CODEC` | 必填 | 写入的标签内容 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/item/property/component/DiskData.java#L13) |
+| `tag` | `CompoundTag.CODEC` | 必填 | 写入的标签内容 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/item/property/component/DiskData.java#L13) |
 
 ## `structure_disk_data`
 
@@ -69,15 +69,15 @@
 
 | 字段 | JSON 类型或解码器 | 必填与默认值 | 用途 |
 | --- | --- | --- | --- |
-| `file` | 字符串 | 必填 | 结构存储文件标识 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/item/property/component/StructureDiskData.java#L30) |
-| `name` | 字符串 | 必填 | 名称 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/item/property/component/StructureDiskData.java#L31) |
-| `uuid` | `UUIDUtil.CODEC` | 必填 | 关联结构的唯一标识 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/item/property/component/StructureDiskData.java#L32) |
-| `direction` | `Direction.CODEC` | 可省略，默认 `Direction.NORTH` | 结构朝向 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/item/property/component/StructureDiskData.java#L33) |
-| `sizeX` | 整数 | 必填 | X 轴尺寸 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/item/property/component/StructureDiskData.java#L34) |
-| `sizeY` | 整数 | 必填 | Y 轴尺寸 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/item/property/component/StructureDiskData.java#L35) |
-| `sizeZ` | 整数 | 必填 | Z 轴尺寸 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/item/property/component/StructureDiskData.java#L36) |
-| `upsideDown` | 布尔值 | 可省略，默认 `false` | 是否上下翻转结构 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/item/property/component/StructureDiskData.java#L37) |
-| `autoRotate` | 布尔值 | 可省略，默认 `true` | 是否允许自动旋转蓝图 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/item/property/component/StructureDiskData.java#L38) |
+| `file` | 字符串 | 必填 | 结构存储文件标识 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/item/property/component/StructureDiskData.java#L30) |
+| `name` | 字符串 | 必填 | 名称 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/item/property/component/StructureDiskData.java#L31) |
+| `uuid` | `UUIDUtil.CODEC` | 必填 | 关联结构的唯一标识 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/item/property/component/StructureDiskData.java#L32) |
+| `direction` | `Direction.CODEC` | 可省略，默认 `Direction.NORTH` | 结构朝向 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/item/property/component/StructureDiskData.java#L33) |
+| `sizeX` | 整数 | 必填 | X 轴尺寸 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/item/property/component/StructureDiskData.java#L34) |
+| `sizeY` | 整数 | 必填 | Y 轴尺寸 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/item/property/component/StructureDiskData.java#L35) |
+| `sizeZ` | 整数 | 必填 | Z 轴尺寸 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/item/property/component/StructureDiskData.java#L36) |
+| `upsideDown` | 布尔值 | 可省略，默认 `false` | 是否上下翻转结构 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/item/property/component/StructureDiskData.java#L37) |
+| `autoRotate` | 布尔值 | 可省略，默认 `true` | 是否允许自动旋转蓝图 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/item/property/component/StructureDiskData.java#L38) |
 
 ## `saved_entity`
 
@@ -85,8 +85,8 @@
 
 | 字段 | JSON 类型或解码器 | 必填与默认值 | 用途 |
 | --- | --- | --- | --- |
-| `tag` | `CompoundTag.CODEC` | 必填 | 写入的标签内容 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/item/property/component/SavedEntity.java#L21) |
-| `isMonster` | 布尔值 | 必填 | 记录捕获对象是否为怪物 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/item/property/component/SavedEntity.java#L24) |
+| `tag` | `CompoundTag.CODEC` | 必填 | 写入的标签内容 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/item/property/component/SavedEntity.java#L21) |
+| `isMonster` | 布尔值 | 必填 | 记录捕获对象是否为怪物 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/item/property/component/SavedEntity.java#L24) |
 
 ## `heliostats_data`
 
@@ -94,7 +94,7 @@
 
 | 字段 | JSON 类型或解码器 | 必填与默认值 | 用途 |
 | --- | --- | --- | --- |
-| `pos` | 三整数坐标 | 必填 | 方块位置 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/item/property/component/HeliostatsData.java#L12) |
+| `pos` | 三整数坐标 | 必填 | 方块位置 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/item/property/component/HeliostatsData.java#L12) |
 
 ## `structure_data`
 
@@ -102,12 +102,12 @@
 
 | 字段 | JSON 类型或解码器 | 必填与默认值 | 用途 |
 | --- | --- | --- | --- |
-| `minX` | 整数 | 必填 | X 轴下界 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/item/property/component/StructureData.java#L15) |
-| `minY` | 整数 | 必填 | Y 轴下界 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/item/property/component/StructureData.java#L16) |
-| `minZ` | 整数 | 必填 | Z 轴下界 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/item/property/component/StructureData.java#L17) |
-| `maxX` | 整数 | 必填 | X 轴上界 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/item/property/component/StructureData.java#L18) |
-| `maxY` | 整数 | 必填 | Y 轴上界 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/item/property/component/StructureData.java#L19) |
-| `maxZ` | 整数 | 必填 | Z 轴上界 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/item/property/component/StructureData.java#L20) |
+| `minX` | 整数 | 必填 | X 轴下界 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/item/property/component/StructureData.java#L15) |
+| `minY` | 整数 | 必填 | Y 轴下界 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/item/property/component/StructureData.java#L16) |
+| `minZ` | 整数 | 必填 | Z 轴下界 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/item/property/component/StructureData.java#L17) |
+| `maxX` | 整数 | 必填 | X 轴上界 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/item/property/component/StructureData.java#L18) |
+| `maxY` | 整数 | 必填 | Y 轴上界 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/item/property/component/StructureData.java#L19) |
+| `maxZ` | 整数 | 必填 | Z 轴上界 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/item/property/component/StructureData.java#L20) |
 
 ## `multiphase`
 
@@ -115,18 +115,18 @@
 
 | 字段 | JSON 类型或解码器 | 必填与默认值 | 用途 |
 | --- | --- | --- | --- |
-| `phases` | `Phase.CODEC`数组 | 必填 | 已记录的相位 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/item/property/component/Multiphase.java#L30) |
-| `active_phase` | 整数 | 必填 | 当前生效的相位 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/item/property/component/Multiphase.java#L31) |
-| `merciless` | 布尔值 | 可省略，默认 `false` | 无情属性的配置 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/item/property/component/Multiphase.java#L32) |
-| `id` | `Codec.PASSTHROUGH` | 必填 | 注册 ID [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/item/property/component/Multiphase.java#L34) |
+| `phases` | `Phase.CODEC`数组 | 必填 | 已记录的相位 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/item/property/component/Multiphase.java#L30) |
+| `active_phase` | 整数 | 必填 | 当前生效的相位 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/item/property/component/Multiphase.java#L31) |
+| `merciless` | 布尔值 | 可省略，默认 `false` | 无情属性的配置 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/item/property/component/Multiphase.java#L32) |
+| `id` | `Codec.PASSTHROUGH` | 必填 | 注册 ID [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/item/property/component/Multiphase.java#L34) |
 
 **Phase**
 
 | 字段 | JSON 类型或解码器 | 必填与默认值 | 用途 |
 | --- | --- | --- | --- |
-| `custom_name` | `ComponentSerialization.FLAT_CODEC` | 可省略 | 自定义名称文本 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/item/property/component/Multiphase.java#L153) |
-| `repair_cost` | 整数 | 必填 | 铁砧修复费用 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/item/property/component/Multiphase.java#L154) |
-| `enchantments` | `ItemEnchantments.CODEC` | 必填 | 附魔数据 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/item/property/component/Multiphase.java#L155) |
+| `custom_name` | `ComponentSerialization.FLAT_CODEC` | 可省略 | 自定义名称文本 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/item/property/component/Multiphase.java#L153) |
+| `repair_cost` | 整数 | 必填 | 铁砧修复费用 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/item/property/component/Multiphase.java#L154) |
+| `enchantments` | `ItemEnchantments.CODEC` | 必填 | 附魔数据 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/item/property/component/Multiphase.java#L155) |
 
 ## `box_contents`
 
@@ -134,9 +134,9 @@
 
 | 字段 | JSON 类型或解码器 | 必填与默认值 | 用途 |
 | --- | --- | --- | --- |
-| `amulets` | 物品栈对象数组 | 必填 | 已存护符列表 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/item/property/component/BoxContents.java#L27) |
-| `totems` | 物品栈对象数组 | 必填 | 已存图腾列表 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/item/property/component/BoxContents.java#L28) |
-| `selection` | 整数 | 必填 | 当前选择的位置 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/item/property/component/BoxContents.java#L29) |
+| `amulets` | 物品栈对象数组 | 必填 | 已存护符列表 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/item/property/component/BoxContents.java#L27) |
+| `totems` | 物品栈对象数组 | 必填 | 已存图腾列表 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/item/property/component/BoxContents.java#L28) |
+| `selection` | 整数 | 必填 | 当前选择的位置 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/item/property/component/BoxContents.java#L29) |
 
 ## `filter_contents`
 
@@ -144,10 +144,10 @@
 
 | 字段 | JSON 类型或解码器 | 必填与默认值 | 用途 |
 | --- | --- | --- | --- |
-| `list` | `ItemStack.OPTIONAL_CODEC`数组 | 必填 | 过滤器物品列表 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/item/property/component/FilterContent.java#L32) |
-| `include_components` | 布尔值 | 必填 | 匹配过滤物品时是否比较组件 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/item/property/component/FilterContent.java#L35) |
-| `deny_list` | 布尔值 | 必填 | 启用排除列表 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/item/property/component/FilterContent.java#L37) |
-| `black_list` | 布尔值 | 必填 | 旧式黑名单开关 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/item/property/component/FilterContent.java#L37) |
+| `list` | `ItemStack.OPTIONAL_CODEC`数组 | 必填 | 过滤器物品列表 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/item/property/component/FilterContent.java#L32) |
+| `include_components` | 布尔值 | 必填 | 匹配过滤物品时是否比较组件 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/item/property/component/FilterContent.java#L35) |
+| `deny_list` | 布尔值 | 必填 | 启用排除列表 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/item/property/component/FilterContent.java#L37) |
+| `black_list` | 布尔值 | 必填 | 旧式黑名单开关 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/item/property/component/FilterContent.java#L37) |
 
 ## `pill_box_contents`
 
@@ -155,7 +155,7 @@
 
 | 字段 | JSON 类型或解码器 | 必填与默认值 | 用途 |
 | --- | --- | --- | --- |
-| `pills` | 物品栈对象数组 | 必填 | 已存药丸 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/item/property/component/PillBoxContents.java#L25) |
+| `pills` | 物品栈对象数组 | 必填 | 已存药丸 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/item/property/component/PillBoxContents.java#L27) |
 
 ## `over_limit_item_container_contents`
 
@@ -163,7 +163,7 @@
 
 | 字段 | JSON 类型或解码器 | 必填与默认值 | 用途 |
 | --- | --- | --- | --- |
-| `slot` | 整数 `0 至 255` | 必填 | 槽位编号 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/item/property/component/OverLimitItemContainerContents.java#L195) |
+| `slot` | 整数 `0 至 255` | 必填 | 槽位编号 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/item/property/component/OverLimitItemContainerContents.java#L195) |
 
 ## `comrades`
 
@@ -171,7 +171,7 @@
 
 | 字段 | JSON 类型或解码器 | 必填与默认值 | 用途 |
 | --- | --- | --- | --- |
-| `players` | `UUIDUtil.CODEC`数组 | 可省略，默认 `[]` | 记录的玩家列表 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/item/property/component/Comrades.java#L21) |
+| `players` | `UUIDUtil.CODEC`数组 | 可省略，默认 `[]` | 记录的玩家列表 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/item/property/component/Comrades.java#L21) |
 
 ## `storage`
 
@@ -179,8 +179,8 @@
 
 | 字段 | JSON 类型或解码器 | 必填与默认值 | 用途 |
 | --- | --- | --- | --- |
-| `type` | `IStorageType.HOLDER_CODEC` | 必填 | 分派到对应实现的类型 ID [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/item/property/component/StorageRef.java#L27) |
-| `id` | `UUIDUtil.CODEC` | 可省略 | 注册 ID [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/item/property/component/StorageRef.java#L30) |
+| `type` | `IStorageType.HOLDER_CODEC` | 必填 | 分派到对应实现的类型 ID [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/item/property/component/StorageRef.java#L27) |
+| `id` | `UUIDUtil.CODEC` | 可省略 | 注册 ID [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/item/property/component/StorageRef.java#L30) |
 
 ## `terminal_binding`
 
@@ -188,7 +188,7 @@
 
 | 字段 | JSON 类型或解码器 | 必填与默认值 | 用途 |
 | --- | --- | --- | --- |
-| `id` | `UUIDUtil.CODEC` | 可省略 | 注册 ID [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/item/property/component/TerminalBinding.java#L17) |
+| `id` | `UUIDUtil.CODEC` | 可省略 | 注册 ID [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/item/property/component/TerminalBinding.java#L17) |
 
 ## `crafting`
 
@@ -196,11 +196,11 @@
 
 | 字段 | JSON 类型或解码器 | 必填与默认值 | 用途 |
 | --- | --- | --- | --- |
-| `stonecutter_input` | `ItemStack.OPTIONAL_CODEC` | 必填 | 切石机输入 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/saved/storage/CraftingStorage.java#L42) |
-| `crafting_input` | `ItemStack.OPTIONAL_CODEC`数组 | 必填 | 合成网格的原料 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/saved/storage/CraftingStorage.java#L43) |
-| `stonecutter_selected` | 整数 | 可省略，默认 `0` | 选中的切石配方 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/saved/storage/CraftingStorage.java#L44) |
-| `last_opened` | 布尔值 | 可省略，默认 `false` | 最近打开的存储界面 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/saved/storage/CraftingStorage.java#L45) |
-| `auto_fill` | 布尔值 | 可省略，默认 `false` | 是否自动填充合成原料 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/saved/storage/CraftingStorage.java#L46) |
-| `to_storage` | 布尔值 | 可省略，默认 `false` | 是否输出到存储 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/saved/storage/CraftingStorage.java#L47) |
+| `stonecutter_input` | `ItemStack.OPTIONAL_CODEC` | 必填 | 切石机输入 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/saved/storage/CraftingStorage.java#L42) |
+| `crafting_input` | `ItemStack.OPTIONAL_CODEC`数组 | 必填 | 合成网格的原料 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/saved/storage/CraftingStorage.java#L43) |
+| `stonecutter_selected` | 整数 | 可省略，默认 `0` | 选中的切石配方 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/saved/storage/CraftingStorage.java#L44) |
+| `last_opened` | 布尔值 | 可省略，默认 `false` | 最近打开的存储界面 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/saved/storage/CraftingStorage.java#L45) |
+| `auto_fill` | 布尔值 | 可省略，默认 `false` | 是否自动填充合成原料 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/saved/storage/CraftingStorage.java#L46) |
+| `to_storage` | 布尔值 | 可省略，默认 `false` | 是否输出到存储 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/saved/storage/CraftingStorage.java#L47) |
 
-[ModComponents.java](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/init/item/ModComponents.java)
+[ModComponents.java](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/init/item/ModComponents.java)

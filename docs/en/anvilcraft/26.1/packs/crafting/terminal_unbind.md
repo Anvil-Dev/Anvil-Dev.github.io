@@ -20,7 +20,7 @@ Create `data/example/recipe/terminal_unbind/example.json` in your data pack. The
 }
 ```
 
-[Built-in recipe source](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/generated/resources/data/anvilcraft/recipe/hyperdimension_terminal_unbind.json)
+[Built-in recipe source](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/generated/resources/data/anvilcraft/recipe/hyperdimension_terminal_unbind.json)
 
 ## Fields & Values
 
@@ -28,4 +28,4 @@ Set the required `type` field on the root object to `anvilcraft:terminal_unbind`
 
 Each entry in the required `ingredients` array matches one crafting slot. The required `result` item stack template supplies the new terminal. The optional `group` and `category` fields control how the recipe appears in the recipe book.
 
-[Recipe implementation & matching rules](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/TerminalUnbindRecipe.java)
+[Recipe implementation & matching rules](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/TerminalUnbindRecipe.java)

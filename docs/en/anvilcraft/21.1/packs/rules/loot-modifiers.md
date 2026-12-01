@@ -12,7 +12,7 @@ First register the entries to apply in `data/neoforge/loot_modifiers/global_loot
 }
 ```
 
-[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/generated/resources/data/neoforge/loot_modifiers/global_loot_modifiers.json)
+[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/generated/resources/data/neoforge/loot_modifiers/global_loot_modifiers.json)
 
 Modifier files live at `data/<namespace>/loot_modifiers/<name>.json`. `type` is the implementation ID, and `conditions` is an array of loot conditions; an empty array allows attempting in any context meeting the implementation's requirements. Built-in smelting and disintegration logic is implemented in code.
 
@@ -23,6 +23,6 @@ Modifier files live at `data/<namespace>/loot_modifiers/<name>.json`. `type` is 
 }
 ```
 
-[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/generated/resources/data/anvilcraft/loot_modifiers/smelting_loot_modifier.json)
+[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/generated/resources/data/anvilcraft/loot_modifiers/smelting_loot_modifier.json)
 
-[ModLootModifiers.java](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/init/loot/ModLootModifiers.java) · [ModLootItemFunctions.java](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/init/loot/ModLootItemFunctions.java)
+[ModLootModifiers.java](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/init/loot/ModLootModifiers.java) · [ModLootItemFunctions.java](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/init/loot/ModLootItemFunctions.java)

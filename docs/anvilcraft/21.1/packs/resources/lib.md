@@ -36,7 +36,7 @@ AnvilCraft 向 AnvilLib 提供具名结构与可调用函数。结构中的非�
 }
 ```
 
-[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/generated/resources/data/anvilcraft/anvillib/definitions/fluid_tank.json)
+[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/generated/resources/data/anvilcraft/anvillib/definitions/fluid_tank.json)
 
 | 此文件使用的根字段 | 样例中的值类型 | 含义 |
 | --- | --- | --- |
@@ -57,7 +57,7 @@ AnvilCraft 向 AnvilLib 提供具名结构与可调用函数。结构中的非�
 }
 ```
 
-[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/generated/resources/data/anvilcraft/anvillib/function/double.json)
+[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/generated/resources/data/anvilcraft/anvillib/function/double.json)
 
 | 此文件使用的根字段 | 样例中的值类型 | 含义 |
 | --- | --- | --- |

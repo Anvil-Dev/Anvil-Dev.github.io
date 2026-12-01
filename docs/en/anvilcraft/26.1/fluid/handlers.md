@@ -31,3 +31,7 @@ public final class InfiniteInlet {
 | `FluidStackResourceHandler([int capacity])` | Single-slot transactional tank. The no-arg constructor uses one bucket of capacity; mutations participate in the passed `TransactionContext`. |
 | `CapacityModifiableFluidHandler.setCapacity(int)` | Rewrites slot capacity directly; callers must handle existing stock after shrinking, as the method itself does not truncate. |
 | `IFluidResourceHandlerHolder.getFluidHandler(): ResourceHandler<FluidResource>` | Gets the holder's handler. Endpoints must also expose the corresponding NeoForge capability on the appropriate faces. |
+| `FluidItemRegistryAccess.get(): HolderLookup.Provider` | Resolves a registry lookup provider (preferring the running server, falling back to the client level), returning `null` when no world context exists such as during data generation. |
+| `FluidTankItemHandler(ItemAccess)` | Extends `ItemAccessResourceHandler<FluidResource>` to expose single-tank fluid capability for item-form Fluid Tanks. |
+| `LargeFluidTankItemHandler(ItemAccess)` | Extends `ItemAccessResourceHandler<FluidResource>` to expose multi-tank fluid capability for item-form Large Fluid Tanks. |
+| `StorageFluidPortItemHandler(ItemAccess)` | Extends `ItemAccessResourceHandler<FluidResource>` to expose single-tank fluid capability for item-form Storage Fluid Ports. |

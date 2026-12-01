@@ -21,7 +21,7 @@ Select a predicate inside `material` of a smithing recipe. `and` and `or` can bo
 }
 ```
 
-[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/generated/resources/data/anvilcraft/recipe/permutation/netherite_axe.json)
+[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/generated/resources/data/anvilcraft/recipe/permutation/netherite_axe.json)
 
 ## Types & Fields
 
@@ -29,40 +29,40 @@ Select a predicate inside `material` of a smithing recipe. `and` and `or` can bo
 
 | Field | JSON Type or Codec | Required & Default | Purpose |
 | --- | --- | --- | --- |
-| `predicates` | `IFrostMaterialPredicate.CODEC` array | Required | Predicate list for matching [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/recipe/frost/AndFrostMaterialPredicate.java#L19) |
+| `predicates` | `IFrostMaterialPredicate.CODEC` array | Required | Predicate list for matching [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/recipe/frost/AndFrostMaterialPredicate.java#L19) |
 
-[AndFrostMaterialPredicate.java](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/recipe/frost/AndFrostMaterialPredicate.java)
+[AndFrostMaterialPredicate.java](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/recipe/frost/AndFrostMaterialPredicate.java)
 
 ### `anvilcraft:or`
 
 | Field | JSON Type or Codec | Required & Default | Purpose |
 | --- | --- | --- | --- |
-| `predicates` | `IFrostMaterialPredicate.CODEC` array | Required | Predicate list for matching [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/recipe/frost/OrFrostMaterialPredicate.java#L19) |
+| `predicates` | `IFrostMaterialPredicate.CODEC` array | Required | Predicate list for matching [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/recipe/frost/OrFrostMaterialPredicate.java#L19) |
 
-[OrFrostMaterialPredicate.java](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/recipe/frost/OrFrostMaterialPredicate.java)
+[OrFrostMaterialPredicate.java](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/recipe/frost/OrFrostMaterialPredicate.java)
 
 ### `anvilcraft:repair_material`
 
 | Field | JSON Type or Codec | Required & Default | Purpose |
 | --- | --- | --- | --- |
-| `cost` | Integer | Required | Repair material cost [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/recipe/frost/RepairMaterialFrostMaterialPredicate.java#L57) |
-| `allow_universal` | Boolean | Optional, default `true` | Whether universal materials are accepted [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/recipe/frost/RepairMaterialFrostMaterialPredicate.java#L60) |
-| `universal_cost` | `IExpression.CODEC` | Optional, default `DEFAULT_UNIVERSAL_COST` | Universal material cost expression [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/recipe/frost/RepairMaterialFrostMaterialPredicate.java#L63) |
+| `cost` | Integer | Required | Repair material cost [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/recipe/frost/RepairMaterialFrostMaterialPredicate.java#L57) |
+| `allow_universal` | Boolean | Optional, default `true` | Whether universal materials are accepted [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/recipe/frost/RepairMaterialFrostMaterialPredicate.java#L60) |
+| `universal_cost` | `IExpression.CODEC` | Optional, default `DEFAULT_UNIVERSAL_COST` | Universal material cost expression [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/recipe/frost/RepairMaterialFrostMaterialPredicate.java#L63) |
 
-[RepairMaterialFrostMaterialPredicate.java](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/recipe/frost/RepairMaterialFrostMaterialPredicate.java)
+[RepairMaterialFrostMaterialPredicate.java](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/recipe/frost/RepairMaterialFrostMaterialPredicate.java)
 
 ### `anvilcraft:custom`
 
 | Field | JSON Type or Codec | Required & Default | Purpose |
 | --- | --- | --- | --- |
-| `predicate` | Item ingredient predicate | Required | Specific match condition [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/recipe/frost/CustomFrostMaterialPredicate.java#L19) |
+| `predicate` | Item ingredient predicate | Required | Specific match condition [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/recipe/frost/CustomFrostMaterialPredicate.java#L19) |
 
-[CustomFrostMaterialPredicate.java](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/recipe/frost/CustomFrostMaterialPredicate.java)
+[CustomFrostMaterialPredicate.java](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/recipe/frost/CustomFrostMaterialPredicate.java)
 
 ### `anvilcraft:empty`
 
 The type itself determines all behavior; only the dispatch ID is needed.
 
-[EmptyFrostMaterialPredicate.java](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/recipe/frost/EmptyFrostMaterialPredicate.java)
+[EmptyFrostMaterialPredicate.java](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/recipe/frost/EmptyFrostMaterialPredicate.java)
 
-[ModFrostMaterialPredicateTypes.java](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/init/recipe/ModFrostMaterialPredicateTypes.java)
+[ModFrostMaterialPredicateTypes.java](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/init/recipe/ModFrostMaterialPredicateTypes.java)

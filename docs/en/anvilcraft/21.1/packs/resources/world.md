@@ -19,7 +19,7 @@ File path: `data/anvilcraft/dimension/overworld_like.json`.
 }
 ```
 
-[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/resources/data/anvilcraft/dimension/overworld_like.json)
+[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/resources/data/anvilcraft/dimension/overworld_like.json)
 
 | Root Field Used in This File | Value Type in Example | Meaning |
 | --- | --- | --- |
@@ -52,7 +52,7 @@ File path: `data/anvilcraft/dimension_type/mun.json`.
 }
 ```
 
-[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/resources/data/anvilcraft/dimension_type/mun.json)
+[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/resources/data/anvilcraft/dimension_type/mun.json)
 
 | Root Field Used in This File | Value Type in Example | Meaning |
 | --- | --- | --- |
@@ -91,7 +91,7 @@ File path: `data/anvilcraft/dimension_physics/mun.json`.
 }
 ```
 
-[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/resources/data/anvilcraft/dimension_physics/mun.json)
+[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/resources/data/anvilcraft/dimension_physics/mun.json)
 
 | Root Field Used in This File | Value Type in Example | Meaning |
 | --- | --- | --- |
@@ -112,7 +112,7 @@ File path: `data/anvilcraft/damage_type/planetary_collapse.json`.
 }
 ```
 
-[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/generated/resources/data/anvilcraft/damage_type/planetary_collapse.json)
+[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/generated/resources/data/anvilcraft/damage_type/planetary_collapse.json)
 
 | Root Field Used in This File | Value Type in Example | Meaning |
 | --- | --- | --- |
@@ -134,4 +134,4 @@ Add item IDs or tags to the `values` object in `data/neoforge/data_maps/item/fur
 }
 ```
 
-[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/generated/resources/data/neoforge/data_maps/item/furnace_fuels.json)
+[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/generated/resources/data/neoforge/data_maps/item/furnace_fuels.json)

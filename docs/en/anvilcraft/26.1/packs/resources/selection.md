@@ -32,6 +32,6 @@ The fixed resource `assets/anvilcraft/model_selection_denylist.json` accepts an 
 }
 ```
 
-[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/resources/assets/anvilcraft/model_selection_denylist.json)
+[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/resources/assets/anvilcraft/model_selection_denylist.json)
 
-[ModelSelectionDenylist.java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/client/selection/ModelSelectionDenylist.java)
+[ModelSelectionDenylist.java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/client/selection/ModelSelectionDenylist.java)

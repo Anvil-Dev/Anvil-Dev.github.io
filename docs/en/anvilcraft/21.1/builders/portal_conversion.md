@@ -2,7 +2,7 @@
 
 Matches the block state to be converted, then sets the resulting block and its probability.
 
-Requires a recognizable portal type ID and a non-null result; omitting either triggers IllegalArgumentException. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/recipe/PortalConversionRecipe.java#L252)
+Requires a recognizable portal type ID and a non-null result; omitting either triggers IllegalArgumentException. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/recipe/PortalConversionRecipe.java#L252)
 
 Call `generate` from your add-on’s data provider with the current `RecipeOutput`. Data generation writes recipe `example:portal_conversion/guide` to `data/example/recipe/portal_conversion/guide.json`.
 
@@ -27,7 +27,7 @@ public final class PortalConversionRecipes {
 }
 ```
 
-The example follows a recipe from `PortalConversionRecipeLoader.spectral`. The caller supplies `Block anvil`, and `float chance` from the data generation context. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/data/recipe/PortalConversionRecipeLoader.java#L24)
+The example follows a recipe from `PortalConversionRecipeLoader.spectral`. The caller supplies `Block anvil`, and `float chance` from the data generation context. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/data/recipe/PortalConversionRecipeLoader.java#L24)
 
 | Entrypoint | Calling Convention |
 | --- | --- |

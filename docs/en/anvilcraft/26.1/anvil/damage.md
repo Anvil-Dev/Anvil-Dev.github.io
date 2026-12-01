@@ -28,4 +28,4 @@ public final class StrikeLog {
 | `getEntity()` / `getHurtedEntity()` | Return the anvil and the target entity respectively; do not swap them. |
 | `getDamage()` | The `float` value carried by the event; armor, other mods, and actual health changes must be checked separately. |
 
-`HurtEntity` has no cancel method. When you need to alter actual damage flow, trace the order between the posting site and the entity damage call first. [Event definition](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/api/event/AnvilEvent.java#L95)
+`HurtEntity` has no cancel method. When you need to alter actual damage flow, trace the order between the posting site and the entity damage call first. [Event definition](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/api/event/AnvilEvent.java#L95)

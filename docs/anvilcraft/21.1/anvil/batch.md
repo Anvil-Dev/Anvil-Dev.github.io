@@ -37,4 +37,4 @@ public final class RecipeTimer {
 | `AfterInWorldRecipe.getLanding()` | 取回并释放同一对象的上下文。此事件没有成功标志。 |
 | `OnLand.isAnvilDamage()` | 读取本次事件携带的铁砧损伤标记。它描述铁砧自身，不表示目标方块已破坏。 |
 
-[事件定义](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/api/event/AnvilEvent.java)
+[事件定义](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/api/event/AnvilEvent.java)

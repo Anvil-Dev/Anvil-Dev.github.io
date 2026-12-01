@@ -2,7 +2,7 @@
 
 Specify a replacement target and trigger chance on top of existing fountain recipes, suitable for redirecting outputs by dimension.
 
-The target block toBlock must be set. Dimension uses the corresponding registry key location, and the chance parameter comes from the upstream replacement caller. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/mineral/MineralFountainReplacementRecipe.java#L198)
+The target block toBlock must be set. Dimension uses the corresponding registry key location, and the chance parameter comes from the upstream replacement caller. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/mineral/MineralFountainReplacementRecipe.java#L198)
 
 Call `generate` from your add-on’s data provider with the current `RecipeOutput`. Data generation writes recipe `example:mineral_fountain_replacement/guide` to `data/example/recipe/mineral_fountain_replacement/guide.json`.
 
@@ -12,26 +12,23 @@ package dev.example.recipebuild;
 import dev.anvilcraft.lib.v2.util.predicate.BlockStatePredicate;
 import dev.anvilcraft.lib.v2.util.predicate.ChanceBlockState;
 import dev.dubhe.anvilcraft.recipe.mineral.MineralFountainReplacementRecipe;
+import net.minecraft.core.HolderGetter;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.data.recipes.RecipeOutput;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.Blocks;
+import net.neoforged.neoforge.common.Tags;
 
 public final class MineralFountainReplacementRecipes {
-    public static void generate(RecipeOutput destination, ResourceKey<Level> dimension, double chance, Block block) {
+    public static void generate(RecipeOutput destination, ResourceKey<Level> dimension, HolderGetter<Block> blocks, double chance, Block block) {
         MineralFountainReplacementRecipe.builder()
             .dimension(dimension.identifier())
-            .fromBlock(from(Blocks.DEEPSLATE))
+            .fromBlock(BlockStatePredicate.builder().of(blocks, Tags.Blocks.ORE_BEARING_GROUND_DEEPSLATE).build())
             .chance(chance)
             .toBlock(result(block))
             .save(destination, ResourceKey.create(Registries.RECIPE, Identifier.fromNamespaceAndPath("example", "mineral_fountain_replacement/guide")));
-    }
-
-    private static BlockStatePredicate from(Block block) {
-        return BlockStatePredicate.builder().of(block).build();
     }
 
     private static ChanceBlockState result(Block block) {
@@ -40,7 +37,7 @@ public final class MineralFountainReplacementRecipes {
 }
 ```
 
-The example follows a recipe from `MineralFountainRecipeLoader.replacement`. The caller supplies `ResourceKey<Level> dimension`, `double chance`, and `Block block` from the data generation context. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/data/recipe/MineralFountainRecipeLoader.java#L104)
+The example follows a recipe from `MineralFountainRecipeLoader.replacement`. The caller supplies `ResourceKey<Level> dimension`, `HolderGetter<Block> blocks`, `double chance`, and `Block block` from the data generation context. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/data/recipe/MineralFountainRecipeLoader.java#L105)
 
 | Entrypoint | Calling Convention |
 | --- | --- |

@@ -2,7 +2,7 @@
 
 In addition to dimension, height, and output, active recipes can use `around` to require a specified number of blocks nearby.
 
-toBlock is required. Missing it throws IllegalStateException on build, or IllegalArgumentException in save's pre-validate. Nearby block counts are provided via AroundRequirement. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/mineral/MineralFountainActiveRecipe.java#L203)
+toBlock is required. Missing it throws IllegalStateException on build, or IllegalArgumentException in save's pre-validate. Nearby block counts are provided via AroundRequirement. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/mineral/MineralFountainActiveRecipe.java#L203)
 
 Call `generate` from your add-on’s data provider with the current `RecipeOutput`. Data generation writes recipe `example:mineral_fountain_active/guide` to `data/example/recipe/mineral_fountain_active/guide.json`.
 
@@ -54,7 +54,7 @@ public final class MineralFountainActiveRecipes {
 }
 ```
 
-Implementation uses an actual recipe chain from upstream `MineralFountainRecipeLoader.init`. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/data/recipe/MineralFountainRecipeLoader.java#L42)
+Implementation uses an actual recipe chain from upstream `MineralFountainRecipeLoader.init`. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/data/recipe/MineralFountainRecipeLoader.java#L42)
 
 | Entrypoint | Calling Convention |
 | --- | --- |

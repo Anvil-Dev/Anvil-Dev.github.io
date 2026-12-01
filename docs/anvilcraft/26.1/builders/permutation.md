@@ -2,7 +2,7 @@
 
 用多个材料与结果选项把同一个基础物品导向不同锻造成品。
 
-基础输入必须含有物品，再用 options 添加至少一个材料与结果组合。缺失输入或组合为空都会被 validate 拒绝。 [构建器校验](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/frost/PermutationRecipe.java#L184)
+基础输入必须含有物品，再用 options 添加至少一个材料与结果组合。缺失输入或组合为空都会被 validate 拒绝。 [构建器校验](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/frost/PermutationRecipe.java#L184)
 
 在附属模组的数据生成提供器中调用 `generate`，传入当前 `RecipeOutput`。运行数据生成后，配方 ID 为 `example:permutation/guide`，文件位于 `data/example/recipe/permutation/guide.json`。
 
@@ -35,7 +35,7 @@ public final class PermutationRecipes {
 }
 ```
 
-实现采用上游 `PermutationRecipeLoader.init` 中的一条实际配方链。 [原始配方调用](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/data/recipe/PermutationRecipeLoader.java#L78)
+实现采用上游 `PermutationRecipeLoader.init` 中的一条实际配方链。 [原始配方调用](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/data/recipe/PermutationRecipeLoader.java#L81)
 
 | 入口 | 调用约定 |
 | --- | --- |

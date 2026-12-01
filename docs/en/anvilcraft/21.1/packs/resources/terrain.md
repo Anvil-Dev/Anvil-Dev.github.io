@@ -55,7 +55,7 @@ File path: `data/anvilcraft/worldgen/biome/mun.json`.
 }
 ```
 
-[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/resources/data/anvilcraft/worldgen/biome/mun.json)
+[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/resources/data/anvilcraft/worldgen/biome/mun.json)
 
 | Root Field Used in This File | Value Type in Example | Meaning |
 | --- | --- | --- |
@@ -94,7 +94,7 @@ File path: `data/anvilcraft/worldgen/configured_feature/mun_deepslate_iron_ore.j
 }
 ```
 
-[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/resources/data/anvilcraft/worldgen/configured_feature/mun_deepslate_iron_ore.json)
+[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/resources/data/anvilcraft/worldgen/configured_feature/mun_deepslate_iron_ore.json)
 
 | Root Field Used in This File | Value Type in Example | Meaning |
 | --- | --- | --- |
@@ -135,7 +135,7 @@ File path: `data/anvilcraft/worldgen/placed_feature/mun_deepslate_iron_ore.json`
 }
 ```
 
-[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/resources/data/anvilcraft/worldgen/placed_feature/mun_deepslate_iron_ore.json)
+[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/resources/data/anvilcraft/worldgen/placed_feature/mun_deepslate_iron_ore.json)
 
 | Root Field Used in This File | Value Type in Example | Meaning |
 | --- | --- | --- |
@@ -156,7 +156,7 @@ File path: `data/anvilcraft/worldgen/noise/crater_cell.json`.
 }
 ```
 
-[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/resources/data/anvilcraft/worldgen/noise/crater_cell.json)
+[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/resources/data/anvilcraft/worldgen/noise/crater_cell.json)
 
 | Root Field Used in This File | Value Type in Example | Meaning |
 | --- | --- | --- |
@@ -341,7 +341,7 @@ File path: `data/anvilcraft/worldgen/noise_settings/mun.json`.
 }
 ```
 
-[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/resources/data/anvilcraft/worldgen/noise_settings/mun.json)
+[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/resources/data/anvilcraft/worldgen/noise_settings/mun.json)
 
 | Root Field Used in This File | Value Type in Example | Meaning |
 | --- | --- | --- |
@@ -379,7 +379,7 @@ File path: `data/anvilcraft/worldgen/structure/small_monolith.json`.
 }
 ```
 
-[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/resources/data/anvilcraft/worldgen/structure/small_monolith.json)
+[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/resources/data/anvilcraft/worldgen/structure/small_monolith.json)
 
 | Root Field Used in This File | Value Type in Example | Meaning |
 | --- | --- | --- |
@@ -416,7 +416,7 @@ File path: `data/anvilcraft/worldgen/structure_set/small_monolith.json`.
 }
 ```
 
-[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/resources/data/anvilcraft/worldgen/structure_set/small_monolith.json)
+[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/resources/data/anvilcraft/worldgen/structure_set/small_monolith.json)
 
 | Root Field Used in This File | Value Type in Example | Meaning |
 | --- | --- | --- |
@@ -444,7 +444,7 @@ File path: `data/anvilcraft/worldgen/template_pool/the_monolith_pool.json`.
 }
 ```
 
-[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/resources/data/anvilcraft/worldgen/template_pool/the_monolith_pool.json)
+[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/resources/data/anvilcraft/worldgen/template_pool/the_monolith_pool.json)
 
 | Root Field Used in This File | Value Type in Example | Meaning |
 | --- | --- | --- |
@@ -457,11 +457,11 @@ The custom density function for lunar terrain also configures the following para
 
 | Field | JSON Type or Codec | Required & Default | Purpose |
 | --- | --- | --- | --- |
-| `noise` | `NoiseHolder.CODEC` | Required | Noise sampler used [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/worldgen/CraterDensityFunction.java#L32) |
-| `layers` | `Layer.CODEC` array | Required | Terrain sampling layer count [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/worldgen/CraterDensityFunction.java#L33) |
-| `cell_size` | Integer | Required | Noise sampling cell size [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/worldgen/CraterDensityFunction.java#L73) |
-| `min_radius` | Number | Required | Minimum crater radius [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/worldgen/CraterDensityFunction.java#L74) |
-| `max_radius` | Number | Required | Maximum crater radius [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/worldgen/CraterDensityFunction.java#L75) |
-| `rim_height` | Number | Required | Crater rim height [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/worldgen/CraterDensityFunction.java#L76) |
-| `bowl_depth` | Number | Required | Crater bowl depth [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/worldgen/CraterDensityFunction.java#L77) |
-| `rim_width` | Number | Required | Crater rim width [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/worldgen/CraterDensityFunction.java#L78) |
+| `noise` | `NoiseHolder.CODEC` | Required | Noise sampler used [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/worldgen/CraterDensityFunction.java#L32) |
+| `layers` | `Layer.CODEC` array | Required | Terrain sampling layer count [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/worldgen/CraterDensityFunction.java#L33) |
+| `cell_size` | Integer | Required | Noise sampling cell size [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/worldgen/CraterDensityFunction.java#L73) |
+| `min_radius` | Number | Required | Minimum crater radius [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/worldgen/CraterDensityFunction.java#L74) |
+| `max_radius` | Number | Required | Maximum crater radius [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/worldgen/CraterDensityFunction.java#L75) |
+| `rim_height` | Number | Required | Crater rim height [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/worldgen/CraterDensityFunction.java#L76) |
+| `bowl_depth` | Number | Required | Crater bowl depth [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/worldgen/CraterDensityFunction.java#L77) |
+| `rim_width` | Number | Required | Crater rim width [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/worldgen/CraterDensityFunction.java#L78) |

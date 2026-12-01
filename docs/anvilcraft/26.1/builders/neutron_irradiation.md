@@ -2,7 +2,7 @@
 
 为中子辐照工序定义物品转换，并通过炼药锅谓词限制反应环境。
 
-当前 Builder 的 validate 方法体为空。是否能在世界中触发还取决于实际原料、产物和设备条件。 [构建器校验](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/wrap/NeutronIrradiationRecipe.java#L163)
+当前 Builder 的 validate 方法体为空。是否能在世界中触发还取决于实际原料、产物和设备条件。 [构建器校验](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/wrap/NeutronIrradiationRecipe.java#L163)
 
 在附属模组的数据生成提供器中调用 `generate`，传入当前 `RecipeOutput`。运行数据生成后，配方 ID 为 `example:neutron_irradiation/guide`，文件位于 `data/example/recipe/neutron_irradiation/guide.json`。
 
@@ -29,7 +29,7 @@ public final class NeutronIrradiationRecipes {
 }
 ```
 
-实现采用上游 `NeutronIrradiationRecipeLoader.init` 中的一条实际配方链。其中 `HolderGetter<Item> items` 由调用者按生成环境传入。 [原始配方调用](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/data/recipe/NeutronIrradiationRecipeLoader.java#L21)
+实现采用上游 `NeutronIrradiationRecipeLoader.init` 中的一条实际配方链。其中 `HolderGetter<Item> items` 由调用者按生成环境传入。 [原始配方调用](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/data/recipe/NeutronIrradiationRecipeLoader.java#L27)
 
 | 入口 | 调用约定 |
 | --- | --- |

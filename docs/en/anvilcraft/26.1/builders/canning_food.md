@@ -24,7 +24,7 @@ public final class CanningFoodRecipes {
 }
 ```
 
-Implementation uses an actual recipe chain from upstream `SpecialCraftingRecipeLoader.init`. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/data/recipe/SpecialCraftingRecipeLoader.java#L15)
+Implementation uses an actual recipe chain from upstream `SpecialCraftingRecipeLoader.init`. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/data/recipe/SpecialCraftingRecipeLoader.java#L15)
 
 | Entrypoint | Calling Convention |
 | --- | --- |

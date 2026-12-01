@@ -2,7 +2,7 @@
 
 用饰品工作台配方列出材料和结果，按需关闭成品默认携带的消失诅咒。
 
-材料列表允许 1 至 256 项，不能用空物品栈作成品。空列表也会触发 IllegalArgumentException。 [构建器校验](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/recipe/JewelCraftingRecipe.java#L225)
+材料列表允许 1 至 256 项，不能用空物品栈作成品。空列表也会触发 IllegalArgumentException。 [构建器校验](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/recipe/JewelCraftingRecipe.java#L225)
 
 在附属模组的数据生成提供器中调用 `generate`，传入当前 `RecipeOutput`。运行数据生成后，配方 ID 为 `example:jewel_crafting/guide`，文件位于 `data/example/recipe/jewel_crafting/guide.json`。
 
@@ -14,12 +14,13 @@ import net.minecraft.data.recipes.RecipeOutput;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
+import net.neoforged.neoforge.common.Tags;
 
 public final class JewelCraftingRecipes {
     public static void generate(RecipeOutput destination) {
         JewelCraftingRecipe.builder()
             .requires(Items.POLISHED_TUFF)
-            .requires(Items.COPPER_INGOT)
+            .requires(Tags.Items.INGOTS_COPPER)
             .result(new ItemStack(Items.TRIAL_KEY))
             .hasVanishingCurse(false)
             .save(destination, ResourceLocation.fromNamespaceAndPath("example", "jewel_crafting/guide"));
@@ -27,7 +28,7 @@ public final class JewelCraftingRecipes {
 }
 ```
 
-实现采用上游 `JewelCraftingRecipeLoader.init` 中的一条实际配方链。 [原始配方调用](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/data/recipe/JewelCraftingRecipeLoader.java#L29)
+实现采用上游 `JewelCraftingRecipeLoader.init` 中的一条实际配方链。 [原始配方调用](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/data/recipe/JewelCraftingRecipeLoader.java#L29)
 
 | 入口 | 调用约定 |
 | --- | --- |

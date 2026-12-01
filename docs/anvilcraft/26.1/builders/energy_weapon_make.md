@@ -2,7 +2,7 @@
 
 为能量武器指定一至六个原料谓词和结果栈。依赖外部模组时可配合 NeoForge 加载条件。
 
-材料数量必须为 1 至 6 项，并且必须设置结果模板。材料数越界或结果为 null 时 validate 会抛 IllegalArgumentException。 [构建器校验](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/EnergyWeaponMakeRecipe.java#L180)
+材料数量必须为 1 至 6 项，并且必须设置结果模板。材料数越界或结果为 null 时 validate 会抛 IllegalArgumentException。 [构建器校验](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/EnergyWeaponMakeRecipe.java#L180)
 
 在附属模组的数据生成提供器中调用 `generate`，传入当前 `RecipeOutput`。运行数据生成后，配方 ID 为 `example:energy_weapon_make/guide`，文件位于 `data/example/recipe/energy_weapon_make/guide.json`。
 
@@ -28,7 +28,7 @@ public final class EnergyWeaponMakeRecipes {
 }
 ```
 
-实现采用上游 `EnergyWeaponMakeRecipeLoader.init` 中的一条实际配方链。 [原始配方调用](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/data/recipe/EnergyWeaponMakeRecipeLoader.java#L26)
+实现采用上游 `EnergyWeaponMakeRecipeLoader.init` 中的一条实际配方链。 [原始配方调用](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/data/recipe/EnergyWeaponMakeRecipeLoader.java#L26)
 
 | 入口 | 调用约定 |
 | --- | --- |

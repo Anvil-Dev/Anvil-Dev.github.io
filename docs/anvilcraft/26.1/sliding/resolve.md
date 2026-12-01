@@ -33,13 +33,13 @@ public final class AnchorRule implements SlidingStructureExtension {
 
 ## 源码中的用例
 
-- [`SlidingBlockStructureResolver` · 第 79 行](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/api/sliding/SlidingBlockStructureResolver.java#L79)
+- [`SlidingBlockStructureResolver` · 第 79 行](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/api/sliding/SlidingBlockStructureResolver.java#L79)
 
 ## 接口和参数
 
 | 类型 | 声明 |
 | --- | --- |
-| `SlidingStructureExtension` | [Java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/api/sliding/SlidingStructureExtension.java) |
-| `SlidingStructureHooks` | [Java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/api/sliding/SlidingStructureHooks.java) |
+| `SlidingStructureExtension` | [Java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/api/sliding/SlidingStructureExtension.java) |
+| `SlidingStructureHooks` | [Java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/api/sliding/SlidingStructureHooks.java) |
 
 <!-- source-guide -->

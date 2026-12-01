@@ -2,7 +2,7 @@
 
 给能参与质量注入的物品指定质量值。同一类材料可用原料标签一起匹配。
 
-需要一个非空物品原料和正的质量值；mass 为 0 同样会被 validate 拒绝。 [构建器校验](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/MassInjectRecipe.java#L304)
+需要一个非空物品原料和正的质量值；mass 为 0 同样会被 validate 拒绝。 [构建器校验](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/MassInjectRecipe.java#L304)
 
 在附属模组的数据生成提供器中调用 `generate`，传入当前 `RecipeOutput`。运行数据生成后，配方 ID 为 `example:mass_inject/guide`，文件位于 `data/example/recipe/mass_inject/guide.json`。
 
@@ -23,7 +23,7 @@ public final class MassInjectRecipes {
 }
 ```
 
-实现采用上游 `MassInjectRecipeLoader.addTag` 中的一条实际配方链。其中 `TagKey<Item> tag`、`int mass` 由调用者按生成环境传入。 [原始配方调用](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/data/recipe/MassInjectRecipeLoader.java#L84)
+实现采用上游 `MassInjectRecipeLoader.addTag` 中的一条实际配方链。其中 `TagKey<Item> tag`、`int mass` 由调用者按生成环境传入。 [原始配方调用](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/data/recipe/MassInjectRecipeLoader.java#L84)
 
 | 入口 | 调用约定 |
 | --- | --- |

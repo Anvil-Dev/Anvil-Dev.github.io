@@ -6,4 +6,4 @@
 
 Re-enter the world after adding new entries so both client and server receive the same set of registry keys.
 
-[ModRegistryKeys.java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/init/registry/ModRegistryKeys.java)
+[ModRegistryKeys.java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/init/registry/ModRegistryKeys.java)

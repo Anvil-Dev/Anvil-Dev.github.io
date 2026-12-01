@@ -43,7 +43,7 @@
 }
 ```
 
-[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/generated/resources/data/anvilcraft/anvilcraft/amulet_definition/anvil.json)
+[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/generated/resources/data/anvilcraft/anvilcraft/amulet_definition/anvil.json)
 
 ## 类型与字段
 
@@ -53,10 +53,10 @@
 
 | 字段 | JSON 类型或解码器 | 必填与默认值 | 用途 |
 | --- | --- | --- | --- |
-| `amulet` | 物品栈对象 | 必填 | 发放的护符物品栈 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/api/amulet/def/AmuletDefinition.java#L119) |
-| `or` | 布尔值 | 可省略，默认 `true` | 布尔值为真时按任意匹配，为假时按全部匹配 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/api/amulet/def/AmuletDefinition.java#L124) |
+| `amulet` | 物品栈对象 | 必填 | 发放的护符物品栈 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/api/amulet/def/AmuletDefinition.java#L119) |
+| `or` | 布尔值 | 可省略，默认 `true` | 布尔值为真时按任意匹配，为假时按全部匹配 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/api/amulet/def/AmuletDefinition.java#L124) |
 
-[AmuletDefinition.java](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/api/amulet/def/AmuletDefinition.java)
+[AmuletDefinition.java](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/api/amulet/def/AmuletDefinition.java)
 
 ### `anvilcraft:comrade`
 
@@ -64,9 +64,9 @@
 
 | 字段 | JSON 类型或解码器 | 必填与默认值 | 用途 |
 | --- | --- | --- | --- |
-| `item` | 物品栈对象 | 必填 | 物品或物品栈 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/item/amulet/def/ComradeAmuletDefinition.java#L43) |
+| `item` | 物品栈对象 | 必填 | 物品或物品栈 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/item/amulet/def/ComradeAmuletDefinition.java#L43) |
 
-[ComradeAmuletDefinition.java](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/item/amulet/def/ComradeAmuletDefinition.java)
+[ComradeAmuletDefinition.java](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/item/amulet/def/ComradeAmuletDefinition.java)
 
 ### `anvilcraft:abnormal`
 
@@ -74,8 +74,8 @@
 
 | 字段 | JSON 类型或解码器 | 必填与默认值 | 用途 |
 | --- | --- | --- | --- |
-| `item` | 物品栈对象 | 必填 | 物品或物品栈 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/item/amulet/def/AbnormalAmuletDefinition.java#L49) |
+| `item` | 物品栈对象 | 必填 | 物品或物品栈 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/item/amulet/def/AbnormalAmuletDefinition.java#L49) |
 
-[AbnormalAmuletDefinition.java](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/item/amulet/def/AbnormalAmuletDefinition.java)
+[AbnormalAmuletDefinition.java](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/item/amulet/def/AbnormalAmuletDefinition.java)
 
-[ModAmuletDefinitionTypes.java](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/init/item/ModAmuletDefinitionTypes.java)
+[ModAmuletDefinitionTypes.java](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/init/item/ModAmuletDefinitionTypes.java)

@@ -35,25 +35,25 @@ The resource location is `data/anvilcraft/stellar_event_profiles.json`. The reso
 }
 ```
 
-[File containing all entries](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/resources/data/anvilcraft/stellar_event_profiles.json)
+[File containing all entries](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/resources/data/anvilcraft/stellar_event_profiles.json)
 
 ## StellarEventProfile
 
 | Field | JSON Type or Codec | Required & Default | Purpose |
 | --- | --- | --- | --- |
-| `profileId` | String | Required | Unique ID of the event profile [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarEventProfile.java#L66) |
-| `precursorTicks` | Integer | Required | Precursor phase tick count [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarEventProfile.java#L67) |
-| `collapseTicks` | Integer | Required | Collapse phase tick count [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarEventProfile.java#L68) |
-| `ejectaTicks` | Integer | Required | Ejecta phase tick count [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarEventProfile.java#L69) |
-| `fadeTicks` | Integer | Required | Fade phase tick count [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarEventProfile.java#L70) |
-| `coreRadiusCurve` | Number array | Required | Core radius curve samples [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarEventProfile.java#L71) |
-| `ejectaRadiusCurve` | Number array | Required | Ejecta radius curve samples [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarEventProfile.java#L72) |
-| `peakEmission` | Number | Required | Peak emission intensity [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarEventProfile.java#L73) |
-| `palette` | Integer array | Required | Color value array [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarEventProfile.java#L74) |
-| `shellCount` | Integer | Required | Shell count [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarEventProfile.java#L75) |
-| `rayCount` | Integer | Required | Ray count [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarEventProfile.java#L76) |
-| `rayLength` | Number | Required | Ray length [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarEventProfile.java#L77) |
-| `asymmetry` | Number | Required | Asymmetry degree [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarEventProfile.java#L78) |
-| `remnantKind` | `RemnantKind.CODEC` | Required | Remnant kind left by the event [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarEventProfile.java#L79) |
+| `profileId` | String | Required | Unique ID of the event profile [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarEventProfile.java#L66) |
+| `precursorTicks` | Integer | Required | Precursor phase tick count [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarEventProfile.java#L67) |
+| `collapseTicks` | Integer | Required | Collapse phase tick count [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarEventProfile.java#L68) |
+| `ejectaTicks` | Integer | Required | Ejecta phase tick count [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarEventProfile.java#L69) |
+| `fadeTicks` | Integer | Required | Fade phase tick count [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarEventProfile.java#L70) |
+| `coreRadiusCurve` | Number array | Required | Core radius curve samples [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarEventProfile.java#L71) |
+| `ejectaRadiusCurve` | Number array | Required | Ejecta radius curve samples [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarEventProfile.java#L72) |
+| `peakEmission` | Number | Required | Peak emission intensity [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarEventProfile.java#L73) |
+| `palette` | Integer array | Required | Color value array [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarEventProfile.java#L74) |
+| `shellCount` | Integer | Required | Shell count [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarEventProfile.java#L75) |
+| `rayCount` | Integer | Required | Ray count [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarEventProfile.java#L76) |
+| `rayLength` | Number | Required | Ray length [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarEventProfile.java#L77) |
+| `asymmetry` | Number | Required | Asymmetry degree [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarEventProfile.java#L78) |
+| `remnantKind` | `RemnantKind.CODEC` | Required | Remnant kind left by the event [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarEventProfile.java#L79) |
 
-[StellarTrackLibrary.java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTrackLibrary.java)
+[StellarTrackLibrary.java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTrackLibrary.java)

@@ -14,10 +14,10 @@ Path: `data/<namespace>/tags/point_of_interest_type/<tag_name>.json`. Multiple d
 }
 ```
 
-[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/generated/resources/data/minecraft/tags/point_of_interest_type/acquirable_job_site.json)
+[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/generated/resources/data/minecraft/tags/point_of_interest_type/acquirable_job_site.json)
 
 ## Tag Directory
 
 | Tag ID | Built-in File |
 | --- | --- |
-| `minecraft:acquirable_job_site` | [View entries](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/generated/resources/data/minecraft/tags/point_of_interest_type/acquirable_job_site.json) |
+| `minecraft:acquirable_job_site` | [View entries](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/generated/resources/data/minecraft/tags/point_of_interest_type/acquirable_job_site.json) |

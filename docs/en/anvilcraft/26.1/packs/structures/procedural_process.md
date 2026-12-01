@@ -61,7 +61,7 @@ Create `data/example/recipe/procedural_process/example.json` in your data pack. 
 }
 ```
 
-[Built-in recipe source](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/generated/resources/data/anvilcraft/recipe/procedural_process/monolith_compress.json)
+[Built-in recipe source](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/generated/resources/data/anvilcraft/recipe/procedural_process/monolith_compress.json)
 
 ## Fields & Values
 
@@ -69,20 +69,20 @@ Set the required `type` field on the root object to `anvilcraft:procedural_proce
 
 | Field | JSON Type or Codec | Required & Default | Purpose |
 | --- | --- | --- | --- |
-| `initial_block` | Block state predicate | Required | Block condition before the first step begins [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/procedural/ProceduralProcessSerializer.java#L21) |
-| `steps` | `ProceduralProcessStep.CODEC` array | Required | Ordered list of step objects [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/procedural/ProceduralProcessSerializer.java#L22) |
-| `result_block` | Block state with a probability | Required | Block state after processing [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/procedural/ProceduralProcessSerializer.java#L23) |
-| `icon` | Item stack template object | Optional | Item stack for the UI icon [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/procedural/ProceduralProcessSerializer.java#L24) |
-| `loop` | Integer | Required | Loop count [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/procedural/ProceduralProcessSerializer.java#L26) |
-| `displayed_model` | Resource ID | Optional | Model ID used for display [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/procedural/ProceduralProcessSerializer.java#L27) |
-| `displayed_models` | Resource ID array | Optional, default `[]` | List of model IDs for multiple phases [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/procedural/ProceduralProcessSerializer.java#L30) |
-| `multiple_loop_first_step` | `ProceduralProcessStep.CODEC` | Optional | First step used for repeated loops [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/procedural/ProceduralProcessSerializer.java#L33) |
+| `initial_block` | Block state predicate | Required | Block condition before the first step begins [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/procedural/ProceduralProcessSerializer.java#L21) |
+| `steps` | `ProceduralProcessStep.CODEC` array | Required | Ordered list of step objects [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/procedural/ProceduralProcessSerializer.java#L22) |
+| `result_block` | Block state with a probability | Required | Block state after processing [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/procedural/ProceduralProcessSerializer.java#L23) |
+| `icon` | Item stack template object | Optional | Item stack for the UI icon [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/procedural/ProceduralProcessSerializer.java#L24) |
+| `loop` | Integer | Required | Loop count [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/procedural/ProceduralProcessSerializer.java#L26) |
+| `displayed_model` | Resource ID | Optional | Model ID used for display [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/procedural/ProceduralProcessSerializer.java#L27) |
+| `displayed_models` | Resource ID array | Optional, default `[]` | List of model IDs for multiple phases [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/procedural/ProceduralProcessSerializer.java#L30) |
+| `multiple_loop_first_step` | `ProceduralProcessStep.CODEC` | Optional | First step used for repeated loops [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/procedural/ProceduralProcessSerializer.java#L33) |
 
 ### ProceduralProcessStep
 
 | Field | JSON Type or Codec | Required & Default | Purpose |
 | --- | --- | --- | --- |
-| `index` | Integer | Required | Step or list index [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/procedural/ProceduralProcessStep.java#L33) |
-| `content` | `Recipe.CODEC` | Required | Sub-recipe actually executed [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/procedural/ProceduralProcessStep.java#L34) |
+| `index` | Integer | Required | Step or list index [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/procedural/ProceduralProcessStep.java#L33) |
+| `content` | `Recipe.CODEC` | Required | Sub-recipe actually executed [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/procedural/ProceduralProcessStep.java#L34) |
 
-[Recipe implementation & matching rules](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/procedural/ProceduralProcessSerializer.java)
+[Recipe implementation & matching rules](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/procedural/ProceduralProcessSerializer.java)

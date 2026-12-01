@@ -90,16 +90,16 @@ public class PulseGeneratorMenu extends AbstractContainerMenu {
 
 :::
 
-[原始文件](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/inventory/PulseGeneratorMenu.java)
+[原始文件](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/inventory/PulseGeneratorMenu.java)
 
-- [`AdvancedComparatorMenu` · 第 54 行](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/inventory/AdvancedComparatorMenu.java#L54)
-- [`ItemDetectorMenu` · 第 50 行](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/inventory/ItemDetectorMenu.java#L50)
-- [`PulseGeneratorMenu` · 第 36 行](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/inventory/PulseGeneratorMenu.java#L36)
+- [`AdvancedComparatorMenu` · 第 61 行](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/inventory/AdvancedComparatorMenu.java#L61)
+- [`ItemDetectorMenu` · 第 50 行](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/inventory/ItemDetectorMenu.java#L50)
+- [`PulseGeneratorMenu` · 第 36 行](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/inventory/PulseGeneratorMenu.java#L36)
 
 ## 接口和参数
 
 | 类型 | 声明 |
 | --- | --- |
-| `MenuBlockEntityLookup` | [Java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/api/menu/MenuBlockEntityLookup.java) |
+| `MenuBlockEntityLookup` | [Java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/api/menu/MenuBlockEntityLookup.java) |
 
 <!-- source-guide -->

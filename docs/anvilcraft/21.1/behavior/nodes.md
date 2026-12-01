@@ -1,6 +1,6 @@
 # 组织条件与动作
 
-在锻造回调里执行多条材料规则时，可以把共有的判断放到父节点。父节点的 `matches` 返回 `false` 会剪掉整棵子树。命中时，`BehaviorTree.walkNode` 先设定匹配标志，再依次访问子树，最后才执行当前节点的 `run`。这使父节点可以在子节点记录所有产出后，统一扣减材料。上游的巨型铁砧冲击处理也从一个根节点构造行为树。[冲击监听器](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/event/giantanvil/shock/GiantAnvilShockEventListener.java#L231)
+在锻造回调里执行多条材料规则时，可以把共有的判断放到父节点。父节点的 `matches` 返回 `false` 会剪掉整棵子树。命中时，`BehaviorTree.walkNode` 先设定匹配标志，再依次访问子树，最后才执行当前节点的 `run`。这使父节点可以在子节点记录所有产出后，统一扣减材料。上游的巨型铁砧冲击处理也从一个根节点构造行为树。[冲击监听器](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/event/giantanvil/shock/GiantAnvilShockEventListener.java#L231)
 
 下面的附属模组规则接收一次锻造的输入快照。先判断材料和数量，再记录产物，最后扣除原料。接入机器时，在服务端确认配方输入以后调用 `run`。运行示例的 `main` 可以检查成功和原料不足两条路径。
 

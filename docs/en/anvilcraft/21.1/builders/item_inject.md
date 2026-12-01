@@ -2,7 +2,7 @@
 
 Restricts both the dropped item and the target block to inject into. An item condition alone cannot distinguish which base block accepts injection.
 
-At least one item ingredient is required. The result may be a block or an item list; omitting both fails on save. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/wrap/ItemInjectRecipe.java#L194)
+At least one item ingredient is required. The result may be a block or an item list; omitting both fails on save. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/wrap/ItemInjectRecipe.java#L201)
 
 Call `generate` from your add-on’s data provider with the current `RecipeOutput`. Data generation writes recipe `example:item_inject/guide` to `data/example/recipe/item_inject/guide.json`.
 
@@ -12,13 +12,13 @@ package dev.example.recipebuild;
 import dev.dubhe.anvilcraft.recipe.anvil.wrap.ItemInjectRecipe;
 import net.minecraft.data.recipes.RecipeOutput;
 import net.minecraft.resources.ResourceLocation;
-import net.minecraft.world.item.Items;
 import net.minecraft.world.level.block.Blocks;
+import net.neoforged.neoforge.common.Tags;
 
 public final class ItemInjectRecipes {
     public static void generate(RecipeOutput destination) {
         ItemInjectRecipe.builder()
-            .requires(Items.GOLD_INGOT)
+            .requires(Tags.Items.INGOTS_GOLD)
             .inputBlock(Blocks.BLACKSTONE)
             .resultBlock(Blocks.GILDED_BLACKSTONE)
             .save(destination, ResourceLocation.fromNamespaceAndPath("example", "item_inject/guide"));
@@ -26,7 +26,7 @@ public final class ItemInjectRecipes {
 }
 ```
 
-Implementation uses an actual recipe chain from upstream `ItemInjectRecipeLoader.init`. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/data/recipe/ItemInjectRecipeLoader.java#L16)
+Implementation uses an actual recipe chain from upstream `ItemInjectRecipeLoader.init`. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/data/recipe/ItemInjectRecipeLoader.java#L16)
 
 | Entrypoint | Calling Convention |
 | --- | --- |

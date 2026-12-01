@@ -29,7 +29,7 @@ Create `data/example/recipe/multiblock/example.json` in your data pack. The game
     ],
     "mapping": {
       "0": {
-        "blocks": "minecraft:coal_block"
+        "blocks": "#c:storage_blocks/coal"
       }
     }
   },
@@ -39,7 +39,7 @@ Create `data/example/recipe/multiblock/example.json` in your data pack. The game
 }
 ```
 
-[Built-in recipe source](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/generated/resources/data/anvilcraft/recipe/multiblock/diamond_block.json)
+[Built-in recipe source](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/generated/resources/data/anvilcraft/recipe/multiblock/diamond_block.json)
 
 ## Fields & Values
 
@@ -49,7 +49,7 @@ Define the structure with `grid` and `mapping`, or supply a structure object wit
 
 | Field | JSON Type or Codec | Required & Default | Purpose |
 | --- | --- | --- | --- |
-| `pattern` | `MultiblockUtil.DEFINITION_CODEC` | Required | Ordered input pattern or structure definition [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/multiblock/MultiblockRecipe.java#L207) |
-| `result` | Item stack template object | Required | Result used after recipe completion [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/multiblock/MultiblockRecipe.java#L210) |
+| `pattern` | `MultiblockUtil.DEFINITION_CODEC` | Required | Ordered input pattern or structure definition [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/multiblock/MultiblockRecipe.java#L207) |
+| `result` | Item stack template object | Required | Result used after recipe completion [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/multiblock/MultiblockRecipe.java#L210) |
 
-[Recipe implementation & matching rules](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/multiblock/MultiblockRecipe.java)
+[Recipe implementation & matching rules](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/multiblock/MultiblockRecipe.java)

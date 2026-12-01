@@ -2,7 +2,7 @@
 
 Configure candidate outputs for mineral fountains. Use `priority` and `weight` to handle multiple matches.
 
-Set toBlock for the fallback output. Calling build without it throws IllegalStateException, and save's pre-check throws IllegalArgumentException. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/mineral/MineralFountainPassiveRecipe.java#L165)
+Set toBlock for the fallback output. Calling build without it throws IllegalStateException, and save's pre-check throws IllegalArgumentException. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/mineral/MineralFountainPassiveRecipe.java#L165)
 
 Call `generate` from your add-on’s data provider with the current `RecipeOutput`. Data generation writes recipe `example:mineral_fountain_passive/guide` to `data/example/recipe/mineral_fountain_passive/guide.json`.
 
@@ -32,7 +32,7 @@ public final class MineralFountainPassiveRecipes {
 }
 ```
 
-Implementation uses an actual recipe chain from upstream `MineralFountainRecipeLoader.init`. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/data/recipe/MineralFountainRecipeLoader.java#L57)
+Implementation uses an actual recipe chain from upstream `MineralFountainRecipeLoader.init`. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/data/recipe/MineralFountainRecipeLoader.java#L57)
 
 | Entrypoint | Calling Convention |
 | --- | --- |

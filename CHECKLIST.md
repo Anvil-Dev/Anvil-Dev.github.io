@@ -6,8 +6,8 @@
 
 | 文档树 | 上游分支 | 取材提交 | 逐篇清单 |
 | --- | --- | --- | --- |
-| [AnvilCraft 21.1](docs/anvilcraft/21.1/index.md) | `dev/1.21/1.6` | [`6a4cde43b4`](https://github.com/Anvil-Dev/AnvilCraft/tree/6a4cde43b4ece65b765137a7aab145b9b4c002bf) | [逐篇清单](docs/checklist/anvilcraft-21.1.md) |
-| [AnvilCraft 26.1](docs/anvilcraft/26.1/index.md) | `dev/26.1/1.6` | [`7ac05a7698`](https://github.com/Anvil-Dev/AnvilCraft/tree/7ac05a76988c98454c0384513fcab44d9da4cf88) | [逐篇清单](docs/checklist/anvilcraft-26.1.md) |
+| [AnvilCraft 21.1](docs/anvilcraft/21.1/index.md) | `releases/1.21/1.6` | [`72f78afaed`](https://github.com/Anvil-Dev/AnvilCraft/tree/72f78afaed4762c1c56ededbdb4d2608281513a3) | [逐篇清单](docs/checklist/anvilcraft-21.1.md) |
+| [AnvilCraft 26.1](docs/anvilcraft/26.1/index.md) | `releases/26.1/1.6` | [`a299a80375`](https://github.com/Anvil-Dev/AnvilCraft/tree/a299a803757a6e0a241339501c1bf48ff59a41e4) | [逐篇清单](docs/checklist/anvilcraft-26.1.md) |
 | [Ageratum 21.1](docs/ageratum/21.1/index.md) | `releases/1.21.1` | [`83f89c4c3a`](https://github.com/Anvil-Dev/Ageratum/tree/83f89c4c3a6796d16bcef7e728f4b5b95d5a516c) | [逐篇清单](docs/checklist/ageratum-21.1.md) |
 | [Ageratum 26.1](docs/ageratum/26.1/index.md) | `dev/26.1.2` | [`36bf4ce160`](https://github.com/Anvil-Dev/Ageratum/tree/36bf4ce16017ebc532a369c56f972dfb73d272a0) | [逐篇清单](docs/checklist/ageratum-26.1.md) |
 

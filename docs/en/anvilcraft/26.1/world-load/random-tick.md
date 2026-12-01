@@ -85,19 +85,19 @@ public record OverseerSyncPacket(ResourceKey<Level> dimension, BlockPos source, 
 
 :::
 
-[Source file](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/network/OverseerSyncPacket.java)
+[Source file](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/network/OverseerSyncPacket.java)
 
-- [`BaseSpawnerMixin` · line 24](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/mixin/BaseSpawnerMixin.java#L24)
-- [`ChunkMapMixin` · line 27](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/mixin/ChunkMapMixin.java#L27)
-- [`DistanceManagerMixin` · line 26](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/mixin/DistanceManagerMixin.java#L26)
-- [`MobCategoryMixin` · line 22](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/mixin/MobCategoryMixin.java#L22)
-- [`MobMixin` · line 27](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/mixin/MobMixin.java#L27)
+- [`BaseSpawnerMixin` · line 24](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/mixin/BaseSpawnerMixin.java#L24)
+- [`ChunkMapMixin` · line 27](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/mixin/ChunkMapMixin.java#L27)
+- [`DistanceManagerMixin` · line 26](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/mixin/DistanceManagerMixin.java#L26)
+- [`MobCategoryMixin` · line 22](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/mixin/MobCategoryMixin.java#L22)
+- [`MobMixin` · line 27](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/mixin/MobMixin.java#L27)
 
 ## Interfaces and Parameters
 
 | Type | Declaration |
 | --- | --- |
-| `ChunkFeatureManager` | [Java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/api/world/load/ChunkFeatureManager.java) |
-| `LoadChunkData` | [Java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/api/world/load/LoadChunkData.java) |
+| `ChunkFeatureManager` | [Java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/api/world/load/ChunkFeatureManager.java) |
+| `LoadChunkData` | [Java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/api/world/load/LoadChunkData.java) |
 
 <!-- source-guide -->

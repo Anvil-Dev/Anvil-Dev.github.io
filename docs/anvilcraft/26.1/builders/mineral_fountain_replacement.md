@@ -2,7 +2,7 @@
 
 在既有涌泉配方上指定替换对象和触发概率，适合按维度重定向产物。
 
-必须设置要替换的目标方块 toBlock。维度使用对应注册键的位置，概率参数来自上游 replacement 的调用者。 [构建器校验](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/mineral/MineralFountainReplacementRecipe.java#L198)
+必须设置要替换的目标方块 toBlock。维度使用对应注册键的位置，概率参数来自上游 replacement 的调用者。 [构建器校验](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/mineral/MineralFountainReplacementRecipe.java#L198)
 
 在附属模组的数据生成提供器中调用 `generate`，传入当前 `RecipeOutput`。运行数据生成后，配方 ID 为 `example:mineral_fountain_replacement/guide`，文件位于 `data/example/recipe/mineral_fountain_replacement/guide.json`。
 
@@ -12,26 +12,23 @@ package dev.example.recipebuild;
 import dev.anvilcraft.lib.v2.util.predicate.BlockStatePredicate;
 import dev.anvilcraft.lib.v2.util.predicate.ChanceBlockState;
 import dev.dubhe.anvilcraft.recipe.mineral.MineralFountainReplacementRecipe;
+import net.minecraft.core.HolderGetter;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.data.recipes.RecipeOutput;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.Blocks;
+import net.neoforged.neoforge.common.Tags;
 
 public final class MineralFountainReplacementRecipes {
-    public static void generate(RecipeOutput destination, ResourceKey<Level> dimension, double chance, Block block) {
+    public static void generate(RecipeOutput destination, ResourceKey<Level> dimension, HolderGetter<Block> blocks, double chance, Block block) {
         MineralFountainReplacementRecipe.builder()
             .dimension(dimension.identifier())
-            .fromBlock(from(Blocks.DEEPSLATE))
+            .fromBlock(BlockStatePredicate.builder().of(blocks, Tags.Blocks.ORE_BEARING_GROUND_DEEPSLATE).build())
             .chance(chance)
             .toBlock(result(block))
             .save(destination, ResourceKey.create(Registries.RECIPE, Identifier.fromNamespaceAndPath("example", "mineral_fountain_replacement/guide")));
-    }
-
-    private static BlockStatePredicate from(Block block) {
-        return BlockStatePredicate.builder().of(block).build();
     }
 
     private static ChanceBlockState result(Block block) {
@@ -40,7 +37,7 @@ public final class MineralFountainReplacementRecipes {
 }
 ```
 
-实现采用上游 `MineralFountainRecipeLoader.replacement` 中的一条实际配方链。其中 `ResourceKey<Level> dimension`、`double chance`、`Block block` 由调用者按生成环境传入。 [原始配方调用](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/data/recipe/MineralFountainRecipeLoader.java#L104)
+实现采用上游 `MineralFountainRecipeLoader.replacement` 中的一条实际配方链。其中 `ResourceKey<Level> dimension`、`HolderGetter<Block> blocks`、`double chance`、`Block block` 由调用者按生成环境传入。 [原始配方调用](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/data/recipe/MineralFountainRecipeLoader.java#L105)
 
 | 入口 | 调用约定 |
 | --- | --- |

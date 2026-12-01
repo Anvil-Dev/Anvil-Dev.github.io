@@ -12,14 +12,14 @@ Path: `data/<namespace>/tags/fluid/<tag_name>.json`. Multiple data packs can app
 }
 ```
 
-[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/generated/resources/data/anvilcraft/tags/fluid/cannot_be_infinite.json)
+[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/generated/resources/data/anvilcraft/tags/fluid/cannot_be_infinite.json)
 
 ## Tag Directory
 
 | Tag ID | Built-in File |
 | --- | --- |
-| `anvilcraft:cannot_be_infinite` | [View entries](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/generated/resources/data/anvilcraft/tags/fluid/cannot_be_infinite.json) |
-| `anvilcraft:ignitable` | [View entries](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/generated/resources/data/anvilcraft/tags/fluid/ignitable.json) |
-| `c:cement` | [View entries](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/generated/resources/data/c/tags/fluid/cement.json) |
-| `c:experience` | [View entries](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/generated/resources/data/c/tags/fluid/experience.json) |
-| `c:oil` | [View entries](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/generated/resources/data/c/tags/fluid/oil.json) |
+| `anvilcraft:cannot_be_infinite` | [View entries](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/generated/resources/data/anvilcraft/tags/fluid/cannot_be_infinite.json) |
+| `anvilcraft:ignitable` | [View entries](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/generated/resources/data/anvilcraft/tags/fluid/ignitable.json) |
+| `c:cement` | [View entries](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/generated/resources/data/c/tags/fluid/cement.json) |
+| `c:experience` | [View entries](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/generated/resources/data/c/tags/fluid/experience.json) |
+| `c:oil` | [View entries](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/generated/resources/data/c/tags/fluid/oil.json) |

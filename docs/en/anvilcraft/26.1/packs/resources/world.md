@@ -19,7 +19,7 @@ File path: `data/anvilcraft/dimension/overworld_like.json`.
 }
 ```
 
-[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/resources/data/anvilcraft/dimension/overworld_like.json)
+[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/resources/data/anvilcraft/dimension/overworld_like.json)
 
 | Root Field Used in This File | Value Type in Example | Meaning |
 | --- | --- | --- |
@@ -85,7 +85,7 @@ File path: `data/anvilcraft/dimension_type/void_planet.json`.
 }
 ```
 
-[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/resources/data/anvilcraft/dimension_type/void_planet.json)
+[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/resources/data/anvilcraft/dimension_type/void_planet.json)
 
 | Root Field Used in This File | Value Type in Example | Meaning |
 | --- | --- | --- |
@@ -118,7 +118,7 @@ File path: `data/anvilcraft/damage_type/planetary_collapse.json`.
 }
 ```
 
-[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/generated/resources/data/anvilcraft/damage_type/planetary_collapse.json)
+[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/generated/resources/data/anvilcraft/damage_type/planetary_collapse.json)
 
 | Root Field Used in This File | Value Type in Example | Meaning |
 | --- | --- | --- |
@@ -140,4 +140,4 @@ Add item IDs or tags to the `values` object in `data/neoforge/data_maps/item/fur
 }
 ```
 
-[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/generated/resources/data/neoforge/data_maps/item/furnace_fuels.json)
+[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/generated/resources/data/neoforge/data_maps/item/furnace_fuels.json)

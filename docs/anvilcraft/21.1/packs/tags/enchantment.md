@@ -14,13 +14,13 @@
 }
 ```
 
-[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/generated/resources/data/anvilcraft/tags/enchantment/disabled_passed.json)
+[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/generated/resources/data/anvilcraft/tags/enchantment/disabled_passed.json)
 
 ## 标签目录
 
 | 标签 ID | 内置文件 |
 | --- | --- |
-| `anvilcraft:disabled_passed` | [查看条目](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/generated/resources/data/anvilcraft/tags/enchantment/disabled_passed.json) |
-| `anvilcraft:providence_bonus` | [查看条目](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/generated/resources/data/anvilcraft/tags/enchantment/providence_bonus.json) |
-| `c:increase_block_drops` | [查看条目](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/generated/resources/data/c/tags/enchantment/increase_block_drops.json) |
-| `minecraft:in_enchanting_table` | [查看条目](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/generated/resources/data/minecraft/tags/enchantment/in_enchanting_table.json) |
+| `anvilcraft:disabled_passed` | [查看条目](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/generated/resources/data/anvilcraft/tags/enchantment/disabled_passed.json) |
+| `anvilcraft:providence_bonus` | [查看条目](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/generated/resources/data/anvilcraft/tags/enchantment/providence_bonus.json) |
+| `c:increase_block_drops` | [查看条目](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/generated/resources/data/c/tags/enchantment/increase_block_drops.json) |
+| `minecraft:in_enchanting_table` | [查看条目](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/generated/resources/data/minecraft/tags/enchantment/in_enchanting_table.json) |

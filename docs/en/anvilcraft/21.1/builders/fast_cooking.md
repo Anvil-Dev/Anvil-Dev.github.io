@@ -2,7 +2,7 @@
 
 Processes food ingredients and cauldron fluid separately. Write the fluid predicate and consumption amount on the root object.
 
-Checks the ingredient and result lists before submission. Both require at least one entry; an empty list triggers IllegalArgumentException. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/wrap/AbstractProcessRecipe.java#L456)
+Checks the ingredient and result lists before submission. Both require at least one entry; an empty list triggers IllegalArgumentException. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/wrap/AbstractProcessRecipe.java#L456)
 
 Call `generate` from your add-on’s data provider with the current `RecipeOutput`. Data generation writes recipe `example:fast_cooking/guide` to `data/example/recipe/fast_cooking/guide.json`.
 
@@ -24,7 +24,7 @@ public final class FastCookingRecipes {
 }
 ```
 
-Implementation uses an actual recipe chain from upstream `FastCookingRecipeLoader.init`. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/data/recipe/FastCookingRecipeLoader.java#L41)
+Implementation uses an actual recipe chain from upstream `FastCookingRecipeLoader.init`. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/data/recipe/FastCookingRecipeLoader.java#L42)
 
 | Entrypoint | Calling Convention |
 | --- | --- |

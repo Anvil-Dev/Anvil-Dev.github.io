@@ -2,14 +2,14 @@
 
 Specifies charging/discharging power and duration for a single input item. Negative power charges; positive power discharges. Power is in kW and time is in ticks.
 
-Both ingredient and result must be set. Negative power charges and positive power discharges; zero power throws. time is in ticks and must be > 0. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/ChargerChargingRecipe.java#L169)
+Both ingredient and result must be set. Negative power charges and positive power discharges; zero power throws. time is in ticks and must be > 0. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/ChargerChargingRecipe.java#L169)
 
 Call `generate` from your add-on’s data provider with the current `RecipeOutput`. Data generation writes recipe `example:charger_charging/guide` to `data/example/recipe/charger_charging/guide.json`.
 
 ```java
 package dev.example.recipebuild;
 
-import dev.dubhe.anvilcraft.init.block.ModBlocks;
+import dev.dubhe.anvilcraft.init.item.ModItems;
 import dev.dubhe.anvilcraft.recipe.ChargerChargingRecipe;
 import net.minecraft.core.HolderGetter;
 import net.minecraft.core.registries.Registries;
@@ -17,21 +17,21 @@ import net.minecraft.data.recipes.RecipeOutput;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.Item;
-import net.minecraft.world.item.Items;
+import net.neoforged.neoforge.common.Tags;
 
 public final class ChargerChargingRecipes {
     public static void generate(RecipeOutput destination, HolderGetter<Item> items) {
         ChargerChargingRecipe.builder(items)
-            .requires(Items.IRON_BLOCK)
-            .result(ModBlocks.MAGNET_BLOCK)
-            .power(-20)
-            .time(80)
+            .requires(Tags.Items.INGOTS_IRON)
+            .result(ModItems.MAGNET_INGOT)
+            .power(-4)
+            .time(20 * 2)
             .save(destination, ResourceKey.create(Registries.RECIPE, Identifier.fromNamespaceAndPath("example", "charger_charging/guide")));
     }
 }
 ```
 
-The example follows a recipe from `ChargerChargingRecipeLoader.init`. The caller supplies `HolderGetter<Item> items` from the data generation context. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/data/recipe/ChargerChargingRecipeLoader.java#L22)
+The example follows a recipe from `ChargerChargingRecipeLoader.init`. The caller supplies `HolderGetter<Item> items` from the data generation context. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/data/recipe/ChargerChargingRecipeLoader.java#L17)
 
 | Entrypoint | Calling Convention |
 | --- | --- |

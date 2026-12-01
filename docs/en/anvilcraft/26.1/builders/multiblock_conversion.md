@@ -2,7 +2,7 @@
 
 Describes the input and output structures separately. Spawner data migration also requires source and target relative coordinates.
 
-On save, compares the serialized grid.length of input and output structures. Different lengths throw IllegalArgumentException in validate. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/multiblock/MultiblockConversionRecipe.java#L467)
+On save, compares the serialized grid.length of input and output structures. Different lengths throw IllegalArgumentException in validate. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/multiblock/MultiblockConversionRecipe.java#L467)
 
 Call `generate` from your add-on’s data provider with the current `RecipeOutput`. Data generation writes recipe `example:multiblock_conversion/guide` to `data/example/recipe/multiblock_conversion/guide.json`.
 
@@ -67,7 +67,7 @@ public final class MultiblockConversionRecipes {
 }
 ```
 
-Implementation uses an actual recipe chain from upstream `MultiBlockConversionRecipeLoader.init`. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/data/recipe/MultiBlockConversionRecipeLoader.java#L553)
+Implementation uses an actual recipe chain from upstream `MultiBlockConversionRecipeLoader.init`. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/data/recipe/MultiBlockConversionRecipeLoader.java#L556)
 
 | Entrypoint | Calling Convention |
 | --- | --- |

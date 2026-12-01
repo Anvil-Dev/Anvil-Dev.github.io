@@ -15,7 +15,7 @@ Resource packs associate an item with its display model in `assets/<namespace>/i
 }
 ```
 
-[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/generated/resources/assets/anvilcraft/items/fluid_tank.json)
+[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/generated/resources/assets/anvilcraft/items/fluid_tank.json)
 
 | Field path | Type | Requirement and meaning |
 | --- | --- | --- |
@@ -29,20 +29,20 @@ Resource packs associate an item with its display model in `assets/<namespace>/i
 
 | Type | Fields or source |
 | --- | --- |
-| `anvilcraft:celestial_forging_anvil` |  [CelestialForgingAnvilItemRenderer.java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/client/renderer/item/CelestialForgingAnvilItemRenderer.java) |
-| `anvilcraft:filter` | Only the type ID is required. [FilterItemRenderer.java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/client/renderer/item/FilterItemRenderer.java) |
-| `anvilcraft:disk` | Only the type ID is required. [DiskItemRenderer.java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/client/renderer/item/DiskItemRenderer.java) |
-| `anvilcraft:spectral_slingshot` | Only the type ID is required. [SpectralSlingshotRenderer.java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/client/renderer/item/SpectralSlingshotRenderer.java) |
-| `anvilcraft:spectral_weapon_launcher` | Only the type ID is required. [SpectralWeaponLauncherRenderer.java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/client/renderer/item/SpectralWeaponLauncherRenderer.java) |
-| `anvilcraft:creative_crate` | Only the type ID is required. [CreativeCrateItemRenderer.java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/client/renderer/item/CreativeCrateItemRenderer.java) |
-| `anvilcraft:creative_fluid_tank` | Only the type ID is required. [CreativeFluidTankItemRenderer.java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/client/renderer/item/CreativeFluidTankItemRenderer.java) |
-| `anvilcraft:fluid_tank` | Only the type ID is required. [FluidTankItemRenderer.java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/client/renderer/item/FluidTankItemRenderer.java) |
-| `anvilcraft:has_mob_block` |  [HasMobBlockItemRenderer.java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/client/renderer/item/HasMobBlockItemRenderer.java) |
-| `anvilcraft:large_fluid_tank` | Only the type ID is required. [LargeFluidTankItemRenderer.java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/client/renderer/item/LargeFluidTankItemRenderer.java) |
-| `anvilcraft:storage_port` | Only the type ID is required. [StoragePortItemRenderer.java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/client/renderer/item/StoragePortItemRenderer.java) |
-| `anvilcraft:storage_fluid_port` | Only the type ID is required. [StorageFluidPortItemRenderer.java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/client/renderer/item/StorageFluidPortItemRenderer.java) |
-| `anvilcraft:ruins_block` | Only the type ID is required. [RuinsBlockItemRenderer.java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/client/renderer/item/RuinsBlockItemRenderer.java) |
-| `anvilcraft:monolith` |  [MonolithItemRenderer.java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/client/renderer/item/MonolithItemRenderer.java) |
+| `anvilcraft:celestial_forging_anvil` |  [CelestialForgingAnvilItemRenderer.java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/client/renderer/item/CelestialForgingAnvilItemRenderer.java) |
+| `anvilcraft:filter` | Only the type ID is required. [FilterItemRenderer.java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/client/renderer/item/FilterItemRenderer.java) |
+| `anvilcraft:disk` | Only the type ID is required. [DiskItemRenderer.java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/client/renderer/item/DiskItemRenderer.java) |
+| `anvilcraft:spectral_slingshot` | Only the type ID is required. [SpectralSlingshotRenderer.java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/client/renderer/item/SpectralSlingshotRenderer.java) |
+| `anvilcraft:spectral_weapon_launcher` | Only the type ID is required. [SpectralWeaponLauncherRenderer.java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/client/renderer/item/SpectralWeaponLauncherRenderer.java) |
+| `anvilcraft:creative_crate` | Only the type ID is required. [CreativeCrateItemRenderer.java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/client/renderer/item/CreativeCrateItemRenderer.java) |
+| `anvilcraft:creative_fluid_tank` | Only the type ID is required. [CreativeFluidTankItemRenderer.java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/client/renderer/item/CreativeFluidTankItemRenderer.java) |
+| `anvilcraft:fluid_tank` | Only the type ID is required. [FluidTankItemRenderer.java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/client/renderer/item/FluidTankItemRenderer.java) |
+| `anvilcraft:has_mob_block` |  [HasMobBlockItemRenderer.java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/client/renderer/item/HasMobBlockItemRenderer.java) |
+| `anvilcraft:large_fluid_tank` | Only the type ID is required. [LargeFluidTankItemRenderer.java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/client/renderer/item/LargeFluidTankItemRenderer.java) |
+| `anvilcraft:storage_port` | Only the type ID is required. [StoragePortItemRenderer.java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/client/renderer/item/StoragePortItemRenderer.java) |
+| `anvilcraft:storage_fluid_port` | Only the type ID is required. [StorageFluidPortItemRenderer.java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/client/renderer/item/StorageFluidPortItemRenderer.java) |
+| `anvilcraft:ruins_block` | Only the type ID is required. [RuinsBlockItemRenderer.java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/client/renderer/item/RuinsBlockItemRenderer.java) |
+| `anvilcraft:monolith` |  [MonolithItemRenderer.java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/client/renderer/item/MonolithItemRenderer.java) |
 
 ## Equipment Textures
 
@@ -61,4 +61,4 @@ Declare worn equipment models in `assets/<namespace>/equipment/<name>.json`. The
 }
 ```
 
-[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/resources/assets/anvilcraft/equipment/ionocraft_backpack.json)
+[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/resources/assets/anvilcraft/equipment/ionocraft_backpack.json)

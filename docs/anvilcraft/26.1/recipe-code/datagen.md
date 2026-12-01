@@ -73,4 +73,4 @@ sourceSets.main.resources.srcDir 'src/generated/resources'
 | `input(Block)`、`result(Block)` | 分别给出待匹配方块及转换结果。 |
 | `save(output, id)` | 将一条配方交给本次输出。ID 中的命名空间和路径决定数据文件的位置。 |
 
-[方块粉碎的字段与示例](../packs/impact/block_crush) · [本分支的配方构建器](../builders/) · [数据运行的 Gradle 配置](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/gradle/scripts/moddevgradle.gradle)
+[方块粉碎的字段与示例](../packs/impact/block_crush) · [本分支的配方构建器](../builders/) · [数据运行的 Gradle 配置](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/gradle/scripts/moddevgradle.gradle)

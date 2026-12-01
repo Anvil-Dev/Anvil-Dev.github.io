@@ -16,7 +16,7 @@
 }
 ```
 
-[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/resources/assets/anvilcraft/blockstates/ruins_block.json)
+[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/resources/assets/anvilcraft/blockstates/ruins_block.json)
 
 | 此文件使用的根字段 | 样例中的值类型 | 含义 |
 | --- | --- | --- |
@@ -32,7 +32,7 @@
 }
 ```
 
-[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/resources/assets/anvilcraft/models/item/pipe.json)
+[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/resources/assets/anvilcraft/models/item/pipe.json)
 
 | 此文件使用的根字段 | 样例中的值类型 | 含义 |
 | --- | --- | --- |
@@ -50,7 +50,7 @@
 }
 ```
 
-[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/generated/resources/assets/anvilcraft/particles/ionocraft_backpack_exhaust.json)
+[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/generated/resources/assets/anvilcraft/particles/ionocraft_backpack_exhaust.json)
 
 | 此文件使用的根字段 | 样例中的值类型 | 含义 |
 | --- | --- | --- |
@@ -91,7 +91,7 @@
 }
 ```
 
-[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/resources/assets/anvilcraft/font/small.json)
+[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/resources/assets/anvilcraft/font/small.json)
 
 | 此文件使用的根字段 | 样例中的值类型 | 含义 |
 | --- | --- | --- |
@@ -158,10 +158,18 @@
     ],
     "subtitle": "subtitles.anvilcraft.giant_anvil_shock"
   },
-  "music.mun.above_the_moon_dust": {
+  "music.mun.above_the_mun_dust": {
     "sounds": [
       {
-        "name": "anvilcraft:music/mun/above_the_moon_dust_loop",
+        "name": "anvilcraft:music/mun/above_the_mun_dust",
+        "stream": true
+      }
+    ]
+  },
+  "music.mun.beyond_the_horizon": {
+    "sounds": [
+      {
+        "name": "anvilcraft:music/mun/beyond_the_horizon",
         "stream": true
       }
     ]
@@ -169,7 +177,7 @@
   "music.mun.far_side_glow": {
     "sounds": [
       {
-        "name": "anvilcraft:music/mun/far_side_glow_loop",
+        "name": "anvilcraft:music/mun/far_side_glow",
         "stream": true
       }
     ]
@@ -245,7 +253,7 @@
 }
 ```
 
-[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/generated/resources/assets/anvilcraft/sounds.json)
+[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/generated/resources/assets/anvilcraft/sounds.json)
 
 | 此文件使用的根字段 | 样例中的值类型 | 含义 |
 | --- | --- | --- |
@@ -255,7 +263,8 @@
 | `giant_anvil_land` | 对象 | 按上方资源 ID 的定义读取 |
 | `giant_anvil_resin_shock` | 对象 | 按上方资源 ID 的定义读取 |
 | `giant_anvil_shock` | 对象 | 按上方资源 ID 的定义读取 |
-| `music.mun.above_the_moon_dust` | 对象 | 按上方资源 ID 的定义读取 |
+| `music.mun.above_the_mun_dust` | 对象 | 按上方资源 ID 的定义读取 |
+| `music.mun.beyond_the_horizon` | 对象 | 按上方资源 ID 的定义读取 |
 | `music.mun.far_side_glow` | 对象 | 按上方资源 ID 的定义读取 |
 | `music.mun.munlight` | 对象 | 按上方资源 ID 的定义读取 |
 | `neoforge_land` | 对象 | 按上方资源 ID 的定义读取 |
@@ -274,12 +283,18 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "anvilcraft:item/pill"
+    "model": "anvilcraft:item/pill",
+    "tints": [
+      {
+        "type": "minecraft:potion",
+        "default": 16777215
+      }
+    ]
   }
 }
 ```
 
-[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/generated/resources/assets/anvilcraft/items/pill.json)
+[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/generated/resources/assets/anvilcraft/items/pill.json)
 
 | 此文件使用的根字段 | 样例中的值类型 | 含义 |
 | --- | --- | --- |
@@ -302,7 +317,7 @@
 }
 ```
 
-[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/resources/assets/anvilcraft/equipment/ionocraft_backpack.json)
+[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/resources/assets/anvilcraft/equipment/ionocraft_backpack.json)
 
 | 此文件使用的根字段 | 样例中的值类型 | 含义 |
 | --- | --- | --- |
@@ -329,7 +344,7 @@
 }
 ```
 
-[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/resources/assets/anvilcraft/atlases/laser.json)
+[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/resources/assets/anvilcraft/atlases/laser.json)
 
 | 此文件使用的根字段 | 样例中的值类型 | 含义 |
 | --- | --- | --- |
@@ -385,7 +400,7 @@
 }
 ```
 
-[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/resources/assets/anvilcraft/post_effect/gravitational_lens.json)
+[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/resources/assets/anvilcraft/post_effect/gravitational_lens.json)
 
 | 此文件使用的根字段 | 样例中的值类型 | 含义 |
 | --- | --- | --- |

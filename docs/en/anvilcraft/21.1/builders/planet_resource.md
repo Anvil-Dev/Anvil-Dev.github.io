@@ -22,7 +22,7 @@ public final class PlanetResourceRecipes {
 }
 ```
 
-Implementation uses an actual recipe chain from upstream `PlanetResourceRecipeLoader.createFluidRecipes`. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/data/recipe/PlanetResourceRecipeLoader.java#L54)
+Implementation uses an actual recipe chain from upstream `PlanetResourceRecipeLoader.createFluidRecipes`. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/data/recipe/PlanetResourceRecipeLoader.java#L54)
 
 | Entrypoint | Calling Convention |
 | --- | --- |

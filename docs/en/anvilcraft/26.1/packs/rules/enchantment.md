@@ -27,7 +27,7 @@ Configure enchantment levels, costs, supported equipment, and `effects` in `data
 }
 ```
 
-[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/generated/resources/data/anvilcraft/enchantment/beheading.json)
+[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/generated/resources/data/anvilcraft/enchantment/beheading.json)
 
 ## Types & Fields
 
@@ -35,34 +35,34 @@ Configure enchantment levels, costs, supported equipment, and `effects` in `data
 
 | Field | JSON Type or Codec | Required & Default | Purpose |
 | --- | --- | --- | --- |
-| `range` | Integer | Optional, default `3` | Action range [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/enchantment/HarvestLeftClickEffect.java#L29) |
+| `range` | Integer | Optional, default `3` | Action range [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/enchantment/HarvestLeftClickEffect.java#L29) |
 
-[HarvestLeftClickEffect.java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/enchantment/HarvestLeftClickEffect.java)
+[HarvestLeftClickEffect.java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/enchantment/HarvestLeftClickEffect.java)
 
 ### `anvilcraft:harvest_right_click`
 
 | Field | JSON Type or Codec | Required & Default | Purpose |
 | --- | --- | --- | --- |
-| `range` | Integer | Optional, default `3` | Action range [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/enchantment/HarvestRightClickEffect.java#L36) |
+| `range` | Integer | Optional, default `3` | Action range [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/enchantment/HarvestRightClickEffect.java#L36) |
 
-[HarvestRightClickEffect.java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/enchantment/HarvestRightClickEffect.java)
+[HarvestRightClickEffect.java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/enchantment/HarvestRightClickEffect.java)
 
 ### `anvilcraft:felling`
 
 | Field | JSON Type or Codec | Required & Default | Purpose |
 | --- | --- | --- | --- |
-| `range` | Integer | Optional, default `3` | Action range [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/enchantment/FellingEffect.java#L27) |
+| `range` | Integer | Optional, default `3` | Action range [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/enchantment/FellingEffect.java#L27) |
 
-[FellingEffect.java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/enchantment/FellingEffect.java)
+[FellingEffect.java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/enchantment/FellingEffect.java)
 
 ### `anvilcraft:in_range_modify`
 
 | Field | JSON Type or Codec | Required & Default | Purpose |
 | --- | --- | --- | --- |
-| `min` | `LevelBasedValue.CODEC` | Optional, default `InRangeModifyEffect.MIN` | Lower bound [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/enchantment/InRangeModifyEffect.java#L18) |
-| `max` | `LevelBasedValue.CODEC` | Optional, default `InRangeModifyEffect.MAX` | Upper bound [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/enchantment/InRangeModifyEffect.java#L21) |
-| `modifier` | `EnchantmentValueEffect.CODEC` | Required | Value modifier applied within range [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/enchantment/InRangeModifyEffect.java#L24) |
+| `min` | `LevelBasedValue.CODEC` | Optional, default `InRangeModifyEffect.MIN` | Lower bound [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/enchantment/InRangeModifyEffect.java#L18) |
+| `max` | `LevelBasedValue.CODEC` | Optional, default `InRangeModifyEffect.MAX` | Upper bound [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/enchantment/InRangeModifyEffect.java#L21) |
+| `modifier` | `EnchantmentValueEffect.CODEC` | Required | Value modifier applied within range [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/enchantment/InRangeModifyEffect.java#L24) |
 
-[InRangeModifyEffect.java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/enchantment/InRangeModifyEffect.java)
+[InRangeModifyEffect.java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/enchantment/InRangeModifyEffect.java)
 
-[ModEnchantmentEffects.java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/init/enchantment/ModEnchantmentEffects.java)
+[ModEnchantmentEffects.java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/init/enchantment/ModEnchantmentEffects.java)

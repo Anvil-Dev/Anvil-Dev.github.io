@@ -1,6 +1,6 @@
 # Registering Payloads and Defining Their Encoding
 
-AnvilCraft uses AnvilLib's network registrar. During mod construction it adds a listener to the mod event bus. On `RegisterPayloadHandlersEvent`, the listener obtains the protocol registrar with `event.registrar("2")` and calls `NetworkRegistrar.register(registrar, "anvilcraft")`. The package containing AnvilCraft's payloads has a `@Network` annotation in `package-info.java`. [Registration call](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/AnvilCraft.java#L184) · [Package annotation](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/network/package-info.java#L1)
+AnvilCraft uses AnvilLib's network registrar. During mod construction it adds a listener to the mod event bus. On `RegisterPayloadHandlersEvent`, the listener obtains the protocol registrar with `event.registrar("2")` and calls `NetworkRegistrar.register(registrar, "anvilcraft")`. The package containing AnvilCraft's payloads has a `@Network` annotation in `package-info.java`. [Registration call](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/AnvilCraft.java#L186) · [Package annotation](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/network/package-info.java#L1)
 
 Suppose the `pressconsole` add-on has a debug panel with a button that displays the player's current block coordinates. Register the add-on's protocol version and namespace in its mod entry point. In `dev/example/pressconsole/network/package-info.java`, write the full package declaration `@dev.anvilcraft.lib.v2.network.register.Network package dev.example.pressconsole.network;`. Place each of the following classes in the package it declares.
 
@@ -57,7 +57,7 @@ public record ShowPosition(boolean overlay) implements IServerboundPacket {
 }
 ```
 
-When the player clicks the button, the client calls `ClientPacketDistributor.sendToServer(new ShowPosition(true))`. The server reads the coordinates from the player who sent the request. AnvilCraft's automatic enchanting table button similarly sends the selected level to the server for processing. [Enchanting table button handler](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/client/gui/screen/AutoEnchantingTableScreen.java#L619)
+When the player clicks the button, the client calls `ClientPacketDistributor.sendToServer(new ShowPosition(true))`. The server reads the coordinates from the player who sent the request. AnvilCraft's automatic enchanting table button similarly sends the selected level to the server for processing. [Enchanting table button handler](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/client/gui/screen/AutoEnchantingTableScreen.java#L619)
 
 | Declaration or call | Purpose | Usage notes |
 | --- | --- | --- |
@@ -66,4 +66,4 @@ When the player clicks the button, the client calls `ClientPacketDistributor.sen
 | `IServerboundPacket`, `IClientboundPacket` | Handle payloads sent to the server and client respectively. | Access client-side rendering code only on the client handling path. |
 | `ISensitiveBiPacket` | Supports sending the same data in both directions. | The server validates the request and the client receives the confirmed value. The filter menu uses this pattern. |
 
-[Enchanting table payload codec](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/network/AutoEnchantingTableLevelPacket.java#L12) · [Screen shake payload codec](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/network/ScreenShakePacket.java#L49)
+[Enchanting table payload codec](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/network/AutoEnchantingTableLevelPacket.java#L12) · [Screen shake payload codec](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/network/ScreenShakePacket.java#L49)

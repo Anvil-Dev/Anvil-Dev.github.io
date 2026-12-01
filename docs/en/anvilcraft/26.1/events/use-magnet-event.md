@@ -2,7 +2,7 @@
 
 To modify the attraction radius of a handheld magnet, register a listener on the **mod event bus**. When the player is not sneaking, `MagnetUtil.magnetizeItems` creates the event with the configured value and posts it via `ModLoader.postEvent` (if sneaking, the method returns `PASS` before posting).
 
-`setAttractRadius(double)` changes the search box radius along the X, Y, and Z axes, shared by items and experience orbs. The poster reads back your modified value directly, so pass a finite non-negative number. If the event is canceled, the method returns `PASS` directly, skipping item movement, orb gathering, held item durability loss, and cooldown. The event carries `Level`, so handle logical sides appropriately if your listener has side effects. [Magnet call site](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/util/MagnetUtil.java)
+`setAttractRadius(double)` changes the search box radius along the X, Y, and Z axes, shared by items and experience orbs. The poster reads back your modified value directly, so pass a finite non-negative number. If the event is canceled, the method returns `PASS` directly, skipping item movement, orb gathering, held item durability loss, and cooldown. The event carries `Level`, so handle logical sides appropriately if your listener has side effects. [Magnet call site](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/util/MagnetUtil.java)
 
 ## Limiting Attraction Distance for Players Holding a Compass in Offhand
 
@@ -30,4 +30,4 @@ public final class CompassMagnetLimit {
 
 | Event Type | Construction Site |
 | --- | --- |
-| `UseMagnetEvent` | [`MagnetUtil:164`](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/util/MagnetUtil.java#L164) |
+| `UseMagnetEvent` | [`MagnetUtil:164`](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/util/MagnetUtil.java#L164) |

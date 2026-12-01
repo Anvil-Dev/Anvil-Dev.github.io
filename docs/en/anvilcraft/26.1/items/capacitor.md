@@ -31,4 +31,4 @@ public final class PressCell extends Item implements ICapacitorChargeable {
 
 Both charging methods write to the target item's stored energy. Callers still need to handle capacitor items and slot changes according to their own interaction flow. When mutating target data, distinguish between capacity checks, simulated inserts, and committed transfers.
 
-[Charging interface & transaction boundaries](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/api/item/ICapacitorChargeable.java)
+[Charging interface & transaction boundaries](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/api/item/ICapacitorChargeable.java)

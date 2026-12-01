@@ -2,7 +2,7 @@
 
 指定锻造模板、材料谓词以及参与变形的一组物品。
 
-至少提供两个参与变形的输入，并配置材料谓词。少于两个输入或材料为 null 时，保存会抛 IllegalArgumentException。 [构建器校验](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/recipe/frost/DeformationRecipe.java#L166)
+至少提供两个参与变形的输入，并配置材料谓词。少于两个输入或材料为 null 时，保存会抛 IllegalArgumentException。 [构建器校验](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/recipe/frost/DeformationRecipe.java#L166)
 
 在附属模组的数据生成提供器中调用 `generate`，传入当前 `RecipeOutput`。运行数据生成后，配方 ID 为 `example:deformation/guide`，文件位于 `data/example/recipe/deformation/guide.json`。
 
@@ -26,7 +26,7 @@ public final class DeformationRecipes {
 }
 ```
 
-实现采用上游 `DeformationRecipeLoader.init` 中的一条实际配方链。 [原始配方调用](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/data/recipe/DeformationRecipeLoader.java#L70)
+实现采用上游 `DeformationRecipeLoader.init` 中的一条实际配方链。 [原始配方调用](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/data/recipe/DeformationRecipeLoader.java#L78)
 
 | 入口 | 调用约定 |
 | --- | --- |

@@ -24,9 +24,11 @@ import dev.dubhe.anvilcraft.api.world.load.RandomChuckTickLoadManager;
 import dev.dubhe.anvilcraft.block.RedstoneWireNetworkManager;
 import dev.dubhe.anvilcraft.init.ModHammerInits;
 import dev.dubhe.anvilcraft.recipe.anvil.cache.RecipeCaches;
+import dev.dubhe.anvilcraft.recipe.anvil.procedural.ProceduralProcessStepManager;
 import dev.dubhe.anvilcraft.rpc.StorageServerStub;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
+import net.neoforged.neoforge.event.OnDatapackSyncEvent;
 import net.neoforged.neoforge.event.server.ServerStartedEvent;
 import net.neoforged.neoforge.event.server.ServerStoppedEvent;
 import net.neoforged.neoforge.event.server.ServerStoppingEvent;
@@ -36,9 +38,17 @@ import net.neoforged.neoforge.event.tick.ServerTickEvent;
 public class ServerLifecycleEventListener {
     @SubscribeEvent
     public static void onServerStarted(ServerStartedEvent event) {
+        ProceduralProcessStepManager.initialize(event.getServer().getRecipeManager().getRecipes());
         ModHammerInits.init();
         HammerManager.register();
         LevelLoadManager.notifyServerStarted();
+    }
+
+    @SubscribeEvent
+    public static void onDatapackSync(OnDatapackSyncEvent event) {
+        if (event.getPlayer() == null) {
+            ProceduralProcessStepManager.initialize(event.getPlayerList().getServer().getRecipeManager().getRecipes());
+        }
     }
 
     @SubscribeEvent
@@ -78,14 +88,14 @@ public class ServerLifecycleEventListener {
 
 :::
 
-[Source file](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/event/ServerLifecycleEventListener.java)
+[Source file](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/event/ServerLifecycleEventListener.java)
 
-- [`LevelLoadManager` · Line 121](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/api/world/load/LevelLoadManager.java#L121)
-- [`LoadChuckData` · Line 81](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/api/world/load/LoadChuckData.java#L81)
-- [`ServerLifecycleEventListener` · Line 39](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/event/ServerLifecycleEventListener.java#L39)
+- [`LevelLoadManager` · Line 121](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/api/world/load/LevelLoadManager.java#L121)
+- [`LoadChuckData` · Line 81](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/api/world/load/LoadChuckData.java#L81)
+- [`ServerLifecycleEventListener` · Line 49](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/event/ServerLifecycleEventListener.java#L49)
 
 ## Interfaces and Parameters
 
 | Type | Declaration |
 | --- | --- |
-| `RandomChuckTickLoadManager` | [Java](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/api/world/load/RandomChuckTickLoadManager.java) |
+| `RandomChuckTickLoadManager` | [Java](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/api/world/load/RandomChuckTickLoadManager.java) |

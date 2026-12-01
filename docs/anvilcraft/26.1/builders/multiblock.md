@@ -2,7 +2,7 @@
 
 用分层字符网格描述输入结构，每个非空符号通过映射表匹配方块。
 
-至少给出一份有效图样并指定结果。结果为 null 或图样为空会在保存阶段抛 IllegalArgumentException。 [构建器校验](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/multiblock/MultiblockBuilder.java#L77)
+至少给出一份有效图样并指定结果。结果为 null 或图样为空会在保存阶段抛 IllegalArgumentException。 [构建器校验](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/multiblock/MultiblockBuilder.java#L77)
 
 在附属模组的数据生成提供器中调用 `generate`，传入当前 `RecipeOutput`。运行数据生成后，配方 ID 为 `example:multiblock/guide`，文件位于 `data/example/recipe/multiblock/guide.json`。
 
@@ -15,6 +15,7 @@ import net.minecraft.data.recipes.RecipeOutput;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.level.block.Blocks;
+import net.neoforged.neoforge.common.Tags;
 
 public final class MultiblockRecipes {
     public static void generate(RecipeOutput destination) {
@@ -22,13 +23,13 @@ public final class MultiblockRecipes {
             .layer("AAA", "AAA", "AAA")
             .layer("AAA", "AAA", "AAA")
             .layer("AAA", "AAA", "AAA")
-            .symbol('A', Blocks.COAL_BLOCK)
+            .symbol('A', Tags.Blocks.STORAGE_BLOCKS_COAL)
             .save(destination, ResourceKey.create(Registries.RECIPE, Identifier.fromNamespaceAndPath("example", "multiblock/guide")));
     }
 }
 ```
 
-实现采用上游 `MultiBlockRecipeLoader.init` 中的一条实际配方链。 [原始配方调用](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/data/recipe/MultiBlockRecipeLoader.java#L103)
+实现采用上游 `MultiBlockRecipeLoader.init` 中的一条实际配方链。 [原始配方调用](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/data/recipe/MultiBlockRecipeLoader.java#L104)
 
 | 入口 | 调用约定 |
 | --- | --- |

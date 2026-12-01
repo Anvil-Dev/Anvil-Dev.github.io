@@ -28,7 +28,7 @@ public final class LaserHitRecipes {
 }
 ```
 
-The example follows a recipe from `LaserHitRecipeLoader.heating`. The caller supplies `BlockStatePredicate input`, `int[] strengths`, `int tier`, and `List<Block> heated` from the data generation context. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/data/recipe/LaserHitRecipeLoader.java#L48)
+The example follows a recipe from `LaserHitRecipeLoader.heating`. The caller supplies `BlockStatePredicate input`, `int[] strengths`, `int tier`, and `List<Block> heated` from the data generation context. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/data/recipe/LaserHitRecipeLoader.java#L60)
 
 | Entrypoint | Calling Convention |
 | --- | --- |

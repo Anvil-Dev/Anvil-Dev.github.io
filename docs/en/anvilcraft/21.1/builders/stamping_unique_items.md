@@ -2,7 +2,7 @@
 
 Provides candidate outputs for unique-item stamping behavior. Outputs use the weighted item stack format.
 
-Requires 1 to 9 distinct-item ingredient entries and a non-empty result list. Out-of-range entry counts or empty results are rejected. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/StampingUniqueItemsRecipe.java#L208)
+Requires 1 to 9 distinct-item ingredient entries and a non-empty result list. Out-of-range entry counts or empty results are rejected. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/StampingUniqueItemsRecipe.java#L208)
 
 Call `generate` from your add-on’s data provider with the current `RecipeOutput`. Data generation writes recipe `example:stamping_unique_items/guide` to `data/example/recipe/stamping_unique_items/guide.json`.
 
@@ -25,7 +25,7 @@ public final class StampingUniqueItemsRecipes {
 }
 ```
 
-Implementation uses an actual recipe chain from upstream `StampingRecipeLoader.init`. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/data/recipe/StampingRecipeLoader.java#L72)
+Implementation uses an actual recipe chain from upstream `StampingRecipeLoader.init`. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/data/recipe/StampingRecipeLoader.java#L73)
 
 | Entrypoint | Calling Convention |
 | --- | --- |

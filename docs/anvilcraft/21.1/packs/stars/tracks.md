@@ -77,60 +77,60 @@
 }
 ```
 
-[包含全部条目的文件](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/resources/data/anvilcraft/stellar_tracks.json)
+[包含全部条目的文件](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/resources/data/anvilcraft/stellar_tracks.json)
 
 ## StellarTrack
 
 | 字段 | JSON 类型或解码器 | 必填与默认值 | 用途 |
 | --- | --- | --- | --- |
-| `trackId` | 字符串 | 必填 | 轨道 ID [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTrack.java#L16) |
-| `surfaceClassFamily` | 字符串 | 可省略，默认 `""` | 表面类型族 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTrack.java#L17) |
-| `phaseNodes` | `PhaseNode.CODEC`数组 | 必填 | 依次经过的阶段节点 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTrack.java#L18) |
-| `terminalProfile` | 字符串 | 可省略，默认 `""` | 终末事件的 ID [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTrack.java#L19) |
-| `definition` | `StellarTrackDefinition.CODEC` | 必填 | 轨道入口和终末天体 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTrack.java#L20) |
+| `trackId` | 字符串 | 必填 | 轨道 ID [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTrack.java#L16) |
+| `surfaceClassFamily` | 字符串 | 可省略，默认 `""` | 表面类型族 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTrack.java#L17) |
+| `phaseNodes` | `PhaseNode.CODEC`数组 | 必填 | 依次经过的阶段节点 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTrack.java#L18) |
+| `terminalProfile` | 字符串 | 可省略，默认 `""` | 终末事件的 ID [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTrack.java#L19) |
+| `definition` | `StellarTrackDefinition.CODEC` | 必填 | 轨道入口和终末天体 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTrack.java#L20) |
 
 ## StellarTrackDefinition
 
 | 字段 | JSON 类型或解码器 | 必填与默认值 | 用途 |
 | --- | --- | --- | --- |
-| `version` | 整数 `3 至 3` | 必填 | 此轨道定义的结构版本 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTrackDefinition.java#L14) |
-| `massAnvils` | 整数 `41 至 64` | 必填 | 以铁砧数表示的质量 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTrackDefinition.java#L15) |
-| `startingNodes` | 字符串到字符串的对象 | 必填 | 表面类型到入口节点 ID 的映射 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTrackDefinition.java#L16) |
-| `terminal` | `StellarTerminal.CODEC` | 必填 | 演化结束后留下的天体 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTrackDefinition.java#L18) |
-| `metallicity` | `StellarMetallicity.CODEC` | 可省略，默认 `StellarMetallicity.DEFAULT` | 金属丰度范围与标度 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTrackDefinition.java#L19) |
+| `version` | 整数 `3 至 3` | 必填 | 此轨道定义的结构版本 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTrackDefinition.java#L14) |
+| `massAnvils` | 整数 `41 至 64` | 必填 | 以铁砧数表示的质量 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTrackDefinition.java#L15) |
+| `startingNodes` | 字符串到字符串的对象 | 必填 | 表面类型到入口节点 ID 的映射 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTrackDefinition.java#L16) |
+| `terminal` | `StellarTerminal.CODEC` | 必填 | 演化结束后留下的天体 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTrackDefinition.java#L18) |
+| `metallicity` | `StellarMetallicity.CODEC` | 可省略，默认 `StellarMetallicity.DEFAULT` | 金属丰度范围与标度 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTrackDefinition.java#L19) |
 
 ## StellarTerminal
 
 | 字段 | JSON 类型或解码器 | 必填与默认值 | 用途 |
 | --- | --- | --- | --- |
-| `kind` | `Kind.CODEC` | 必填 | 终末类型 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTerminal.java#L10) |
-| `massAnvils` | 整数 `0 至 64` | 必填 | 以铁砧数表示的质量 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTerminal.java#L11) |
-| `solarMass` | 数值 `0 至 181` | 必填 | 以太阳质量计的质量 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTerminal.java#L12) |
-| `size` | 整数 `1 至 64` | 必填 | 尺寸 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTerminal.java#L13) |
+| `kind` | `Kind.CODEC` | 必填 | 终末类型 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTerminal.java#L10) |
+| `massAnvils` | 整数 `0 至 64` | 必填 | 以铁砧数表示的质量 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTerminal.java#L11) |
+| `solarMass` | 数值 `0 至 181` | 必填 | 以太阳质量计的质量 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTerminal.java#L12) |
+| `size` | 整数 `1 至 64` | 必填 | 尺寸 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTerminal.java#L13) |
 
 ## PhaseNode
 
 | 字段 | JSON 类型或解码器 | 必填与默认值 | 用途 |
 | --- | --- | --- | --- |
-| `phaseId` | `StellarEvolutionPhase.CODEC` | 必填 | 演化阶段标识 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/PhaseNode.java#L24) |
-| `durationWeight` | 数值 | 必填 | 该阶段的相对时长 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/PhaseNode.java#L25) |
-| `radius` | 数值 | 必填 | 半径参数 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/PhaseNode.java#L26) |
-| `temperature` | 数值 | 必填 | 温度参数 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/PhaseNode.java#L27) |
-| `luminosity` | 数值 | 必填 | 光度 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/PhaseNode.java#L28) |
-| `envelopeFraction` | 数值 | 必填 | 包层所占比例 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/PhaseNode.java#L29) |
-| `pulsationAmplitude` | 数值 | 必填 | 脉动幅度 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/PhaseNode.java#L30) |
-| `pulsationFrequency` | 数值 | 必填 | 脉动频率 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/PhaseNode.java#L31) |
-| `surfaceStyle` | 字符串 | 可省略，默认 `"default"` | 表面样式 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/PhaseNode.java#L32) |
-| `eventProfileId` | 字符串 | 可省略，默认 `""` | 引用的事件曲线 ID [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/PhaseNode.java#L33) |
-| `nodeId` | 字符串 | 必填 | 同一轨道内的节点 ID [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/PhaseNode.java#L34) |
-| `dynamics` | `StellarNodeDynamics.CODEC` | 必填 | 动态控制点与脉冲行为 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/PhaseNode.java#L35) |
+| `phaseId` | `StellarEvolutionPhase.CODEC` | 必填 | 演化阶段标识 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/PhaseNode.java#L24) |
+| `durationWeight` | 数值 | 必填 | 该阶段的相对时长 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/PhaseNode.java#L25) |
+| `radius` | 数值 | 必填 | 半径参数 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/PhaseNode.java#L26) |
+| `temperature` | 数值 | 必填 | 温度参数 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/PhaseNode.java#L27) |
+| `luminosity` | 数值 | 必填 | 光度 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/PhaseNode.java#L28) |
+| `envelopeFraction` | 数值 | 必填 | 包层所占比例 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/PhaseNode.java#L29) |
+| `pulsationAmplitude` | 数值 | 必填 | 脉动幅度 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/PhaseNode.java#L30) |
+| `pulsationFrequency` | 数值 | 必填 | 脉动频率 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/PhaseNode.java#L31) |
+| `surfaceStyle` | 字符串 | 可省略，默认 `"default"` | 表面样式 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/PhaseNode.java#L32) |
+| `eventProfileId` | 字符串 | 可省略，默认 `""` | 引用的事件曲线 ID [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/PhaseNode.java#L33) |
+| `nodeId` | 字符串 | 必填 | 同一轨道内的节点 ID [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/PhaseNode.java#L34) |
+| `dynamics` | `StellarNodeDynamics.CODEC` | 必填 | 动态控制点与脉冲行为 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/PhaseNode.java#L35) |
 
 ## StellarMetallicity
 
 | 字段 | JSON 类型或解码器 | 必填与默认值 | 用途 |
 | --- | --- | --- | --- |
-| `minimum` | 数值 `0.001 至 10` | 可省略，默认 `0.1` | 允许的最小值 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarMetallicity.java#L12) |
-| `maximum` | 数值 `0.001 至 10` | 可省略，默认 `2.5` | 允许的最大值 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarMetallicity.java#L13) |
-| `solarZ` | 数值 `0.001 至 0.1` | 可省略，默认 `0.014` | 太阳金属丰度参考值 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarMetallicity.java#L14) |
+| `minimum` | 数值 `0.001 至 10` | 可省略，默认 `0.1` | 允许的最小值 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarMetallicity.java#L12) |
+| `maximum` | 数值 `0.001 至 10` | 可省略，默认 `2.5` | 允许的最大值 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarMetallicity.java#L13) |
+| `solarZ` | 数值 `0.001 至 0.1` | 可省略，默认 `0.014` | 太阳金属丰度参考值 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarMetallicity.java#L14) |
 
-[StellarTrackLibrary.java](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTrackLibrary.java)
+[StellarTrackLibrary.java](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTrackLibrary.java)

@@ -2,7 +2,7 @@
 
 在输入和产物之外，可以用 catalysts 限定催化材料。
 
-原料列表和大锅流体条件至少设置一种。两者均缺时会抛 IllegalArgumentException。 [构建器校验](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/wrap/TimeWarpRecipe.java#L435)
+原料列表和大锅流体条件至少设置一种。两者均缺时会抛 IllegalArgumentException。 [构建器校验](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/wrap/TimeWarpRecipe.java#L435)
 
 在附属模组的数据生成提供器中调用 `generate`，传入当前 `RecipeOutput`。运行数据生成后，配方 ID 为 `example:time_warp/guide`，文件位于 `data/example/recipe/time_warp/guide.json`。
 
@@ -27,7 +27,7 @@ public final class TimeWarpRecipes {
 }
 ```
 
-实现采用上游 `TimeWarpRecipeLoader.init` 中的一条实际配方链。 [原始配方调用](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/data/recipe/TimeWarpRecipeLoader.java#L84)
+实现采用上游 `TimeWarpRecipeLoader.init` 中的一条实际配方链。 [原始配方调用](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/data/recipe/TimeWarpRecipeLoader.java#L85)
 
 | 入口 | 调用约定 |
 | --- | --- |

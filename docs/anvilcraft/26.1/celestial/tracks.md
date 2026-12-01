@@ -1,8 +1,8 @@
 # 加载轨道和选择起始节点
 
-附属机器要预览一颗恒星能否参加演化，先用质量档位、当前表面分类和特殊红矮星标记选择轨道。质量单位是天体菜单使用的铁砧坐标，整数 49 对应内置太阳轨道 `mass_49`。一次选择不会启动、预支或保存演化进度。[轨道选择实现](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTrackLibrary.java#L65)
+附属机器要预览一颗恒星能否参加演化，先用质量档位、当前表面分类和特殊红矮星标记选择轨道。质量单位是天体菜单使用的铁砧坐标，整数 49 对应内置太阳轨道 `mass_49`。一次选择不会启动、预支或保存演化进度。[轨道选择实现](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTrackLibrary.java#L65)
 
-服务端重载时，监听器在资源准备屏障之后读取 `anvilcraft:stellar_tracks.json`、`anvilcraft:stellar_event_profiles.json` 和 `anvilcraft:stellar_track_coverage.json`。每个缺失资源回退到内置文件。三张表一起解码；事件引用、初始表面分类入口、终局节点、24 个质量档及覆盖关系全部校验成功才替换当前库。修改任意一张表导致校验失败时，日志会记录原因，已有库继续可用。已经启动的机器从自己的轨道和事件快照推进。[重载入口](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/event/ReloadEventListener.java#L15) · [库的发布边界](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTrackLibrary.java#L225) · [数据包字段](../packs/stars/)
+服务端重载时，监听器在资源准备屏障之后读取 `anvilcraft:stellar_tracks.json`、`anvilcraft:stellar_event_profiles.json` 和 `anvilcraft:stellar_track_coverage.json`。每个缺失资源回退到内置文件。三张表一起解码；事件引用、初始表面分类入口、终局节点、24 个质量档及覆盖关系全部校验成功才替换当前库。修改任意一张表导致校验失败时，日志会记录原因，已有库继续可用。已经启动的机器从自己的轨道和事件快照推进。[重载入口](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/event/ReloadEventListener.java#L16) · [库的发布边界](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/entity/celestial/StellarTrackLibrary.java#L225) · [数据包字段](../packs/stars/)
 
 下面的预览器可在校验附属机器输入或生成调试报表时调用。无有效轨道返回空结果。报告中的索引可以直接用于读取这条轨道的 `phaseNodes()`。
 

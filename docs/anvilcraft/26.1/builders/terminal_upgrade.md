@@ -11,6 +11,7 @@ package dev.example.recipebuild;
 
 import dev.dubhe.anvilcraft.data.AnvilCraftDatagen;
 import dev.dubhe.anvilcraft.init.block.ModBlocks;
+import dev.dubhe.anvilcraft.init.item.ModItemTags;
 import dev.dubhe.anvilcraft.init.item.ModItems;
 import dev.dubhe.anvilcraft.recipe.TerminalUpgradeRecipe;
 import net.minecraft.core.HolderGetter;
@@ -26,13 +27,13 @@ public final class TerminalUpgradeRecipes {
     public static void generate(RecipeOutput destination, HolderGetter<Item> lookup) {
         ShapedRecipeBuilder.shaped(lookup, RecipeCategory.MISC, ModItems.HYPERDIMENSION_TERMINAL)
             .pattern(" B ").pattern("ACA").pattern(" D ")
-            .define('A', ModItems.TRANSCENDIUM_INGOT)
+            .define('A', ModItemTags.TRANSCENDIUM_INGOTS)
             .define('B', ModBlocks.SINGULARITY_CRYSTAL)
             .define('C', ModItems.SHULKER_TERMINAL)
             .define('D', ModBlocks.HYPERCUBE)
             .group("example:terminal_upgrade")
             .unlockedBy(AnvilCraftDatagen.hasItem(ModItems.TRANSCENDIUM_INGOT),
-                AnvilCraftDatagen.has(lookup, ModItems.TRANSCENDIUM_INGOT))
+                AnvilCraftDatagen.has(lookup, ModItemTags.TRANSCENDIUM_INGOTS))
             .unlockedBy(AnvilCraftDatagen.hasItem(ModBlocks.SINGULARITY_CRYSTAL.asItem()),
                 AnvilCraftDatagen.has(lookup, ModBlocks.SINGULARITY_CRYSTAL))
             .unlockedBy(AnvilCraftDatagen.hasItem(ModItems.SHULKER_TERMINAL),
@@ -44,7 +45,7 @@ public final class TerminalUpgradeRecipes {
 }
 ```
 
-实现采用上游 `RegistrumItemRecipeLoader.hyperdimensionTerminal` 中的一条实际配方链。其中 `HolderGetter<Item> lookup` 由调用者按生成环境传入。 [原始配方调用](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/data/recipe/RegistrumItemRecipeLoader.java#L831)
+实现采用上游 `RegistrumItemRecipeLoader.hyperdimensionTerminal` 中的一条实际配方链。其中 `HolderGetter<Item> lookup` 由调用者按生成环境传入。 [原始配方调用](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/data/recipe/RegistrumItemRecipeLoader.java#L837)
 
 | 入口 | 调用约定 |
 | --- | --- |

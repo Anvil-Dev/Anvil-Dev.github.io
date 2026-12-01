@@ -2,7 +2,7 @@
 
 Specifies charging/discharging power and duration for a single input item. Negative power charges; positive power discharges. Power is in kW and time is in ticks.
 
-Both ingredient and result must be set. Negative power charges and positive power discharges; zero power throws. time is in ticks and must be > 0. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/recipe/ChargerChargingRecipe.java#L178)
+Both ingredient and result must be set. Negative power charges and positive power discharges; zero power throws. time is in ticks and must be > 0. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/recipe/ChargerChargingRecipe.java#L178)
 
 Call `generate` from your add-on’s data provider with the current `RecipeOutput`. Data generation writes recipe `example:charger_charging/guide` to `data/example/recipe/charger_charging/guide.json`.
 
@@ -13,12 +13,12 @@ import dev.dubhe.anvilcraft.init.item.ModItems;
 import dev.dubhe.anvilcraft.recipe.ChargerChargingRecipe;
 import net.minecraft.data.recipes.RecipeOutput;
 import net.minecraft.resources.ResourceLocation;
-import net.minecraft.world.item.Items;
+import net.neoforged.neoforge.common.Tags;
 
 public final class ChargerChargingRecipes {
     public static void generate(RecipeOutput destination) {
         ChargerChargingRecipe.builder()
-            .requires(Items.IRON_INGOT)
+            .requires(Tags.Items.INGOTS_IRON)
             .result(ModItems.MAGNET_INGOT)
             .power(-4)
             .time(20 * 2)
@@ -27,7 +27,7 @@ public final class ChargerChargingRecipes {
 }
 ```
 
-Implementation uses an actual recipe chain from upstream `ChargerChargingRecipeLoader.init`. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/data/recipe/ChargerChargingRecipeLoader.java#L13)
+Implementation uses an actual recipe chain from upstream `ChargerChargingRecipeLoader.init`. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/data/recipe/ChargerChargingRecipeLoader.java#L13)
 
 | Entrypoint | Calling Convention |
 | --- | --- |

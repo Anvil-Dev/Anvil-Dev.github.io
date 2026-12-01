@@ -53,10 +53,10 @@ neoForge {
 }
 
 dependencies {
-    implementation 'dev.dubhe:anvilcraft-neoforge-1.21.1:1.6.0+snapshot.2991'
-    implementation 'dev.anvilcraft.lib:anvillib-neoforge-1.21.1:2.0.0'
-    interfaceInjectionData 'dev.anvilcraft.lib:anvillib-recipe-neoforge-1.21.1:2.0.0'
-    interfaceInjectionData 'dev.anvilcraft.lib:anvillib-moveable-entity-block-neoforge-1.21.1:2.0.0'
+    implementation 'dev.dubhe:anvilcraft-neoforge-1.21.1:1.6.0'
+    implementation 'dev.anvilcraft.lib:anvillib-neoforge-1.21.1:2.0.1+snapshot.703'
+    interfaceInjectionData 'dev.anvilcraft.lib:anvillib-recipe-neoforge-1.21.1:2.0.1+snapshot.703'
+    interfaceInjectionData 'dev.anvilcraft.lib:anvillib-moveable-entity-block-neoforge-1.21.1:2.0.1+snapshot.703'
 
 }
 ```
@@ -73,4 +73,4 @@ NeoForge Maven 只同步了 Maven Central 的一部分内容。Gradle 一旦从�
 
 若 Gradle 报缺少注入变体，先运行 `./gradlew dependencies --configuration interfaceInjectionData`，再检查坐标中的 Minecraft 后缀和仓库过滤。只加聚合库到 `implementation` 不会把单独发布的注入描述加入这项配置。
 
-[仓库过滤](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/gradle/scripts/repositories.gradle) · [上游依赖](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/dependencies.gradle)
+[仓库过滤](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/gradle/scripts/repositories.gradle) · [上游依赖](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/dependencies.gradle)

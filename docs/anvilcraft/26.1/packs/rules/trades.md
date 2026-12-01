@@ -18,7 +18,7 @@
 }
 ```
 
-[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/generated/resources/data/anvilcraft/villager_trade/jeweler/emerald_for_tinted_glass.json)
+[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/generated/resources/data/anvilcraft/villager_trade/jeweler/emerald_for_tinted_glass.json)
 
 | 字段 | 类型 | 用法与缺省值 |
 | --- | --- | --- |
@@ -45,8 +45,8 @@
 }
 ```
 
-[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/generated/resources/data/anvilcraft/trade_set/jeweler/level_5.json)
+[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/generated/resources/data/anvilcraft/trade_set/jeweler/level_5.json)
 
 `trades` 必填，引用参与选择的交易集合。`amount` 必填，用数值提供器控制抽取数量。`random_sequence` 是可选的随机序列 ID。
 
-[ModVillagerTrades.java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/init/entity/ModVillagerTrades.java) · [ModTradeSets.java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/init/entity/ModTradeSets.java)
+[ModVillagerTrades.java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/init/entity/ModVillagerTrades.java) · [ModTradeSets.java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/init/entity/ModTradeSets.java)

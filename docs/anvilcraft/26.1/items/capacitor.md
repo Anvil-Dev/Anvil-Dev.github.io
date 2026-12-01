@@ -31,4 +31,4 @@ public final class PressCell extends Item implements ICapacitorChargeable {
 
 这两个充电方法写入的是目标物品的储能。调用方仍需按自己的交互流程处理电容器物品与槽位变化。修改目标数据时，要区分容量检查、模拟插入和已经提交的转移。
 
-[充电接口与事务边界](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/api/item/ICapacitorChargeable.java)
+[充电接口与事务边界](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/api/item/ICapacitorChargeable.java)

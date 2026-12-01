@@ -2,7 +2,7 @@
 
 Matches by colliding anvil, hit block, and speed. Outputs can include both block conversions and multiple item drops.
 
-Both anvil and hitBlock must be set. Omitting either throws IllegalArgumentException on save. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/collision/AnvilCollisionCraftRecipe.java#L424)
+Both anvil and hitBlock must be set. Omitting either throws IllegalArgumentException on save. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/collision/AnvilCollisionCraftRecipe.java#L424)
 
 Call `generate` from your add-on’s data provider with the current `RecipeOutput`. Data generation writes recipe `example:anvil_collision/guide` to `data/example/recipe/anvil_collision/guide.json`.
 
@@ -20,15 +20,15 @@ import net.minecraft.resources.ResourceKey;
 public final class AnvilCollisionRecipes {
     public static void generate(RecipeOutput destination) {
         AnvilCollisionCraftRecipe.builder()
-            .anvil(ModBlocks.EMBER_ANVIL.get())
-            .hitBlock(ModBlocks.FROST_METAL_BLOCK.get())
+            .anvil(ModBlocks.FROST_ANVIL.get())
+            .hitBlock(ModBlocks.EMBER_METAL_BLOCK.get())
             .outputItem(ModItems.MULTIPHASE_MATTER.get(), 4)
             .save(destination, ResourceKey.create(Registries.RECIPE, Identifier.fromNamespaceAndPath("example", "anvil_collision/guide")));
     }
 }
 ```
 
-Implementation uses an actual recipe chain from upstream `AnvilCollisionCraftRecipeLoader.init`. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/data/recipe/AnvilCollisionCraftRecipeLoader.java#L26)
+Implementation uses an actual recipe chain from upstream `AnvilCollisionCraftRecipeLoader.init`. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/data/recipe/AnvilCollisionCraftRecipeLoader.java#L32)
 
 | Entrypoint | Calling Convention |
 | --- | --- |

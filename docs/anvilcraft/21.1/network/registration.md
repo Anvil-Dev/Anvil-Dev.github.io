@@ -56,4 +56,4 @@ public record SearchStatusQuery(BlockPos pos) implements CustomPacketPayload {
 | `playToServer(type, codec, handler)` | 将该类型限定为客户端到服务端的查询。`event.registrar("1")` 的版本用于这个附属协议。 |
 | `context.enqueueWork` | 把访问当前世界与方块实体的工作交给逻辑线程。例中以玩家当前维度查找，距离平方上限 64 即八格。 |
 
-[AnvilCraft 注册时机](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/AnvilCraft.java) · [内置只读查询的接收端示例](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/network/RedstoneWirePowerRequestPacket.java)
+[AnvilCraft 注册时机](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/AnvilCraft.java) · [内置只读查询的接收端示例](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/network/RedstoneWirePowerRequestPacket.java)

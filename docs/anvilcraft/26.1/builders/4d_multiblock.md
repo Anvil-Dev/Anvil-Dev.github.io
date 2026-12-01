@@ -2,7 +2,7 @@
 
 在同一份配方中引用多份结构定义，匹配完成后给出一个物品栈。
 
-每次 next() 收起一份三维图样。结果为空、已收起的图样为空或最后一份图样为空都无法通过 validate。 [构建器校验](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/multiblock/Multiblock4DBuilder.java#L158)
+每次 next() 收起一份三维图样。结果为空、已收起的图样为空或最后一份图样为空都无法通过 validate。 [构建器校验](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/multiblock/Multiblock4DBuilder.java#L158)
 
 在附属模组的数据生成提供器中调用 `generate`，传入当前 `RecipeOutput`。运行数据生成后，配方 ID 为 `example:4d_multiblock/guide`，文件位于 `data/example/recipe/4d_multiblock/guide.json`。
 
@@ -37,7 +37,7 @@ public final class Example4dMultiblockRecipes {
 }
 ```
 
-实现采用上游 `MultiBlockRecipeLoader.init` 中的一条实际配方链。 [原始配方调用](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/data/recipe/MultiBlockRecipeLoader.java#L283)
+实现采用上游 `MultiBlockRecipeLoader.init` 中的一条实际配方链。 [原始配方调用](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/data/recipe/MultiBlockRecipeLoader.java#L284)
 
 | 入口 | 调用约定 |
 | --- | --- |

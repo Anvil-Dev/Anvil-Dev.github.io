@@ -8,18 +8,18 @@
 
 | 字段 | JSON 类型或解码器 | 必填与默认值 | 用途 |
 | --- | --- | --- | --- |
-| `predicate` | `DataComponentPredicate.CODEC` | 可省略 | 具体的匹配条件 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/loot/conditions/MatchDataComponent.java#L17) |
+| `predicate` | `DataComponentPredicate.CODEC` | 可省略 | 具体的匹配条件 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/loot/conditions/MatchDataComponent.java#L17) |
 
-[MatchDataComponent.java](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/loot/conditions/MatchDataComponent.java)
+[MatchDataComponent.java](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/loot/conditions/MatchDataComponent.java)
 
 ### `anvilcraft:random_chance_with_fortune`
 
 | 字段 | JSON 类型或解码器 | 必填与默认值 | 用途 |
 | --- | --- | --- | --- |
-| `unenchanted_chance` | 数值 `0.0F 至 1.0F` | 必填 | 缺少目标附魔时的概率 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/loot/conditions/RandomChanceWithFortuneCondition.java#L25) |
-| `enchanted_chance` | `LevelBasedValue.CODEC` | 必填 | 具有附魔时按附魔等级计算的概率 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/loot/conditions/RandomChanceWithFortuneCondition.java#L26) |
-| `enchantment` | `Enchantment.CODEC` | 必填 | 目标附魔 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/loot/conditions/RandomChanceWithFortuneCondition.java#L27) |
+| `unenchanted_chance` | 数值 `0.0F 至 1.0F` | 必填 | 缺少目标附魔时的概率 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/loot/conditions/RandomChanceWithFortuneCondition.java#L25) |
+| `enchanted_chance` | `LevelBasedValue.CODEC` | 必填 | 具有附魔时按附魔等级计算的概率 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/loot/conditions/RandomChanceWithFortuneCondition.java#L26) |
+| `enchantment` | `Enchantment.CODEC` | 必填 | 目标附魔 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/loot/conditions/RandomChanceWithFortuneCondition.java#L27) |
 
-[RandomChanceWithFortuneCondition.java](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/loot/conditions/RandomChanceWithFortuneCondition.java)
+[RandomChanceWithFortuneCondition.java](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/loot/conditions/RandomChanceWithFortuneCondition.java)
 
-[ModLootItemConditions.java](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/init/loot/ModLootItemConditions.java)
+[ModLootItemConditions.java](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/init/loot/ModLootItemConditions.java)

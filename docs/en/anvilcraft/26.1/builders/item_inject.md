@@ -2,7 +2,7 @@
 
 Restricts both the dropped item and the target block to inject into. An item condition alone cannot distinguish which base block accepts injection.
 
-At least one item ingredient is required. The result may be a block or an item list; omitting both fails on save. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/wrap/ItemInjectRecipe.java#L156)
+At least one item ingredient is required. The result may be a block or an item list; omitting both fails on save. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/wrap/ItemInjectRecipe.java#L164)
 
 Call `generate` from your add-on’s data provider with the current `RecipeOutput`. Data generation writes recipe `example:item_inject/guide` to `data/example/recipe/item_inject/guide.json`.
 
@@ -10,24 +10,25 @@ Call `generate` from your add-on’s data provider with the current `RecipeOutpu
 package dev.example.recipebuild;
 
 import dev.dubhe.anvilcraft.init.block.ModBlocks;
-import dev.dubhe.anvilcraft.init.item.ModItems;
 import dev.dubhe.anvilcraft.recipe.anvil.wrap.ItemInjectRecipe;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.data.recipes.RecipeOutput;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
+import net.minecraft.world.item.Items;
+import net.minecraft.world.level.block.Blocks;
 
 public final class ItemInjectRecipes {
     public static void generate(RecipeOutput destination) {
         ItemInjectRecipe.builder()
-                .inputBlock(ModBlocks.WIP_BLOCK).requires(ModItems.SAPPHIRE)
+                .inputBlock(Blocks.WET_SPONGE).requires(Items.HEART_OF_THE_SEA)
                 .resultBlock(ModBlocks.WIP_BLOCK)
             .save(destination, ResourceKey.create(Registries.RECIPE, Identifier.fromNamespaceAndPath("example", "item_inject/guide")));
     }
 }
 ```
 
-Implementation uses an actual recipe chain from upstream `ProceduralProcessRecipeLoader.init`. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/data/recipe/ProceduralProcessRecipeLoader.java#L268)
+Implementation uses an actual recipe chain from upstream `ProceduralProcessRecipeLoader.init`. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/data/recipe/ProceduralProcessRecipeLoader.java#L272)
 
 | Entrypoint | Calling Convention |
 | --- | --- |

@@ -13,7 +13,7 @@ Create `data/example/recipe/canning_food/example.json` in your data pack. The ga
 }
 ```
 
-[Built-in recipe source](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/generated/resources/data/anvilcraft/recipe/canned_food.json)
+[Built-in recipe source](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/generated/resources/data/anvilcraft/recipe/canned_food.json)
 
 ## Fields & Values
 
@@ -21,4 +21,4 @@ Set the required `type` field on the root object to `anvilcraft:canning_food`.
 
 `category` is the recipe book category string; the example uses `misc`. Input matching and result assembly are implemented in Java's `matches` and `assemble`. Changing `category` only affects recipe book grouping.
 
-[Recipe implementation & matching rules](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/recipe/CanningFoodRecipe.java)
+[Recipe implementation & matching rules](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/recipe/CanningFoodRecipe.java)

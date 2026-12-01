@@ -2,14 +2,14 @@
 
 将四件基础物品合成一件成品。结果修饰器可从输入复制或调整组件。
 
-基类检查模板、材料和已添加的各个输入是否带有可匹配的物品；缺少对应物品的条件会触发 IllegalArgumentException。 [构建器校验](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/recipe/multiple/BaseMultipleToOneSmithingRecipe.java#L341)
+基类检查模板、材料和已添加的各个输入是否带有可匹配的物品；缺少对应物品的条件会触发 IllegalArgumentException。 [构建器校验](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/recipe/multiple/BaseMultipleToOneSmithingRecipe.java#L341)
 
 在附属模组的数据生成提供器中调用 `generate`，传入当前 `RecipeOutput`。运行数据生成后，配方 ID 为 `example:four_to_one_smithing/guide`，文件位于 `data/example/recipe/four_to_one_smithing/guide.json`。
 
 ```java
 package dev.example.recipebuild;
 
-import dev.dubhe.anvilcraft.init.block.ModBlocks;
+import dev.dubhe.anvilcraft.init.item.ModItemTags;
 import dev.dubhe.anvilcraft.init.item.ModItems;
 import dev.dubhe.anvilcraft.recipe.multiple.FourToOneSmithingRecipe;
 import net.minecraft.data.recipes.RecipeOutput;
@@ -18,7 +18,7 @@ import net.minecraft.resources.ResourceLocation;
 public final class FourToOneSmithingRecipes {
     public static void generate(RecipeOutput destination) {
         FourToOneSmithingRecipe.builder()
-            .material(ModBlocks.FROST_METAL_BLOCK)
+            .material(ModItemTags.STORAGE_BLOCKS_FROST_METAL)
             .input(ModItems.SAPPHIRE_AMULET)
             .input(ModItems.RUBY_AMULET)
             .input(ModItems.TOPAZ_AMULET)
@@ -29,7 +29,7 @@ public final class FourToOneSmithingRecipes {
 }
 ```
 
-实现采用上游 `MultipleToOneSmithingRecipeLoader.four` 中的一条实际配方链。 [原始配方调用](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/data/recipe/MultipleToOneSmithingRecipeLoader.java#L133)
+实现采用上游 `MultipleToOneSmithingRecipeLoader.four` 中的一条实际配方链。 [原始配方调用](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/data/recipe/MultipleToOneSmithingRecipeLoader.java#L134)
 
 | 入口 | 调用约定 |
 | --- | --- |

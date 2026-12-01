@@ -28,3 +28,7 @@ public final class InfiniteInlet {
 | `VoidFluidHandler.INSTANCE` | 恒报一个空槽，接受并丢弃全部输入，两种 `drain` 均返回空栈。适合拿来做垃圾桶。 |
 | `OnlyDrainFluidTank(int[, Predicate<FluidStack>])` | 对外部 `fill` 永远返回 0。内部注解标记的 `internalFill` 用于实现它的生产侧。 |
 | `IFluidHandlerHolder.getFluidHandler(): IFluidHandler` | 给持有储罐的对象提供访问器。接入外部管道仍需验证相应面上的 NeoForge 流体能力。 |
+| `FluidItemRegistryAccess.get(): HolderLookup.Provider` | 按服务端优先、客户端当前世界回退的顺序获取注册表访问器，在数据生成阶段等无世界上下文时返回 `null`。 |
+| `FluidTankItemHandler(ItemStack)` | 为物品形态的流体储罐实现 `IFluidHandlerItem`，使储罐物品可参与通用流体交互。 |
+| `LargeFluidTankItemHandler(ItemStack)` | 为物品形态的大型流体储罐实现 `IFluidHandlerItem`，槽位数与每槽容量由物品内存储罐数据决定。 |
+| `StorageFluidPortItemHandler(ItemStack)` | 为物品形态的仓储流体端口实现 `IFluidHandlerItem`，按单槽端口容量暴露读写接口。 |

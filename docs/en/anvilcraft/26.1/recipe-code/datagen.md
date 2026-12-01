@@ -73,4 +73,4 @@ Run `./gradlew runData` and inspect `src/generated/resources/data/sandstone_pres
 | `input(Block)`, `result(Block)` | Specify the block to match and the block it becomes, respectively. |
 | `save(output, id)` | Passes the recipe to this run's output. The ID's namespace and path determine the data file's location. |
 
-[Block crushing fields and example](../packs/impact/block_crush) · [Recipe builders for this version](../builders/) · [Gradle configuration for the data run](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/gradle/scripts/moddevgradle.gradle)
+[Block crushing fields and example](../packs/impact/block_crush) · [Recipe builders for this version](../builders/) · [Gradle configuration for the data run](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/gradle/scripts/moddevgradle.gradle)

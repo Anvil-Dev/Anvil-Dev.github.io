@@ -2,7 +2,7 @@
 
 使用一个状态谓词筛选要粉碎的方块，再指定粉碎后的方块状态。
 
-input 与 result 必须各提供一个方块，否则保存时会抛 IllegalArgumentException。 [构建器校验](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/wrap/BlockCrushRecipe.java#L141)
+input 与 result 必须各提供一个方块，否则保存时会抛 IllegalArgumentException。 [构建器校验](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/wrap/BlockCrushRecipe.java#L141)
 
 在附属模组的数据生成提供器中调用 `generate`，传入当前 `RecipeOutput`。运行数据生成后，配方 ID 为 `example:block_crush/guide`，文件位于 `data/example/recipe/block_crush/guide.json`。
 
@@ -24,7 +24,7 @@ public final class BlockCrushRecipes {
 }
 ```
 
-实现采用上游 `BlockCrushRecipeLoader.blockCrush` 中的一条实际配方链。其中 `Block input`、`Block result` 由调用者按生成环境传入。 [原始配方调用](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/data/recipe/BlockCrushRecipeLoader.java#L31)
+实现采用上游 `BlockCrushRecipeLoader.blockCrush` 中的一条实际配方链。其中 `Block input`、`Block result` 由调用者按生成环境传入。 [原始配方调用](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/data/recipe/BlockCrushRecipeLoader.java#L39)
 
 | 入口 | 调用约定 |
 | --- | --- |

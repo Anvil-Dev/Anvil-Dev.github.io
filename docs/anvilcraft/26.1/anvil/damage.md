@@ -28,4 +28,4 @@ public final class StrikeLog {
 | `getEntity()` / `getHurtedEntity()` | 分别取得铁砧与目标实体，不要交换两者。 |
 | `getDamage()` | 事件携带的 `float` 值，护甲、其他模组和实际生命值变化要另外检查。 |
 
-`HurtEntity` 没有取消方法。需要改变实际伤害流程时，先追踪发布点与实体受伤调用的先后次序。[事件定义](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/api/event/AnvilEvent.java#L95)
+`HurtEntity` 没有取消方法。需要改变实际伤害流程时，先追踪发布点与实体受伤调用的先后次序。[事件定义](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/api/event/AnvilEvent.java#L95)

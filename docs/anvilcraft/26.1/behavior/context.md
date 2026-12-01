@@ -2,7 +2,7 @@
 
 如果父节点的动作要用子节点算出的结果，把结果写入 `ExecutionContext`。同一次遍历的所有节点共享该实例。下一次 `BehaviorTree.run` 会为输入新建上下文，所以附加值只对本次执行有效。需要跨作业保存的状态应由机器或其他持久化对象持有。
 
-本包声明了 JSpecify 的 `@NullMarked`。传入的原始上下文、键、值和类型令牌都应当非空。这条约定由静态分析工具检查；构造器和写入方法没有逐项拦截 null。 [包声明](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/api/behavior/package-info.java#L1)
+本包声明了 JSpecify 的 `@NullMarked`。传入的原始上下文、键、值和类型令牌都应当非空。这条约定由静态分析工具检查；构造器和写入方法没有逐项拦截 null。 [包声明](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/api/behavior/package-info.java#L1)
 
 下面按冲压次数计分。子节点写入本轮得分，父节点收尾时把分数提交给调用者。示例连续运行两次，检查两笔作业的得分分别写回。
 
@@ -52,4 +52,4 @@ public final class PressScore {
 | `boolean has(String key)` | 判断是否已写入该键 | 实现检查 map 是否包含键。不要将 null 存入后据此判断值可读。 |
 | `<T1> T1 getAttachment(String key, Class<T1> ty)` | 用类型令牌取出已知值 | `ty.isInstance(item)` 成功后才转换。应使用 `Integer.class` 等包装类型。已存在且类型不匹配时抛 `IllegalArgumentException`。缺键或值为 null 时，错误提示内部的 `item.getClass()` 会抛 `NullPointerException`。 |
 
-[查看 ExecutionContext 实现](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/api/behavior/ExecutionContext.java#L18)
+[查看 ExecutionContext 实现](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/api/behavior/ExecutionContext.java#L18)

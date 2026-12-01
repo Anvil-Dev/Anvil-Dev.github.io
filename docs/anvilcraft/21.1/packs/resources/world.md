@@ -19,7 +19,7 @@
 }
 ```
 
-[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/resources/data/anvilcraft/dimension/overworld_like.json)
+[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/resources/data/anvilcraft/dimension/overworld_like.json)
 
 | 此文件使用的根字段 | 样例中的值类型 | 含义 |
 | --- | --- | --- |
@@ -52,7 +52,7 @@
 }
 ```
 
-[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/resources/data/anvilcraft/dimension_type/mun.json)
+[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/resources/data/anvilcraft/dimension_type/mun.json)
 
 | 此文件使用的根字段 | 样例中的值类型 | 含义 |
 | --- | --- | --- |
@@ -91,7 +91,7 @@
 }
 ```
 
-[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/resources/data/anvilcraft/dimension_physics/mun.json)
+[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/resources/data/anvilcraft/dimension_physics/mun.json)
 
 | 此文件使用的根字段 | 样例中的值类型 | 含义 |
 | --- | --- | --- |
@@ -112,7 +112,7 @@
 }
 ```
 
-[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/generated/resources/data/anvilcraft/damage_type/planetary_collapse.json)
+[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/generated/resources/data/anvilcraft/damage_type/planetary_collapse.json)
 
 | 此文件使用的根字段 | 样例中的值类型 | 含义 |
 | --- | --- | --- |
@@ -134,4 +134,4 @@
 }
 ```
 
-[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/generated/resources/data/neoforge/data_maps/item/furnace_fuels.json)
+[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/generated/resources/data/neoforge/data_maps/item/furnace_fuels.json)

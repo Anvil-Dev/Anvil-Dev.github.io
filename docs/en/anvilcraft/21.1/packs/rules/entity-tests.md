@@ -8,26 +8,26 @@ Set the `type_specific` object inside an entity predicate and use `type` to sele
 
 | Field | JSON Type or Codec | Required & Default | Purpose |
 | --- | --- | --- | --- |
-| `block` | Block state predicate | Required | Match condition for target blocks [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/predicate/FallingBlockPredicate.java#L18) |
+| `block` | Block state predicate | Required | Match condition for target blocks [Declaration](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/predicate/FallingBlockPredicate.java#L18) |
 
-[FallingBlockPredicate.java](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/predicate/FallingBlockPredicate.java)
+[FallingBlockPredicate.java](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/predicate/FallingBlockPredicate.java)
 
 ### `anvilcraft:in_water_or_breathing`
 
 The type itself determines all behavior; only the dispatch ID is needed.
 
-[InWaterOrBreathingPredicate.java](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/predicate/InWaterOrBreathingPredicate.java)
+[InWaterOrBreathingPredicate.java](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/predicate/InWaterOrBreathingPredicate.java)
 
 ### `anvilcraft:not_in_water`
 
 The type itself determines all behavior; only the dispatch ID is needed.
 
-[NotInWaterPredicate.java](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/predicate/NotInWaterPredicate.java)
+[NotInWaterPredicate.java](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/predicate/NotInWaterPredicate.java)
 
 ### `anvilcraft:not_in_lava`
 
 The type itself determines all behavior; only the dispatch ID is needed.
 
-[NotInLavaPredicate.java](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/predicate/NotInLavaPredicate.java)
+[NotInLavaPredicate.java](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/predicate/NotInLavaPredicate.java)
 
-[ModEntitySubPredicates.java](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/init/entity/ModEntitySubPredicates.java)
+[ModEntitySubPredicates.java](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/init/entity/ModEntitySubPredicates.java)

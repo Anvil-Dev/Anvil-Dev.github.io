@@ -2,7 +2,7 @@
 
 Matches both solids and cauldron fluid in the same batch. Use `max_efficiency` to cap the single-batch parallel multiplier.
 
-Requires a valid cauldron fluid condition and either an item result or fluid transform. Missing them throws IllegalArgumentException in save's validate. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/wrap/SolidLiquidRecipe.java#L264)
+Requires a valid cauldron fluid condition and either an item result or fluid transform. Missing them throws IllegalArgumentException in save's validate. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/anvil/wrap/SolidLiquidRecipe.java#L264)
 
 Call `generate` from your add-on’s data provider with the current `RecipeOutput`. Data generation writes recipe `example:solid_liquid/guide` to `data/example/recipe/solid_liquid/guide.json`.
 
@@ -28,7 +28,7 @@ public final class SolidLiquidRecipes {
 }
 ```
 
-Implementation uses an actual recipe chain from upstream `SolidLiquidRecipeLoader.init`. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/data/recipe/SolidLiquidRecipeLoader.java#L105)
+Implementation uses an actual recipe chain from upstream `SolidLiquidRecipeLoader.init`. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/data/recipe/SolidLiquidRecipeLoader.java#L107)
 
 | Entrypoint | Calling Convention |
 | --- | --- |

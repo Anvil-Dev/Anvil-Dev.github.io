@@ -2,7 +2,7 @@
 
 Lists materials and results for jewel crafting table recipes, optionally disabling the default Curse of Vanishing on the output.
 
-Supply 1 to 256 ingredients, with at most four groups after combining identical ingredients. Exceeding either limit throws `IllegalArgumentException` in the constructor. Calling `getResult` without setting a result throws `IllegalStateException`. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/recipe/JewelCraftingRecipe.java#L192)
+Supply 1 to 256 ingredients, with at most four groups after combining identical ingredients. Exceeding either limit throws `IllegalArgumentException` in the constructor. Calling `getResult` without setting a result throws `IllegalStateException`. [Builder validation](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/recipe/JewelCraftingRecipe.java#L192)
 
 Call `generate` from your add-on’s data provider with the current `RecipeOutput`. Data generation writes recipe `example:jewel_crafting/guide` to `data/example/recipe/jewel_crafting/guide.json`.
 
@@ -16,12 +16,13 @@ import net.minecraft.data.recipes.RecipeOutput;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.Items;
+import net.neoforged.neoforge.common.Tags;
 
 public final class JewelCraftingRecipes {
     public static void generate(RecipeOutput destination, RegistrumRecipeProvider provider) {
         JewelCraftingRecipe.builder(provider.getItems())
             .requires(Items.POLISHED_TUFF)
-            .requires(Items.COPPER_INGOT)
+            .requires(Tags.Items.INGOTS_COPPER)
             .result(Items.TRIAL_KEY)
             .hasVanishingCurse(false)
             .save(destination, ResourceKey.create(Registries.RECIPE, Identifier.fromNamespaceAndPath("example", "jewel_crafting/guide")));
@@ -29,7 +30,7 @@ public final class JewelCraftingRecipes {
 }
 ```
 
-The example follows a recipe from `JewelCraftingRecipeLoader.init`. The caller supplies `RegistrumRecipeProvider provider` from the data generation context. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/data/recipe/JewelCraftingRecipeLoader.java#L28)
+The example follows a recipe from `JewelCraftingRecipeLoader.init`. The caller supplies `RegistrumRecipeProvider provider` from the data generation context. [Original recipe call](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/data/recipe/JewelCraftingRecipeLoader.java#L28)
 
 | Entrypoint | Calling Convention |
 | --- | --- |

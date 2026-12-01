@@ -55,7 +55,7 @@
 }
 ```
 
-[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/resources/data/anvilcraft/worldgen/biome/mun.json)
+[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/resources/data/anvilcraft/worldgen/biome/mun.json)
 
 | 此文件使用的根字段 | 样例中的值类型 | 含义 |
 | --- | --- | --- |
@@ -94,7 +94,7 @@
 }
 ```
 
-[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/resources/data/anvilcraft/worldgen/configured_feature/mun_deepslate_iron_ore.json)
+[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/resources/data/anvilcraft/worldgen/configured_feature/mun_deepslate_iron_ore.json)
 
 | 此文件使用的根字段 | 样例中的值类型 | 含义 |
 | --- | --- | --- |
@@ -135,7 +135,7 @@
 }
 ```
 
-[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/resources/data/anvilcraft/worldgen/placed_feature/mun_deepslate_iron_ore.json)
+[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/resources/data/anvilcraft/worldgen/placed_feature/mun_deepslate_iron_ore.json)
 
 | 此文件使用的根字段 | 样例中的值类型 | 含义 |
 | --- | --- | --- |
@@ -156,7 +156,7 @@
 }
 ```
 
-[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/resources/data/anvilcraft/worldgen/noise/crater_cell.json)
+[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/resources/data/anvilcraft/worldgen/noise/crater_cell.json)
 
 | 此文件使用的根字段 | 样例中的值类型 | 含义 |
 | --- | --- | --- |
@@ -341,7 +341,7 @@
 }
 ```
 
-[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/resources/data/anvilcraft/worldgen/noise_settings/mun.json)
+[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/resources/data/anvilcraft/worldgen/noise_settings/mun.json)
 
 | 此文件使用的根字段 | 样例中的值类型 | 含义 |
 | --- | --- | --- |
@@ -379,7 +379,7 @@
 }
 ```
 
-[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/resources/data/anvilcraft/worldgen/structure/small_monolith.json)
+[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/resources/data/anvilcraft/worldgen/structure/small_monolith.json)
 
 | 此文件使用的根字段 | 样例中的值类型 | 含义 |
 | --- | --- | --- |
@@ -416,7 +416,7 @@
 }
 ```
 
-[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/resources/data/anvilcraft/worldgen/structure_set/small_monolith.json)
+[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/resources/data/anvilcraft/worldgen/structure_set/small_monolith.json)
 
 | 此文件使用的根字段 | 样例中的值类型 | 含义 |
 | --- | --- | --- |
@@ -444,7 +444,7 @@
 }
 ```
 
-[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/resources/data/anvilcraft/worldgen/template_pool/the_monolith_pool.json)
+[完整资源文件](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/resources/data/anvilcraft/worldgen/template_pool/the_monolith_pool.json)
 
 | 此文件使用的根字段 | 样例中的值类型 | 含义 |
 | --- | --- | --- |
@@ -457,11 +457,11 @@
 
 | 字段 | JSON 类型或解码器 | 必填与默认值 | 用途 |
 | --- | --- | --- | --- |
-| `noise` | `NoiseHolder.CODEC` | 必填 | 使用的噪声采样器 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/worldgen/CraterDensityFunction.java#L32) |
-| `layers` | `Layer.CODEC`数组 | 必填 | 地形采样层数 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/worldgen/CraterDensityFunction.java#L33) |
-| `cell_size` | 整数 | 必填 | 噪声采样单元尺寸 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/worldgen/CraterDensityFunction.java#L73) |
-| `min_radius` | 数值 | 必填 | 最小撞击坑半径 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/worldgen/CraterDensityFunction.java#L74) |
-| `max_radius` | 数值 | 必填 | 最大撞击坑半径 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/worldgen/CraterDensityFunction.java#L75) |
-| `rim_height` | 数值 | 必填 | 撞击坑边缘高度 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/worldgen/CraterDensityFunction.java#L76) |
-| `bowl_depth` | 数值 | 必填 | 坑底深度 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/worldgen/CraterDensityFunction.java#L77) |
-| `rim_width` | 数值 | 必填 | 撞击坑边缘宽度 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/java/dev/dubhe/anvilcraft/worldgen/CraterDensityFunction.java#L78) |
+| `noise` | `NoiseHolder.CODEC` | 必填 | 使用的噪声采样器 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/worldgen/CraterDensityFunction.java#L32) |
+| `layers` | `Layer.CODEC`数组 | 必填 | 地形采样层数 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/worldgen/CraterDensityFunction.java#L33) |
+| `cell_size` | 整数 | 必填 | 噪声采样单元尺寸 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/worldgen/CraterDensityFunction.java#L73) |
+| `min_radius` | 数值 | 必填 | 最小撞击坑半径 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/worldgen/CraterDensityFunction.java#L74) |
+| `max_radius` | 数值 | 必填 | 最大撞击坑半径 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/worldgen/CraterDensityFunction.java#L75) |
+| `rim_height` | 数值 | 必填 | 撞击坑边缘高度 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/worldgen/CraterDensityFunction.java#L76) |
+| `bowl_depth` | 数值 | 必填 | 坑底深度 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/worldgen/CraterDensityFunction.java#L77) |
+| `rim_width` | 数值 | 必填 | 撞击坑边缘宽度 [声明](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/java/dev/dubhe/anvilcraft/worldgen/CraterDensityFunction.java#L78) |

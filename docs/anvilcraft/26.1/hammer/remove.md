@@ -49,19 +49,21 @@ public class TranscendenceSmithingTableBlock extends SmithingTableBlock
 
 :::
 
-[原始文件](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/TranscendenceSmithingTableBlock.java)
+[原始文件](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/TranscendenceSmithingTableBlock.java)
 
-- [`INegativeShapeBlock` · 第 8 行](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/api/block/INegativeShapeBlock.java#L8)
-- [`LargeCauldronBlock` · 第 61 行](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/LargeCauldronBlock.java#L61)
-- [`ProcessingTableBlock` · 第 46 行](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/ProcessingTableBlock.java#L46)
-- [`TranscendenceGrindstoneBlock` · 第 23 行](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/TranscendenceGrindstoneBlock.java#L23)
-- [`TranscendenceSmithingTableBlock` · 第 17 行](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/block/TranscendenceSmithingTableBlock.java#L17)
+- [`INegativeShapeBlock` · 第 8 行](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/api/block/INegativeShapeBlock.java#L8)
+- [`LargeCauldronBlock` · 第 62 行](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/LargeCauldronBlock.java#L62)
+- [`ProcessingTableBlock` · 第 46 行](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/ProcessingTableBlock.java#L46)
+- [`TranscendenceGrindstoneBlock` · 第 23 行](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/TranscendenceGrindstoneBlock.java#L23)
+- [`TranscendenceSmithingTableBlock` · 第 17 行](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/block/TranscendenceSmithingTableBlock.java#L17)
 
 ## 接口和参数
 
 | 类型 | 声明 |
 | --- | --- |
-| `IHammerRemovable` | [Java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/api/hammer/IHammerRemovable.java) |
-| `IHasHammerEffect` | [Java](https://github.com/Anvil-Dev/AnvilCraft/blob/7ac05a76988c98454c0384513fcab44d9da4cf88/src/main/java/dev/dubhe/anvilcraft/api/hammer/IHasHammerEffect.java) |
+| `IHammerRemovable` | [Java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/api/hammer/IHammerRemovable.java) |
+| `IHasHammerEffect` | [Java](https://github.com/Anvil-Dev/AnvilCraft/blob/a299a803757a6e0a241339501c1bf48ff59a41e4/src/main/java/dev/dubhe/anvilcraft/api/hammer/IHasHammerEffect.java) |
+
+`IHasHammerEffect.axisBlockPos()` 默认返回 `renderingBlockPos()`；多方块模型从其他部件开始渲染时，可覆写该方法将轮盘选向的坐标轴固定在命中部件上。
 
 <!-- source-guide -->

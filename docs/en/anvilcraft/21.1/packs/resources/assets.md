@@ -16,7 +16,7 @@ File path: `assets/anvilcraft/blockstates/oil.json`.
 }
 ```
 
-[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/generated/resources/assets/anvilcraft/blockstates/oil.json)
+[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/generated/resources/assets/anvilcraft/blockstates/oil.json)
 
 | Root Field Used in This File | Value Type in Example | Meaning |
 | --- | --- | --- |
@@ -32,7 +32,7 @@ File path: `assets/anvilcraft/models/item/lens.json`.
 }
 ```
 
-[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/generated/resources/assets/anvilcraft/models/item/lens.json)
+[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/generated/resources/assets/anvilcraft/models/item/lens.json)
 
 | Root Field Used in This File | Value Type in Example | Meaning |
 | --- | --- | --- |
@@ -50,7 +50,7 @@ File path: `assets/anvilcraft/particles/ionocraft_backpack_exhaust.json`.
 }
 ```
 
-[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/generated/resources/assets/anvilcraft/particles/ionocraft_backpack_exhaust.json)
+[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/generated/resources/assets/anvilcraft/particles/ionocraft_backpack_exhaust.json)
 
 | Root Field Used in This File | Value Type in Example | Meaning |
 | --- | --- | --- |
@@ -91,7 +91,7 @@ File path: `assets/anvilcraft/font/small.json`.
 }
 ```
 
-[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/main/resources/assets/anvilcraft/font/small.json)
+[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/main/resources/assets/anvilcraft/font/small.json)
 
 | Root Field Used in This File | Value Type in Example | Meaning |
 | --- | --- | --- |
@@ -158,10 +158,18 @@ File path: `assets/anvilcraft/sounds.json`.
     ],
     "subtitle": "subtitles.anvilcraft.giant_anvil_shock"
   },
-  "music.mun.above_the_moon_dust": {
+  "music.mun.above_the_mun_dust": {
     "sounds": [
       {
-        "name": "anvilcraft:music/mun/above_the_moon_dust_loop",
+        "name": "anvilcraft:music/mun/above_the_mun_dust",
+        "stream": true
+      }
+    ]
+  },
+  "music.mun.beyond_the_horizon": {
+    "sounds": [
+      {
+        "name": "anvilcraft:music/mun/beyond_the_horizon",
         "stream": true
       }
     ]
@@ -169,7 +177,7 @@ File path: `assets/anvilcraft/sounds.json`.
   "music.mun.far_side_glow": {
     "sounds": [
       {
-        "name": "anvilcraft:music/mun/far_side_glow_loop",
+        "name": "anvilcraft:music/mun/far_side_glow",
         "stream": true
       }
     ]
@@ -245,7 +253,7 @@ File path: `assets/anvilcraft/sounds.json`.
 }
 ```
 
-[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/6a4cde43b4ece65b765137a7aab145b9b4c002bf/src/generated/resources/assets/anvilcraft/sounds.json)
+[Full resource file](https://github.com/Anvil-Dev/AnvilCraft/blob/72f78afaed4762c1c56ededbdb4d2608281513a3/src/generated/resources/assets/anvilcraft/sounds.json)
 
 | Root Field Used in This File | Value Type in Example | Meaning |
 | --- | --- | --- |
@@ -255,7 +263,8 @@ File path: `assets/anvilcraft/sounds.json`.
 | `giant_anvil_land` | Object | Read according to the resource ID definition above |
 | `giant_anvil_resin_shock` | Object | Read according to the resource ID definition above |
 | `giant_anvil_shock` | Object | Read according to the resource ID definition above |
-| `music.mun.above_the_moon_dust` | Object | Read according to the resource ID definition above |
+| `music.mun.above_the_mun_dust` | Object | Read according to the resource ID definition above |
+| `music.mun.beyond_the_horizon` | Object | Read according to the resource ID definition above |
 | `music.mun.far_side_glow` | Object | Read according to the resource ID definition above |
 | `music.mun.munlight` | Object | Read according to the resource ID definition above |
 | `neoforge_land` | Object | Read according to the resource ID definition above |

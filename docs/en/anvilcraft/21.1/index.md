@@ -9,6 +9,7 @@ This documentation corresponds to the Minecraft 1.21.1 series, upstream branch `
 - [Getting Started](./getting-started/)
 - [Anvil Landing Behavior](./anvil/)
 - [Data & Resource Packs](./packs/)
+- [AnvilCraft-KubeJS](./kubejs/)
 
 ## Feature Systems
 

@@ -4,7 +4,7 @@ search: false
 
 # AnvilCraft 26.1 Page Checklist
 
-This handbook contains 254 pages. Select a title to open the page.
+This handbook contains 265 pages. Select a title to open the page.
 
 - [x] [AnvilCraft 26.1 Developer Handbook](/en/anvilcraft/26.1/)
 
@@ -159,6 +159,20 @@ This handbook contains 254 pages. Select a title to open the page.
 - [x] [Charging Items with Capacitors](/en/anvilcraft/26.1/items/capacitor)
 - [x] [Restricting Insertion or Extraction](/en/anvilcraft/26.1/items/limits)
 - [x] [Supporting Round-Robin Access and High-Capacity Inventories](/en/anvilcraft/26.1/items/slots)
+
+## AnvilCraft-KubeJS
+
+- [x] [AnvilCraft-KubeJS](/en/anvilcraft/26.1/kubejs/)
+- [x] [Global Bindings, Type Wrappers & Components](/en/anvilcraft/26.1/kubejs/bindings-and-types)
+- [x] [Cauldron Processing](/en/anvilcraft/26.1/kubejs/cauldron)
+- [x] [Celestial & Temple Recipes](/en/anvilcraft/26.1/kubejs/celestial)
+- [x] [Jewel Crafting, Multi-Smithing & Frost Forging](/en/anvilcraft/26.1/kubejs/crafting-and-frost)
+- [x] [Anvil Impact & Item Processing](/en/anvilcraft/26.1/kubejs/impact-and-item)
+- [x] [In-World Recipes](/en/anvilcraft/26.1/kubejs/in-world-recipe)
+- [x] [Fluid Mixing, Charging, Laser & Portals](/en/anvilcraft/26.1/kubejs/machine-and-portal)
+- [x] [Mineral Fountain](/en/anvilcraft/26.1/kubejs/mineral-fountain)
+- [x] [Mob Transformation](/en/anvilcraft/26.1/kubejs/mob-transform)
+- [x] [Multiblocks & Procedural Processing](/en/anvilcraft/26.1/kubejs/structures)
 
 ## Lasers
 

@@ -6,12 +6,12 @@ import type { DefaultTheme } from 'vitepress'
 const docsRoot = fileURLToPath(new URL('../', import.meta.url))
 const names: Record<string, string> = {
   'getting-started': '快速开始', setup: '快速开始', quickstart: '快速开始',
-  reference: 'API 参考', packs: '数据包与资源包', datapack: '数据包', datapacks: '数据包',
+  reference: 'API 参考', packs: '数据包与资源包', kubejs: 'AnvilCraft-KubeJS', datapack: '数据包', datapacks: '数据包',
   resourcepack: '资源包', resources: '资源包', events: '事件', recipes: '配方',
 }
 const enNames: Record<string, string> = {
   'getting-started': 'Getting Started', setup: 'Getting Started', quickstart: 'Getting Started',
-  reference: 'API Reference', packs: 'Data & Resource Packs', datapack: 'Data Packs', datapacks: 'Data Packs',
+  reference: 'API Reference', packs: 'Data & Resource Packs', kubejs: 'AnvilCraft-KubeJS', datapack: 'Data Packs', datapacks: 'Data Packs',
   resourcepack: 'Resource Packs', resources: 'Resource Packs', events: 'Events', recipes: 'Recipes',
 }
 
@@ -56,10 +56,14 @@ function children(directory: string, route: string, english = false): DefaultThe
 export function branchSidebar(mod: string, version: string, english = false) {
   const route = `${english ? '/en' : ''}/${mod}/${version}/`
   const directory = english ? join(docsRoot, 'en', mod, version) : join(docsRoot, mod, version)
-  const packsFirst = (item: DefaultTheme.SidebarItem) => Number(item.link === route + 'packs/')
+  const sectionPriority = (item: DefaultTheme.SidebarItem) => {
+    if (item.link === route + 'packs/') return 2
+    if (item.link === route + 'kubejs/') return 1
+    return 0
+  }
   const sections = children(directory, route, english)
   return [
     { text: `${mod === 'anvilcraft' ? 'AnvilCraft' : 'Ageratum'} · ${version}`, link: route },
-    ...sections.sort((a, b) => packsFirst(b) - packsFirst(a)),
+    ...sections.sort((a, b) => sectionPriority(b) - sectionPriority(a)),
   ]
 }

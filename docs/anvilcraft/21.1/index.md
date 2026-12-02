@@ -9,6 +9,7 @@
 - [快速开始](./getting-started/)
 - [铁砧落地行为](./anvil/)
 - [数据包与资源包](./packs/)
+- [AnvilCraft-KubeJS](./kubejs/)
 
 ## 功能系统
 

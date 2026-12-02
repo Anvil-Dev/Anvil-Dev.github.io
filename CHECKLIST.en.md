@@ -16,6 +16,7 @@ Each handbook documents the dependencies, runtime behavior and resource formats 
 - [x] Getting started · Development setup, repository filters, dependency coordinates and a compilable mod entry point
 - [x] Runtime extensions · Anvil behavior, event subscriptions, items, blocks, transfers, networking, power, recipe implementation and client interactions
 - [x] Data and resource packs · Recipe dispatch and serializers, conditions, tags, registries, client resources, examples and field constraints
+- [x] AnvilCraft-KubeJS · Recipe schemas, global bindings and type wrappers for `releases/1.21.1` ([`de7e61496a`](https://github.com/Anvil-Dev/AnvilCraft-KubeJS/tree/de7e61496a4e8429a7ac9f0988b1e072ee42dde8))
 
 ### Published topics
 
@@ -33,6 +34,7 @@ Each handbook documents the dependencies, runtime behavior and resource formats 
 - [Anvil Hammer](docs/en/anvilcraft/21.1/hammer/index.md) · 3 pages
 - [Heating & Heat Collection](docs/en/anvilcraft/21.1/heat/index.md) · 4 pages
 - [Item Capabilities & Slots](docs/en/anvilcraft/21.1/items/index.md) · 3 pages
+- [AnvilCraft-KubeJS](docs/en/anvilcraft/21.1/kubejs/index.md) · 11 pages
 - [Lasers](docs/en/anvilcraft/21.1/laser/index.md) · 3 pages
 - [Client-Server Networking](docs/en/anvilcraft/21.1/network/index.md) · 5 pages
 - [Data & Resource Packs](docs/en/anvilcraft/21.1/packs/index.md) · 92 pages
@@ -56,6 +58,7 @@ Each handbook documents the dependencies, runtime behavior and resource formats 
 - [x] Getting started · Development setup, repository filters, dependency coordinates and a compilable mod entry point
 - [x] Runtime extensions · Anvil behavior, event subscriptions, items, blocks, transfers, networking, power, recipe implementation and client interactions
 - [x] Data and resource packs · Recipe dispatch and serializers, conditions, tags, registries, client resources, examples and field constraints
+- [x] AnvilCraft-KubeJS · Recipe schemas, global bindings and type wrappers for `releases/26.1.2` ([`26bfea452a`](https://github.com/Anvil-Dev/AnvilCraft-KubeJS/tree/26bfea452a7881a61c90a11ecfeb79a5aaaca895))
 
 ### Published topics
 
@@ -73,6 +76,7 @@ Each handbook documents the dependencies, runtime behavior and resource formats 
 - [Anvil Hammer](docs/en/anvilcraft/26.1/hammer/index.md) · 3 pages
 - [Heating & Heat Collection](docs/en/anvilcraft/26.1/heat/index.md) · 4 pages
 - [Item Capabilities & Slots](docs/en/anvilcraft/26.1/items/index.md) · 4 pages
+- [AnvilCraft-KubeJS](docs/en/anvilcraft/26.1/kubejs/index.md) · 11 pages
 - [Lasers](docs/en/anvilcraft/26.1/laser/index.md) · 3 pages
 - [Network Payloads](docs/en/anvilcraft/26.1/network/index.md) · 3 pages
 - [Data & Resource Packs](docs/en/anvilcraft/26.1/packs/index.md) · 95 pages

@@ -16,6 +16,7 @@
 - [x] 快速开始 · 开发环境、仓库过滤、依赖坐标、可编译的入口示例
 - [x] 运行时扩展 · 铁砧行为、事件订阅、物品、方块、传输与网络、电力、配方实现和客户端交互
 - [x] 数据包与资源包 · 配方分派和各序列化器、条件、标签、注册表、客户端资源、示例与字段约束
+- [x] AnvilCraft-KubeJS · `releases/1.21.1`（[`de7e61496a`](https://github.com/Anvil-Dev/AnvilCraft-KubeJS/tree/de7e61496a4e8429a7ac9f0988b1e072ee42dde8)）的配方 Schema、全局绑定与类型包装器
 
 ### 已发布的子文档
 
@@ -33,6 +34,7 @@
 - [铁砧锤](docs/anvilcraft/21.1/hammer/index.md) · 3 页
 - [加热与热能收集](docs/anvilcraft/21.1/heat/index.md) · 4 页
 - [物品能力与槽位](docs/anvilcraft/21.1/items/index.md) · 3 页
+- [AnvilCraft-KubeJS](docs/anvilcraft/21.1/kubejs/index.md) · 11 页
 - [激光](docs/anvilcraft/21.1/laser/index.md) · 3 页
 - [客户端与服务端通信](docs/anvilcraft/21.1/network/index.md) · 5 页
 - [数据包与资源包](docs/anvilcraft/21.1/packs/index.md) · 92 页
@@ -56,6 +58,7 @@
 - [x] 快速开始 · 开发环境、仓库过滤、依赖坐标、可编译的入口示例
 - [x] 运行时扩展 · 铁砧行为、事件订阅、物品、方块、传输与网络、电力、配方实现和客户端交互
 - [x] 数据包与资源包 · 配方分派和各序列化器、条件、标签、注册表、客户端资源、示例与字段约束
+- [x] AnvilCraft-KubeJS · `releases/26.1.2`（[`26bfea452a`](https://github.com/Anvil-Dev/AnvilCraft-KubeJS/tree/26bfea452a7881a61c90a11ecfeb79a5aaaca895)）的配方 Schema、全局绑定与类型包装器
 
 ### 已发布的子文档
 
@@ -73,6 +76,7 @@
 - [铁砧锤](docs/anvilcraft/26.1/hammer/index.md) · 3 页
 - [加热与热能收集](docs/anvilcraft/26.1/heat/index.md) · 4 页
 - [物品能力与槽位](docs/anvilcraft/26.1/items/index.md) · 4 页
+- [AnvilCraft-KubeJS](docs/anvilcraft/26.1/kubejs/index.md) · 11 页
 - [激光](docs/anvilcraft/26.1/laser/index.md) · 3 页
 - [网络载荷](docs/anvilcraft/26.1/network/index.md) · 3 页
 - [数据包与资源包](docs/anvilcraft/26.1/packs/index.md) · 95 页

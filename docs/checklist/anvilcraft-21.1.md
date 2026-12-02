@@ -4,7 +4,7 @@ search: false
 
 # AnvilCraft 21.1 逐篇清单
 
-勾选项对应本分册已收录的页面，共 254 篇。点击标题可以核对正文。
+勾选项对应本分册已收录的页面，共 265 篇。点击标题可以核对正文。
 
 - [x] [AnvilCraft 21.1 开发手册](/anvilcraft/21.1/)
 
@@ -157,6 +157,20 @@ search: false
 - [x] [物品能力与槽位](/anvilcraft/21.1/items/)
 - [x] [限制插入或提取](/anvilcraft/21.1/items/limits)
 - [x] [支持轮询与大容量库存](/anvilcraft/21.1/items/slots)
+
+## AnvilCraft-KubeJS
+
+- [x] [AnvilCraft-KubeJS](/anvilcraft/21.1/kubejs/)
+- [x] [全局绑定、类型包装与配方组件](/anvilcraft/21.1/kubejs/bindings-and-types)
+- [x] [炼药锅加工配方](/anvilcraft/21.1/kubejs/cauldron)
+- [x] [天体与神庙配方](/anvilcraft/21.1/kubejs/celestial)
+- [x] [珠宝合成、多合一锻造与霜金属锻造](/anvilcraft/21.1/kubejs/crafting-and-frost)
+- [x] [铁砧冲击与物品加工配方](/anvilcraft/21.1/kubejs/impact-and-item)
+- [x] [世界内通用配方](/anvilcraft/21.1/kubejs/in-world-recipe)
+- [x] [流体混合、充放电、激光与传送门](/anvilcraft/21.1/kubejs/machine-and-portal)
+- [x] [矿物涌泉配方](/anvilcraft/21.1/kubejs/mineral-fountain)
+- [x] [生物转化配方](/anvilcraft/21.1/kubejs/mob-transform)
+- [x] [多方块与序列装配](/anvilcraft/21.1/kubejs/structures)
 
 ## 激光
 

@@ -45,7 +45,7 @@ for (const locale of ['', 'en']) {
   const output = join(base, 'checklist')
   if (!values.check) mkdirSync(output, { recursive: true })
   for (const [slug, project] of [['anvilcraft', 'AnvilCraft'], ['ageratum', 'Ageratum']]) {
-    for (const version of ['21.1', '26.1']) {
+    for (const version of ['21.1', '26.1', '26.4']) {
       const file = join(output, `${slug}-${version}.md`)
       const { text, count } = list(join(base, slug, version))
       const expected = locale === 'en'

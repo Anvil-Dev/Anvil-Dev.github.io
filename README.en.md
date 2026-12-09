@@ -2,12 +2,12 @@
 
 [简体中文](README.md) · English
 
-The website, project information and four developer handbooks are available in English and Simplified Chinese. Use **Developer Docs** to select an AnvilCraft version or **Ageratum** to select an Ageratum version. Inside a handbook, the sidebar and search cover that version.
+The website, project information and six developer handbooks are available in English and Simplified Chinese. Use **Developer Docs** to select an AnvilCraft version or **Ageratum** to select an Ageratum version. Inside a handbook, the sidebar and search cover that version.
 
-| Mod | Minecraft 1.21.1 | Minecraft 26.1.2 |
-| --- | --- | --- |
-| AnvilCraft | [21.1 handbook](docs/en/anvilcraft/21.1/index.md) | [26.1 handbook](docs/en/anvilcraft/26.1/index.md) |
-| Ageratum | [21.1 handbook](docs/en/ageratum/21.1/index.md) | [26.1 handbook](docs/en/ageratum/26.1/index.md) |
+| Mod | Minecraft 1.21.1 | Minecraft 26.1.2 | Minecraft 26.4 |
+| --- | --- | --- | --- |
+| AnvilCraft | [21.1 handbook](docs/en/anvilcraft/21.1/index.md) | [26.1 handbook](docs/en/anvilcraft/26.1/index.md) | [26.4 handbook](docs/en/anvilcraft/26.4/index.md) |
+| Ageratum | [21.1 handbook](docs/en/ageratum/21.1/index.md) | [26.1 handbook](docs/en/ageratum/26.1/index.md) | [26.4 handbook](docs/en/ageratum/26.4/index.md) |
 
 The branch checklist lists upstream branches, source commits and topics. In each handbook, open **Data & Resource Packs** to look up recipe and resource fields. The feature guides link to Java declarations and call sites at the documented revision. [Branch checklist](CHECKLIST.en.md)
 

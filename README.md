@@ -2,12 +2,12 @@
 
 简体中文 · [English](README.en.md)
 
-首页、基本信息和四册开发手册均提供简体中文和英文。顶栏的「开发文档」和「藿香」分别打开 AnvilCraft 和 Ageratum 的版本菜单。进入分册后，侧栏和搜索使用该分支的文档。
+首页、基本信息和六册开发手册均提供简体中文和英文。顶栏的「开发文档」和「藿香」分别打开 AnvilCraft 和 Ageratum 的版本菜单。进入分册后，侧栏和搜索使用该分支的文档。
 
-| 模组 | Minecraft 1.21.1 | Minecraft 26.1.2 |
-| --- | --- | --- |
-| AnvilCraft | [21.1 手册](docs/anvilcraft/21.1/index.md) | [26.1 手册](docs/anvilcraft/26.1/index.md) |
-| Ageratum | [21.1 手册](docs/ageratum/21.1/index.md) | [26.1 手册](docs/ageratum/26.1/index.md) |
+| 模组 | Minecraft 1.21.1 | Minecraft 26.1.2 | Minecraft 26.4 |
+| --- | --- | --- | --- |
+| AnvilCraft | [21.1 手册](docs/anvilcraft/21.1/index.md) | [26.1 手册](docs/anvilcraft/26.1/index.md) | [26.4 手册](docs/anvilcraft/26.4/index.md) |
+| Ageratum | [21.1 手册](docs/ageratum/21.1/index.md) | [26.1 手册](docs/ageratum/26.1/index.md) | [26.4 手册](docs/ageratum/26.4/index.md) |
 
 [全分支与子文档拆分清单](CHECKLIST.md) 记录上游分支、取材提交与功能组。配方和资源字段从各分册的“数据包与资源包”进入。查找 Java 声明与实际调用时，可从功能指南打开对应版本的源码链接。
 

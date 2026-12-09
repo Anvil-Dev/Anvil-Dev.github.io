@@ -193,7 +193,7 @@ const constraints: Record<string, string> = {
     '构造时指定需求类别并传入需求条目列表，每个条目给出物品标识和数量。不同类别使用不同文件名可保留各自的兜底需求。',
   time_warp: '原料列表和大锅流体条件至少设置一种。两者均缺时会抛 IllegalArgumentException。',
 }
-if (branch === '26.1')
+if (branch === '26.1' || branch === '26.4')
   Object.assign(constraints, {
     stamping_diff:
       commonIngredient + '匹配时使用差异原料；冲压平台设置了 DEFER_TO_PLATFORM_BEHAVIOR 时会跳过这条配方。',
@@ -288,7 +288,7 @@ type Sample = NonNullable<ReturnType<typeof candidate>>
 
 function findExample(type: string, targets: string[]) {
   const wrapped =
-    branch === '26.1' && ['neutronium_charging', 'terminal_unbind', 'terminal_upgrade'].includes(type)
+    (branch === '26.1' || branch === '26.4') && ['neutronium_charging', 'terminal_unbind', 'terminal_upgrade'].includes(type)
   const wrapper = type === 'neutronium_charging' ? 'NeutroniumChargingRecipe' : 'TerminalUpgradeRecipe'
   const wrapMethod = (
     {
@@ -440,7 +440,7 @@ for (const file of pages(join(handbook, 'packs'))) {
   const validationUrl = validationSourceUrl(type, cls)
   const heading = title + (call.operation === 'new' ? '的配方输出' : '的配方构建器')
   const rule =
-    branch === '26.1' && type === 'neutronium_charging'
+    (branch === '26.1' || branch === '26.4') && type === 'neutronium_charging'
       ? '有序合成必须配合 NeutroniumChargingRecipe.output 保存。组装成品时从首个符合未充能中子锭标签的输入读取附魔，并仅将其复制到指定的充能中子锭结果。'
       : constraints[type]
   if (!rule) throw Error('缺少本类型的参数核对：' + type)

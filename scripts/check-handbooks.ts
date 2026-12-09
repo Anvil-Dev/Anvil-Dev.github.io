@@ -20,7 +20,7 @@ function pagesIn(dir: string): string[] {
 for (const docs of roots) {
   const prefix = docs === siteRoot ? '' : 'en/'
   for (const project of ['anvilcraft', 'ageratum']) {
-    for (const version of ['21.1', '26.1']) {
+    for (const version of ['21.1', '26.1', '26.4']) {
       const root = join(docs, project, version)
       const index = read(join(root, 'index.md'))
       const sha = index.match(/\/tree\/([a-f0-9]{40})/)?.[1]
@@ -50,7 +50,7 @@ for (const docs of roots) {
           if (['anvilcraft', 'ageratum', 'checklist', 'posts'].includes(linkedProject) && targetIsEnglish !== (docs !== siteRoot)) {
             fail('正文链接指向其他语言 ' + link)
           }
-          if (['anvilcraft', 'ageratum'].includes(linkedProject) && ['21.1', '26.1'].includes(linkedVersion) && linkedVersion !== version) {
+          if (['anvilcraft', 'ageratum'].includes(linkedProject) && ['21.1', '26.1', '26.4'].includes(linkedVersion) && linkedVersion !== version) {
             fail('分册正文链接指向其他版本 ' + link)
           }
           const targets = [path, path + '.md', join(path, 'index.md'), join(siteRoot, 'public', link)]

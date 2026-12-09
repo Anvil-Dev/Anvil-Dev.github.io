@@ -1,7 +1,7 @@
 import type { DefaultTheme } from 'vitepress'
 import { MCMOD } from './mcmod-icon'
 
-export const versions = ['21.1', '26.1']
+export const versions = ['21.1', '26.1', '26.4']
 export const projects = [
   { slug: 'anvilcraft', name: 'AnvilCraft' },
   { slug: 'ageratum', name: 'Ageratum' },

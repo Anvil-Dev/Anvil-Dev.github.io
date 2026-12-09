@@ -40,11 +40,12 @@ class RecipeCalls {
                             serializerRegisters.add(t.getName().toString());
                         }
                         if (!method.isEmpty()) {
-                            if (t.getType() != null) {
+                            boolean isVar = t.getType() == null || exact(t.getType()).equals("var");
+                            if (!isVar) {
                                 declarations.put(t.getName().toString(), exact(t.getType()));
                             } else if (t.getInitializer() instanceof MethodInvocationTree init
                                 && init.getMethodSelect() instanceof MemberSelectTree m
-                                && m.getIdentifier().contentEquals("lookupOrThrow")
+                                && (m.getIdentifier().contentEquals("lookupOrThrow") || m.getIdentifier().contentEquals("lookup"))
                                 && init.getArguments().size() == 1
                                 && init.getArguments().get(0).toString().endsWith("Registries.BLOCK")) {
                                 declarations.put(t.getName().toString(), "HolderGetter<Block>");

@@ -68,7 +68,7 @@ export default defineConfig({
         miniSearch: {
           searchOptions: {
             filter: result => {
-              const branch = location.pathname.match(/^(?:\/en)?\/(anvilcraft|ageratum)\/(21\.1|26\.1)\//)
+              const branch = location.pathname.match(/^(?:\/en)?\/(anvilcraft|ageratum)\/(21\.1|26\.1|26\.4)\//)
               if (!branch) return true
               const id = String(result.id)
               const isEn = location.pathname.startsWith('/en/')

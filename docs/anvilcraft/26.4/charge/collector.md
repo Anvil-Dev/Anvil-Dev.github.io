@@ -1,0 +1,67 @@
+# 在指定位置释放电荷
+
+集电器按世界分开索引。真正写入前检查服务端、正数电荷以及是否已有已登记的收集器。同一坐标替换方块实体后，旧实例的注销不能误删新实例。
+
+## 源码中的用例
+
+以本分支的 `ChargeCollectorRenderer` 为例。该类在上游工程及其包名下编译。
+
+::: details 查看完整 Java 类
+
+```java
+package dev.dubhe.anvilcraft.client.renderer.blockentity;
+
+import dev.dubhe.anvilcraft.block.entity.ChargeCollectorBlockEntity;
+import dev.dubhe.anvilcraft.client.renderer.blockentity.state.PowerGeneratorRenderState;
+import net.minecraft.client.renderer.block.dispatch.BlockStateModel;
+import net.minecraft.client.renderer.blockentity.BlockEntityRendererProvider;
+import net.neoforged.neoforge.client.model.standalone.StandaloneModelKey;
+
+public class ChargeCollectorRenderer extends PowerProducerRenderer<ChargeCollectorBlockEntity, PowerGeneratorRenderState> {
+    public static final StandaloneModelKey<BlockStateModel> HEAD = new StandaloneModelKey<>(
+        () -> "AnvilCraft: Charge Collector Cube Model"
+    );
+
+    public ChargeCollectorRenderer(BlockEntityRendererProvider.Context ignored) {
+    }
+
+    @Override
+    public PowerGeneratorRenderState createRenderState() {
+        return new PowerGeneratorRenderState();
+    }
+
+    @Override
+    protected float elevation() {
+        return 0.75F;
+    }
+
+    @Override
+    protected float rotation(ChargeCollectorBlockEntity be, float partialTick) {
+        return be.getRotation() + (float) (Math.log(be.getServerPower() + 1) * 2.5F * partialTick);
+    }
+
+    @Override
+    protected StandaloneModelKey<BlockStateModel> getModel() {
+        return ChargeCollectorRenderer.HEAD;
+    }
+}
+```
+
+:::
+
+[原始文件](https://github.com/Anvil-Dev/AnvilCraft/blob/47f408cf990a7c62ebd2bd7431938f7bba314392/src/main/java/dev/dubhe/anvilcraft/client/renderer/blockentity/ChargeCollectorRenderer.java)
+
+- [`InfiniteCollectorBlockEntity` · 第 173 行](https://github.com/Anvil-Dev/AnvilCraft/blob/47f408cf990a7c62ebd2bd7431938f7bba314392/src/main/java/dev/dubhe/anvilcraft/block/entity/InfiniteCollectorBlockEntity.java#L173)
+- [`PlasmaJetsBlockEntity` · 第 325 行](https://github.com/Anvil-Dev/AnvilCraft/blob/47f408cf990a7c62ebd2bd7431938f7bba314392/src/main/java/dev/dubhe/anvilcraft/block/entity/PlasmaJetsBlockEntity.java#L325)
+- [`PiezoelectricCrystalBlock` · 第 72 行](https://github.com/Anvil-Dev/AnvilCraft/blob/47f408cf990a7c62ebd2bd7431938f7bba314392/src/main/java/dev/dubhe/anvilcraft/block/power/PiezoelectricCrystalBlock.java#L72)
+- [`MagnetBlock` · 第 82 行](https://github.com/Anvil-Dev/AnvilCraft/blob/47f408cf990a7c62ebd2bd7431938f7bba314392/src/main/java/dev/dubhe/anvilcraft/block/storage/MagnetBlock.java#L82)
+- [`SugarBlock` · 第 76 行](https://github.com/Anvil-Dev/AnvilCraft/blob/47f408cf990a7c62ebd2bd7431938f7bba314392/src/main/java/dev/dubhe/anvilcraft/block/storage/SugarBlock.java#L76)
+
+## 接口和参数
+
+| 类型 | 声明 |
+| --- | --- |
+| `ChargeCollectorManager` | [Java](https://github.com/Anvil-Dev/AnvilCraft/blob/47f408cf990a7c62ebd2bd7431938f7bba314392/src/main/java/dev/dubhe/anvilcraft/api/chargecollector/ChargeCollectorManager.java) |
+| `ChargeCollectorBlockEntity` | [Java](https://github.com/Anvil-Dev/AnvilCraft/blob/47f408cf990a7c62ebd2bd7431938f7bba314392/src/main/java/dev/dubhe/anvilcraft/block/entity/ChargeCollectorBlockEntity.java) |
+
+<!-- source-guide -->

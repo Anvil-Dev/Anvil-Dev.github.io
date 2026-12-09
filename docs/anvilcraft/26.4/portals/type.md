@@ -1,0 +1,16 @@
+# 从方块 ID 构造传送门类型
+
+PortalType 同时保存注册 ID 和 Portal 实现。从数据构造时会查询方块注册表；注册项必须实现 Portal，否则构造失败。序列化传递 ID。
+
+## 源码中的用例
+
+- [`EntityMixin` · 第 349 行](https://github.com/Anvil-Dev/AnvilCraft/blob/47f408cf990a7c62ebd2bd7431938f7bba314392/src/main/java/dev/dubhe/anvilcraft/mixin/EntityMixin.java#L349)
+- [`PortalConversionRecipe` · 第 45 行](https://github.com/Anvil-Dev/AnvilCraft/blob/47f408cf990a7c62ebd2bd7431938f7bba314392/src/main/java/dev/dubhe/anvilcraft/recipe/PortalConversionRecipe.java#L45)
+
+## 接口和参数
+
+| 类型 | 声明 |
+| --- | --- |
+| `PortalType` | [Java](https://github.com/Anvil-Dev/AnvilCraft/blob/47f408cf990a7c62ebd2bd7431938f7bba314392/src/main/java/dev/dubhe/anvilcraft/api/portal/PortalType.java) |
+
+<!-- source-guide -->

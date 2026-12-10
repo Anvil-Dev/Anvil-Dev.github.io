@@ -3,6 +3,7 @@ import { computed, onMounted, provide, ref } from 'vue'
 import { dataSymbol, useData } from 'vitepress'
 import DefaultTheme from 'vitepress/theme'
 import UserMenu from './components/user-menu.vue'
+import VersionGantt from './components/version-gantt.vue'
 
 const data = useData()
 const libraryUrl = ref('https://anvil-dev.github.io/anvil-lib-docs/')
@@ -28,5 +29,6 @@ provide(dataSymbol, { ...data, theme, hash: computed(() => '') })
 <template>
   <DefaultTheme.Layout>
     <template #nav-bar-content-after><UserMenu /></template>
+    <template #home-features-after><VersionGantt /></template>
   </DefaultTheme.Layout>
 </template>
